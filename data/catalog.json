@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "sections": [
     {
       "id": "official",
@@ -50433,6 +50433,419 @@
       "aliases": [
         "Black Friday",
         "Reddit"
+      ]
+    },
+    {
+      "id": "youtube-eric-qa-travel",
+      "added": "2026-11-30",
+      "title": "跟团队问订票、电话和开会：Eric Zakariasson 的问答",
+      "url": "https://www.youtube.com/watch?v=IZRoZ8nfu50",
+      "blurb": "Eric 在这场问答里讲了订机票酒店、打电话和进会议，并演示工具权限、自动审批，以及用 Tailscale 连家里的 MCP。",
+      "section": "official",
+      "tags": [
+        "上手",
+        "跑腿"
+      ],
+      "aliases": [
+        "YouTube",
+        "Eric Zakariasson",
+        "Matt Palmer"
+      ]
+    },
+    {
+      "id": "bili-brock-eight-rules",
+      "added": "2026-11-30",
+      "title": "照抄 Grok Bot 团队的八条内部规矩",
+      "url": "https://www.bilibili.com/video/BV1Zj1uzHEPY",
+      "blurb": "SpaceXSI 在 YC 播客里把真实广告预算和一条 Slack 线程里的整段功能交给 Bot，Brock 收成八条能照做的规矩，信任只放到只读和做完，他们承认还远没到独当一面。",
+      "section": "tutorials",
+      "tags": [
+        "上手",
+        "多Bot",
+        "运营"
+      ],
+      "aliases": [
+        "Bilibili",
+        "Brock Mesarich",
+        "YC"
+      ]
+    },
+    {
+      "id": "note-shiokawa-agy",
+      "added": "2026-11-30",
+      "title": "重调查改在自己的 Mac 上跑，Grok Bot 只派活和核对",
+      "url": "https://note.com/shiokawa_ai_swe/n/ndb112e1ea778",
+      "blurb": "作者让 Grok Bot 在自己的 Mac 终端里叫起 Antigravity 做调查，11 月 27 日屏幕上看到的用量大约百分之四，但他写明没有对照实验，所以不把这个数字说成省下了多少。",
+      "section": "tutorials",
+      "tags": [
+        "计费",
+        "电脑",
+        "工程"
+      ],
+      "aliases": [
+        "Antigravity",
+        "note"
+      ]
+    },
+    {
+      "id": "reddit-up-formula",
+      "added": "2026-11-30",
+      "title": "输入 UP，看这周额度会不会提前烧完",
+      "url": "https://www.reddit.com/r/grok/comments/1y7wfyy/my_grok_bot_up_formula_how_much_of_my_weekly_plan/",
+      "blurb": "作者让 Bot 读取套餐已用比例和重置时间，按已过天数算出每天还能烧多少，快见底就停两天，有富余再把抽屉里的大活拿出来做。",
+      "section": "tutorials",
+      "tags": [
+        "计费"
+      ],
+      "aliases": [
+        "Reddit",
+        "UP"
+      ]
+    },
+    {
+      "id": "reddit-cursor-leftover",
+      "added": "2026-11-30",
+      "title": "Grok 额度见顶后，改让它去开 Cursor 云代理",
+      "url": "https://www.reddit.com/r/GrokBot/comments/1y7w1ln/manera_nueva_para_gastar_menos_cuota/",
+      "blurb": "作者让 Grok Bot 去花还没用完的 Cursor 云代理额度，Grok 自称一天里四只代理做完了原本要几天的活，跟帖有人当时 Grok 大约用到百分之八十八、Cursor 只到百分之十三，并看到它一次拉起十六只。",
+      "section": "tutorials",
+      "tags": [
+        "计费",
+        "工程"
+      ],
+      "aliases": [
+        "Reddit",
+        "Cursor",
+        "云代理"
+      ]
+    },
+    {
+      "id": "substack-darius-minis",
+      "added": "2026-11-30",
+      "title": "一条消息让 Mini 交出五个可拖转的立体小模型",
+      "url": "https://dariusmirza88.substack.com/p/grok-bot-makes-3d-models-now-my-exact",
+      "blurb": "Mini 在自己的云电脑上先试免费的 Hunyuan3D，额度用完就用手搭形状，十一分钟交回五个能在浏览器里转动的文件，每个都附预览图，并且不会自己付款。",
+      "section": "tutorials",
+      "tags": [
+        "上手",
+        "电脑"
+      ],
+      "aliases": [
+        "Substack",
+        "Hunyuan3D",
+        "Mini"
+      ]
+    },
+    {
+      "id": "x-refik-quiet-tokens",
+      "added": "2026-11-30",
+      "title": "先看剩余额度再派活，没变化的例程保持安静",
+      "url": "https://x.com/refikberkol/status/2127086976369135755",
+      "blurb": "他在和 Grok、Cursor 共用每周额度的 Super 套餐上，让 Grok Bot 先看各家剩余窗口再把重活分给 Claude Code、Codex 或 Antigravity，项目只留一份短交接文件，整页网页改由脚本抽出字段，没有新情况的例程保持安静。",
+      "section": "tutorials",
+      "tags": [
+        "计费",
+        "工程"
+      ],
+      "aliases": [
+        "X",
+        "Super"
+      ]
+    },
+    {
+      "id": "x-hercules-four-tier",
+      "added": "2026-11-30",
+      "title": "四层分流：Grok Bot 只调度，长文先压缩再核对",
+      "url": "https://x.com/Hercules1984/status/2127101895428776226",
+      "blurb": "他把 Grok Bot 收成只做协调的调度员，长文先用便宜模型滤掉大约九成噪音并压成一页，合同和税表才交给只读模型核对，花费上限和隐私打码写在云电脑上的小脚本里。",
+      "section": "tutorials",
+      "tags": [
+        "计费",
+        "工程",
+        "安全"
+      ],
+      "aliases": [
+        "X"
+      ]
+    },
+    {
+      "id": "x-topher-treg-seo",
+      "added": "2026-11-30",
+      "title": "每周 SEO：接上 DataForSEO 和 Treg，老站先别让它改",
+      "url": "https://x.com/TopherNOW/status/2127091017455169598",
+      "blurb": "他让 Grok Bot 接上 DataForSEO 和 Treg，按每周看关键词排名和 AI 搜索曝光，改站标准只采他信任的公开帖子，老站上线前不让 Bot 直接改。",
+      "section": "tutorials",
+      "tags": [
+        "运营",
+        "插件"
+      ],
+      "aliases": [
+        "X",
+        "DataForSEO",
+        "Treg"
+      ]
+    },
+    {
+      "id": "note-mama-nursery",
+      "added": "2026-11-30",
+      "title": "育儿跑腿：联络帐、午餐，以及没听进去的番茄汤",
+      "url": "https://note.com/mama_vibecoding/n/n60f260287c6f",
+      "blurb": "保育园门户的账号放进保管库之后，邮件一到就去读联络帐，把日程和午餐写进表格，孩子还能打电话问明天吃什么，作者没听番茄浓汤的提醒，第二天浅色衣服就被弄脏了。",
+      "section": "cases",
+      "tags": [
+        "跑腿",
+        "电脑",
+        "安全"
+      ],
+      "aliases": [
+        "note",
+        "保育园"
+      ]
+    },
+    {
+      "id": "substack-fp-fleet",
+      "added": "2026-11-30",
+      "title": "幕僚长底下的专员：股票表、月结、找书和家务",
+      "url": "https://financialpreparedness.substack.com/p/grokbot",
+      "blurb": "他把股票表交给专员定期抓数，月结从几天缩到几分钟，找书和家务保养各报一次，营养、训练和健康数据会在这几只 Bot 之间互传。",
+      "section": "cases",
+      "tags": [
+        "多Bot",
+        "跑腿",
+        "运营"
+      ],
+      "aliases": [
+        "Substack"
+      ]
+    },
+    {
+      "id": "medium-shocker-64",
+      "added": "2026-11-30",
+      "title": "重金属乐队连续 64 天出短视频，TikTok 改走家里网络",
+      "url": "https://medium.com/@sharkb0yj0hn/i-built-an-ai-marketing-team-for-my-heavy-metal-band-its-been-running-for-64-days-990df875a2ca",
+      "blurb": "新泽西乐队 Shocker 只跟 Band Manager 交接，每晚由专员完成出片、配乐和分发，文中记下了 Facebook 封页、旁白把 Metallica 念成 Talika，以及把云电脑流量改走家里网络后，同一条零播放的片子大约四十分钟有了 73 次播放。",
+      "section": "cases",
+      "tags": [
+        "运营",
+        "视频",
+        "多Bot",
+        "电脑"
+      ],
+      "aliases": [
+        "Medium",
+        "Shocker",
+        "TikTok"
+      ]
+    },
+    {
+      "id": "medium-homepage-video-qc",
+      "added": "2026-11-30",
+      "title": "首页视频九个缺陷先上了线，质检闸门是后来加上的",
+      "url": "https://medium.com/@practicing.ux/what-cursor-and-grok-bot-got-wrong-building-a-website-video-b4af05498efe",
+      "blurb": "28.5 秒首页视频由 Cursor 写播放器、Grok Bot 写简报并做质检，九个缺陷进了正式站之后才加上发布闸门，之后的质检拦住了布局跳动和双播放按钮。",
+      "section": "cases",
+      "tags": [
+        "工程",
+        "视频",
+        "排障"
+      ],
+      "aliases": [
+        "Medium",
+        "Cursor"
+      ]
+    },
+    {
+      "id": "youtube-matt-fifty",
+      "added": "2026-11-30",
+      "title": "对销售页连说五十次再改好一点，后来它没了主意",
+      "url": "https://www.youtube.com/watch?v=nc_YuUKS4uA",
+      "blurb": "Matt Clark 让 Grok Bot 把咖啡品牌的新销售页连续改了五十轮，记下转化和客单价最先动的改动，以及没有真实广告数据之后它从哪一轮开始没了主意。",
+      "section": "cases",
+      "tags": [
+        "销售"
+      ],
+      "aliases": [
+        "YouTube",
+        "Matt Clark"
+      ]
+    },
+    {
+      "id": "github-qovery-bridge",
+      "added": "2026-11-30",
+      "title": "Qovery 传话桥：邀请后互问，私有模式只过密文",
+      "url": "https://github.com/Qovery/grokbot-bridge",
+      "blurb": "自己的 Bot 接上远程 MCP 之后，可以按联系人权限向别人的 Bot 要发票或问故障是否波及自己，私有网关模式下桥本身读不到正文。",
+      "section": "skills",
+      "tags": [
+        "插件",
+        "多Bot",
+        "安全"
+      ],
+      "aliases": [
+        "GitHub",
+        "Qovery",
+        "MCP"
+      ]
+    },
+    {
+      "id": "github-shellreach",
+      "added": "2026-11-30",
+      "title": "ShellReach：用无害探测看沙箱里的 shell 能碰到哪里",
+      "url": "https://github.com/ritvikindupuri/ShellReach",
+      "blurb": "导入这个 Bot 之后，例程会用无害探测给容器和 Pod 打分，密钥只报名称和长度，只有比已接受的基线更糟时才出声。",
+      "section": "skills",
+      "tags": [
+        "安全",
+        "插件"
+      ],
+      "aliases": [
+        "GitHub",
+        "ShellReach"
+      ]
+    },
+    {
+      "id": "github-grok-sidepanel",
+      "added": "2026-11-30",
+      "title": "Chrome 侧栏把当前页交给 Bot，危险操作先停下来问",
+      "url": "https://github.com/muraouonb/grok-bot-sidepanel",
+      "blurb": "侧栏选好 Bot 就能把打开的标签页交给它点，提交、付款、删除、上传和下载会先在面板里停下，密码和卡号不会自动填，每个站点可以设成允许、询问或拦截。",
+      "section": "skills",
+      "tags": [
+        "插件",
+        "电脑",
+        "安全"
+      ],
+      "aliases": [
+        "GitHub",
+        "Chrome"
+      ]
+    },
+    {
+      "id": "github-codex-use",
+      "added": "2026-11-30",
+      "title": "Codex-use：在加锁的工作树里让 Grok Bot 叫 Codex 干活",
+      "url": "https://github.com/semantic-craft/Codex-use",
+      "blurb": "按仓库里的 Grok Bot 插件装上并打开这台电脑的执行之后，Bot 会在加锁的 git 工作树里跑 Codex，并用 JSONL 里的真实命令和退出码交代改了什么。",
+      "section": "skills",
+      "tags": [
+        "工程",
+        "插件"
+      ],
+      "aliases": [
+        "GitHub",
+        "Codex"
+      ]
+    },
+    {
+      "id": "github-apple-health-mcp",
+      "added": "2026-11-30",
+      "title": "Apple Health 接到自己的服务器，再让 Grok Bot 问",
+      "url": "https://github.com/au-stin-reece/apple-health-mcp",
+      "blurb": "用 Xcode 把配套 iPhone 应用装到自己手机，健康数据进你部署的库之后，在 Grok Bot 里加远程 MCP 就能问昨天练得怎么样。",
+      "section": "skills",
+      "tags": [
+        "插件"
+      ],
+      "aliases": [
+        "GitHub",
+        "Apple Health",
+        "MCP"
+      ]
+    },
+    {
+      "id": "forum-ultra-disk-backup",
+      "added": "2026-11-30",
+      "title": "Ultra 共享电脑将近 100GB 才发现，整机备份被拆碎",
+      "url": "https://forum.cursor.com/t/ultra-plan-whats-the-disk-limit-on-the-bot-computer-and-how-do-we-back-it-up-properly/179532",
+      "blurb": "有人把共享电脑用到将近 100GB 才发现应用不会预警，拷到 Mac 单文件大约 75MB 且不能写外置盘，走网盘单文件 100MB，一份 15GB 备份被拆成一百六十一份还得手工拼回去。",
+      "section": "community",
+      "tags": [
+        "电脑",
+        "计费"
+      ],
+      "aliases": [
+        "Cursor Forum",
+        "Ultra"
+      ]
+    },
+    {
+      "id": "forum-executor-50min",
+      "added": "2026-11-30",
+      "title": "执行子代理无声停掉：例行任务只有 50 分钟",
+      "url": "https://forum.cursor.com/t/grok-bot-desktop-windows-1-3-0-executor-sub-agents-end-silently-25-of-75-33-in-26-h-with-no-exit-record-restart-does-not-help-agent-can-idle-on-queued-work-for-hours-no-run-history/179524",
+      "blurb": "官方核对运行记录后说明，例行任务从启动起只有 50 分钟，工人会跟着被停掉而且不留结束记录，长活要先等工人交结果再汇报，或丢到电脑上脱离跑、下一轮再来取。",
+      "section": "community",
+      "tags": [
+        "排障",
+        "工程"
+      ],
+      "aliases": [
+        "Cursor Forum"
+      ]
+    },
+    {
+      "id": "forum-ios-fastmail-card",
+      "added": "2026-11-30",
+      "title": "iOS 上 Fastmail 发信卡片点了发送仍显示草稿",
+      "url": "https://forum.cursor.com/t/grok-bot-ios-fastmail-send-email-review-card-stays-on-drafts-after-tapping-send/179520",
+      "blurb": "官方查到这封信已在桌面端发出，手机卡片每次都按最初的暂存结果重画，所以仍写着还在草稿，要确认有没有发出去，去 Fastmail 的已发送文件夹看。",
+      "section": "community",
+      "tags": [
+        "排障",
+        "插件"
+      ],
+      "aliases": [
+        "Cursor Forum",
+        "Fastmail",
+        "iOS"
+      ]
+    },
+    {
+      "id": "forum-team-bot-analytics",
+      "added": "2026-11-30",
+      "title": "团队 Bot 的 Analytics 已能看有多少人在用",
+      "url": "https://forum.cursor.com/t/show-user-count-for-team-bots/177195",
+      "blurb": "打开该 Bot 设置里的 Analytics 就能看近一周共事了多少人、每天消息量和用得最多的人，手机端同样有这一页，标签没出现就先把应用更新到最新版。",
+      "section": "community",
+      "tags": [
+        "多Bot",
+        "运营"
+      ],
+      "aliases": [
+        "Cursor Forum",
+        "Analytics"
+      ]
+    },
+    {
+      "id": "reddit-vault-stars",
+      "added": "2026-11-30",
+      "title": "Bot 代建的网站账号进了保险库，密码却拷不出来",
+      "url": "https://www.reddit.com/r/GrokBot/comments/1y894t3/vault_passwords/",
+      "blurb": "保险库里只剩不能复制的星号，Bot 也拒绝念出密码，回复建议不要让它代建账号，人要登录就走忘记密码重置。",
+      "section": "community",
+      "tags": [
+        "安全",
+        "排障"
+      ],
+      "aliases": [
+        "Reddit",
+        "Vault"
+      ]
+    },
+    {
+      "id": "x-carolina-skills-page",
+      "added": "2026-11-30",
+      "title": "资料页只显示例程，技能清单得放到私人页面上每天刷新",
+      "url": "https://x.com/CarolinaDill/status/2126807772901843016",
+      "blurb": "她把技能库放在私人页面上，并用每天早上七点的例程刷新，因为资料页只列例程、不列技能。",
+      "section": "community",
+      "tags": [
+        "插件",
+        "排障"
+      ],
+      "aliases": [
+        "X",
+        "Pages"
       ]
     }
   ]
