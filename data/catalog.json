@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "sections": [
     {
       "id": "official",
@@ -51697,6 +51697,487 @@
       "aliases": [
         "Reddit",
         "1Password"
+      ]
+    },
+    {
+      "id": "x-bot-event-routines",
+      "added": "2026-12-03",
+      "title": "官方：例行任务改成事件一到就开工，空检查不再烧额度",
+      "url": "https://x.com/bot/status/2127825509849743636",
+      "blurb": "对方一回信、发票一入账或同事在 Slack 发来消息，Bot 就开工，官方跟帖写人事收件从每天 285 次检查降到 12 次运行，用量少了百分之九十四。",
+      "section": "official",
+      "tags": [
+        "计费",
+        "上手"
+      ],
+      "aliases": [
+        "X",
+        "Grok Bot"
+      ]
+    },
+    {
+      "id": "youtube-whats-new-nov30",
+      "added": "2026-12-03",
+      "title": "官方速览：11 月 30 日这批更新（额度、插件和社区目录）",
+      "url": "https://www.youtube.com/watch?v=hoqa8OJEVsM",
+      "blurb": "Matt Palmer 在拉斯维加斯把 Slack 群聊、补货提醒、同价多百分之十一的额度、QuickBooks、社区目录 grok-bot.directory、Ashby 招聘插件和 Teams 组织控制一次讲完。",
+      "section": "official",
+      "tags": [
+        "插件",
+        "计费",
+        "多Bot",
+        "视频"
+      ],
+      "aliases": [
+        "YouTube",
+        "Matt Palmer",
+        "What's New"
+      ]
+    },
+    {
+      "id": "x-perpy-import-memory",
+      "added": "2026-12-03",
+      "title": "导入别的助手记忆后，先分组核对再准它记住",
+      "url": "https://x.com/perpycode/status/2128127303880429768",
+      "blurb": "从设置里把别的助手的偏好导入主 Bot 后，先按主题列出来并标出过期和重复项，你逐组点头才写入，卡号、有效期和安全码不会进记忆。",
+      "section": "tutorials",
+      "tags": [
+        "上手",
+        "安全"
+      ],
+      "aliases": [
+        "X",
+        "import memory"
+      ]
+    },
+    {
+      "id": "youtube-alexfinn-14",
+      "added": "2026-12-03",
+      "title": "事件例行、自动下单和数据经纪商清理：1.4.0 怎么用",
+      "url": "https://www.youtube.com/watch?v=JxjTNU_nNI8",
+      "blurb": "Alex Finn 按章节讲事件触发的例行怎样省掉空检查，接着演示允许例行在额度内自动购买、向数据经纪商申请删除个人信息，并附上一条让 Bot 按你现有工作流提议新例行的提示词。",
+      "section": "tutorials",
+      "tags": [
+        "上手",
+        "计费",
+        "跑腿",
+        "安全"
+      ],
+      "aliases": [
+        "YouTube",
+        "Alex Finn"
+      ]
+    },
+    {
+      "id": "bili-four-platform-upload",
+      "added": "2026-12-03",
+      "title": "发片 Bot 每天九点半自己上传：抖音、快手、微博和 B 站",
+      "url": "https://www.bilibili.com/video/BV1XP1kzzEkH",
+      "blurb": "发片 Bot 在云电脑上每天九点半登录四个平台上传，传失败会自己删掉重试，第二个宠物号 Bot 还会把狗狗照片做成图文并收成下次能直接调用的技能。",
+      "section": "cases",
+      "tags": [
+        "运营",
+        "电脑",
+        "多Bot"
+      ],
+      "aliases": [
+        "Bilibili",
+        "BV1XP1kzzEkH"
+      ]
+    },
+    {
+      "id": "note-beekle-moneyforward",
+      "added": "2026-12-03",
+      "title": "用 Grok Bot 理家计，先查出银行同步已经停了好几个月",
+      "url": "https://note.com/beekle/n/nbf5634cd9f12",
+      "blurb": "12 月 1 日 Bot 登录 Money Forward 下载十二个月明细，按个人、公司、家事按分和转账写进表格，每月 1 日汇总、20 日只在可能不够时才提醒，例行还没开始自动跑，就发现银行同步早已断开。",
+      "section": "cases",
+      "tags": [
+        "跑腿",
+        "电脑"
+      ],
+      "aliases": [
+        "note",
+        "Money Forward"
+      ]
+    },
+    {
+      "id": "note-mama-cancel-wait",
+      "added": "2026-12-03",
+      "title": "带娃第二回：取消候补挤进去了，乐天购物先停在链接",
+      "url": "https://note.com/mama_vibecoding/n/ncf0606c26468",
+      "blurb": "出游师傅按日历推附近活动，邮件看守每三十分钟查一次，赶上取消候补后由人自己下单，冰箱剩菜交给料理员，乐天因为自动操作偏灰，目前只拿到链接。",
+      "section": "cases",
+      "tags": [
+        "跑腿",
+        "多Bot"
+      ],
+      "aliases": [
+        "note"
+      ]
+    },
+    {
+      "id": "note-tekeshun-sagawa",
+      "added": "2026-12-03",
+      "title": "搬家时人不在，Grok Bot 用佐川聊天改了冷冻便当的配送",
+      "url": "https://note.com/tekeshun/n/nb8cea6d9493f",
+      "blurb": "家里 Mac 上的 Claude Code 做计算和台账，手机上的 Grok Bot 当外出窗口，冷冻餐定期配送还停在旧地址时，它通过佐川急便的聊天改送到了新家。",
+      "section": "cases",
+      "tags": [
+        "跑腿",
+        "电脑"
+      ],
+      "aliases": [
+        "note",
+        "佐川急便"
+      ]
+    },
+    {
+      "id": "x-olivia-shopify-cap",
+      "added": "2026-12-03",
+      "title": "过夜用 Shopify 连接器做出发帖换折扣的整条流程",
+      "url": "https://x.com/omooretweets/status/2128172076372738532",
+      "blurb": "a16z 的 Olivia Moore 醒来发现 Bot 已用 Shopify 连接器把定制帽子的整条流程做好，发布视频和推文也写完，只差她按发布。",
+      "section": "cases",
+      "tags": [
+        "销售",
+        "插件"
+      ],
+      "aliases": [
+        "X",
+        "Olivia Moore",
+        "Shopify"
+      ]
+    },
+    {
+      "id": "x-wezzard-bayes",
+      "added": "2026-12-03",
+      "title": "贝叶斯过滤搬进云电脑，几千条信息流不必逐条问模型",
+      "url": "https://x.com/realWeZZard/status/2128159620070019563",
+      "blurb": "他在 Grok Bot 云电脑上用贝叶斯过滤器标垃圾、给长文打分，把每天几千条里真正值得看的留给模型，避免逐条打分把额度烧光。",
+      "section": "cases",
+      "tags": [
+        "运营",
+        "电脑",
+        "计费"
+      ],
+      "aliases": [
+        "X",
+        "WeZZard"
+      ]
+    },
+    {
+      "id": "reddit-gym-member-brain",
+      "added": "2026-12-03",
+      "title": "两家私教馆共用一个会员大脑，店长早上能对上出勤和教练笔记",
+      "url": "https://www.reddit.com/r/GrokBot/comments/1yaocdh/using_an_ai_brain_to_give_my_gym_managers_full/",
+      "blurb": "出勤、私聊、教练笔记和训练数据原来散在五个系统里，一只会员大脑交叉对照后，店长在 Slack 里的助手会交早报并回答某个会员的近况，按门店拆成两个大脑再并排跑一周还在进行。",
+      "section": "cases",
+      "tags": [
+        "运营",
+        "多Bot"
+      ],
+      "aliases": [
+        "Reddit"
+      ]
+    },
+    {
+      "id": "reddit-elected-drafts",
+      "added": "2026-12-03",
+      "title": "民选官员让 Grok Bot 盯选民来信、起草条例，还做成了 3D 圣诞挂饰",
+      "url": "https://www.reddit.com/r/GrokBot/comments/1yaiviy/how_do_you_integrate_grokbot_into_your_workflow/19thomxw2tp7l/",
+      "blurb": "选民来信里常见问题的回复经他改完会写回知识库，条例草稿会拿去跟政府律师争，私人这边还找人把想法做成了 3D 打印的圣诞挂饰。",
+      "section": "cases",
+      "tags": [
+        "运营",
+        "工程"
+      ],
+      "aliases": [
+        "Reddit"
+      ]
+    },
+    {
+      "id": "airronbot-discord",
+      "added": "2026-12-03",
+      "title": "Airronbot：Discord 点名提问经 webhook 交给 Grok Bot，回复静音发回",
+      "url": "https://airronkennedy.com/work/projects/airronbot.html",
+      "blurb": "社区成员在 Discord 里点名后，带编号的消息经 HTTPS webhook 例行任务交给已配置的 Grok Bot，回复用另一把密钥做校验后才静音发回频道，中继挂了只贴固定通知。",
+      "section": "cases",
+      "tags": [
+        "插件",
+        "运营",
+        "安全"
+      ],
+      "aliases": [
+        "Discord",
+        "Airronbot"
+      ]
+    },
+    {
+      "id": "bili-qoder-qbot",
+      "added": "2026-12-03",
+      "title": "Qoder Qbot 实测：每个 Bot 一台云虚拟机，作者觉得比 Grok Bot 顺手",
+      "url": "https://www.bilibili.com/video/BV13a1CzgEEW",
+      "blurb": "抓博客标题、跨 Bot 查热点、手机上改需求、密码处交还控制权，这期用这些动作比过之后，认为 Qoder Qbot 比 Grok Bot 更顺手，而且每个 Bot 自带云端虚拟机。",
+      "section": "reviews",
+      "tags": [
+        "多Bot",
+        "电脑"
+      ],
+      "aliases": [
+        "Bilibili",
+        "Qoder",
+        "Qbot"
+      ]
+    },
+    {
+      "id": "substack-gijs-openclaw",
+      "added": "2026-12-03",
+      "title": "停掉全部 OpenClaw：入境卡按航班日历交，订酒店仍得自己打开 App",
+      "url": "https://gijs.substack.com/p/from-openclaw-to-grok-bot-a-year",
+      "blurb": "作者停掉全部 OpenClaw，把家务、旧站和运动教练分进同一账号的多只 Bot，南非和新加坡的入境表按日历自动交，指定商品也能结账，订酒店却差到最后还是自己打开 Booking。",
+      "section": "reviews",
+      "tags": [
+        "跑腿",
+        "多Bot"
+      ],
+      "aliases": [
+        "Substack",
+        "OpenClaw"
+      ]
+    },
+    {
+      "id": "github-icloud-relay",
+      "added": "2026-12-03",
+      "title": "远程 MCP 让 Grok Bot 翻 iCloud 邮件，密码不进仓库",
+      "url": "https://github.com/naofumi/icloud-relay",
+      "blurb": "专用密码只出现在当次请求头里，默认只能列目录、搜索和写草稿，真要发信还得另开开关，并先预览再等确认。",
+      "section": "skills",
+      "tags": [
+        "插件",
+        "安全"
+      ],
+      "aliases": [
+        "GitHub",
+        "iCloud"
+      ]
+    },
+    {
+      "id": "github-whatsapp-wake",
+      "added": "2026-12-03",
+      "title": "WhatsApp 有新消息才叫醒 Grok Bot，空等本身不耗额度",
+      "url": "https://github.com/yotam56/whatsapp-for-agents",
+      "blurb": "桥先核对签名和白名单，再把不含正文的事件交给 webhook 例程，空闲等待不消耗模型用量，个人号不在这套 Cloud API 接线里。",
+      "section": "skills",
+      "tags": [
+        "插件",
+        "计费"
+      ],
+      "aliases": [
+        "GitHub",
+        "WhatsApp"
+      ]
+    },
+    {
+      "id": "github-t3-notify",
+      "added": "2026-12-03",
+      "title": "T3 Code 做完任务会叫 Grok Bot，回复回到原线程",
+      "url": "https://github.com/Szewowsky/t3-notify-starter",
+      "blurb": "桌面用钥匙串、服务器用权限收紧的文件来放 webhook 地址，任务做完或需要决定时通知到手机，这条通道不负责批准推送、删文件或付款。",
+      "section": "skills",
+      "tags": [
+        "插件",
+        "工程"
+      ],
+      "aliases": [
+        "GitHub",
+        "T3 Code"
+      ]
+    },
+    {
+      "id": "github-ai-status",
+      "added": "2026-12-03",
+      "title": "macOS 菜单栏只读 Grok Bot 本周剩余额度",
+      "url": "https://github.com/chuxiaonan/ai-status",
+      "blurb": "它读桌面客户端的用量缓存并换成还剩百分之几，不解密密钥文件，Codex 和 Antigravity 的重置时间可以并排看。",
+      "section": "skills",
+      "tags": [
+        "计费",
+        "电脑"
+      ],
+      "aliases": [
+        "GitHub",
+        "AIStatus"
+      ]
+    },
+    {
+      "id": "x-morlex-hermes",
+      "added": "2026-12-03",
+      "title": "云端 Bot 当主管，超过十分钟的活经隧道交给自托管 Hermes",
+      "url": "https://x.com/0xMorlex/status/2128154013510070599",
+      "blurb": "云端的 Grok Bot 继续当主管，超过十分钟的活交给你自己机器上的 Hermes，两边用官方安装器和 SSH 隧道对接，不对外开端口，它每周新写的技能要你留或删。",
+      "section": "skills",
+      "tags": [
+        "插件",
+        "工程",
+        "电脑"
+      ],
+      "aliases": [
+        "X",
+        "Hermes"
+      ]
+    },
+    {
+      "id": "youtube-gsc-wizard",
+      "added": "2026-12-03",
+      "title": "把 Google Search Console 接到 Grok Bot（和聊天连接器分开）",
+      "url": "https://www.youtube.com/watch?v=qPrWqB6tn-g",
+      "blurb": "GSC Wizard 演示 grok.com 的自定义连接器和 Grok Bot 要各接一次，两边都不用 API key，Bot 才能读到自己的搜索数据。",
+      "section": "skills",
+      "tags": [
+        "插件",
+        "运营"
+      ],
+      "aliases": [
+        "YouTube",
+        "Search Console",
+        "GSC Wizard"
+      ]
+    },
+    {
+      "id": "reddit-quackle",
+      "added": "2026-12-03",
+      "title": "给 Grok Bot 接上 Quackle：批准一次敲门，两边的 Bot 就能直接约时间",
+      "url": "https://www.reddit.com/r/GrokBot/comments/1yagn8y/weve_built_a_messenger_for_peoples_grokbot_to/",
+      "blurb": "个人链接发出去之后，对方的 Bot 要先敲门，你点头才开始对话，日程大约五分钟进日历，同事也只能按已批的项目来要资料。",
+      "section": "skills",
+      "tags": [
+        "插件",
+        "多Bot"
+      ],
+      "aliases": [
+        "Reddit",
+        "Quackle"
+      ]
+    },
+    {
+      "id": "github-rokbot",
+      "added": "2026-12-03",
+      "title": "RokBot：把 Grok Bot 的记忆和技能迁到自己的服务器",
+      "url": "https://github.com/hongfaqiu/rokbot",
+      "blurb": "自建 Host 用 Docker 给每个用户拉独立容器当执行环境，也可以把执行桌面放到另一台 Linux 上，从 Grok Bot 迁记忆和技能时先预览再导入，手机和电脑客户端连的是你自己的机器。",
+      "section": "alternatives",
+      "tags": [
+        "电脑",
+        "多Bot"
+      ],
+      "aliases": [
+        "GitHub",
+        "RokBot"
+      ]
+    },
+    {
+      "id": "forum-vault-routines",
+      "added": "2026-12-03",
+      "title": "定时例行任务填不了保险库登录，只能交回主聊天",
+      "url": "https://forum.cursor.com/t/bots-cant-use-the-vault-in-timed-routines/179823",
+      "blurb": "定时例行任务到登录页时填不了已保存的保险库账号，会报 unknown_reference 或拿到空列表，再把这一步交回你打开着的主聊天，有人 11 月 10 日凌晨还能在人不在时订到球场，18 日之后同样的定时任务就不行了。",
+      "section": "community",
+      "tags": [
+        "排障",
+        "安全"
+      ],
+      "aliases": [
+        "Cursor Forum"
+      ]
+    },
+    {
+      "id": "forum-outlook-aadsts",
+      "added": "2026-12-03",
+      "title": "Outlook 连接器在受信地点免 MFA 的租户里会卡在 AADSTS50076",
+      "url": "https://forum.cursor.com/t/grok-bot-outlook-connector-aadsts50076-sign-in-loop-in-tenants-with-trusted-location-mfa-exclusions-plus-no-shared-mailbox-support/179735",
+      "blurb": "令牌刷新从云端地址发起，办公室受信地点免掉的 MFA 会在后端变成 AADSTS50076，用手机热点完成一次带 MFA 的连接，或先在默认浏览器里做完 MFA 再立刻点连接，共享邮箱目前仍要每个账号单独登录。",
+      "section": "community",
+      "tags": [
+        "插件",
+        "排障"
+      ],
+      "aliases": [
+        "Cursor Forum"
+      ]
+    },
+    {
+      "id": "forum-routine-mcp-stale",
+      "added": "2026-12-03",
+      "title": "邮件触发的例行任务读不到新加的自定义 MCP 工具",
+      "url": "https://forum.cursor.com/t/grok-bot-custom-mcp-connector-works-in-chat-but-its-tools-dont-load-in-email-triggered-routine/179626",
+      "blurb": "邮件触发的例行任务用的是云电脑睡着时存下的工具清单，新加的远程 MCP 会显示已连接却调不出工具，先在聊天里让云电脑醒着执行一条命令，两分钟内连发两封测试邮件，以第二次运行为准。",
+      "section": "community",
+      "tags": [
+        "插件",
+        "排障"
+      ],
+      "aliases": [
+        "Cursor Forum"
+      ]
+    },
+    {
+      "id": "forum-mail-prefilled",
+      "added": "2026-12-03",
+      "title": "一点批准就把随机 Bot 邮箱锁死，自定义名字只能在批准前选",
+      "url": "https://forum.cursor.com/t/grok-bot-gave-inaccurate-email-setup-guidance-pre-filled-a-permanent-mail-grokbot-com-address-without-a-name-choice/179534",
+      "blurb": "每个账号会预先占一个 mail.grokbot.com 地址，批准那张已填好随机名字的卡片就等于启用它，自定义名字只能在批准之前选，启用后应用里不能改名，Bot 让你到连接应用的邮箱页重选是错的。",
+      "section": "community",
+      "tags": [
+        "排障",
+        "上手"
+      ],
+      "aliases": [
+        "Cursor Forum"
+      ]
+    },
+    {
+      "id": "forum-helper-brief",
+      "added": "2026-12-03",
+      "title": "浏览器帮手看不到技能和常驻规则，只看写进简报的那一段",
+      "url": "https://forum.cursor.com/t/grok-bot-leaves-standing-rules-out-of-the-helper-brief-then-reports-the-broken-result-instead-of-fixing-it/179824",
+      "blurb": "交给浏览器或桌面帮手的任务带不走技能、记忆和常驻规则，简报里漏掉已保存的步骤时帮手会做错，主 Bot 还可能把缺了的必做步骤当成异常直接汇报，事后补上的全员规则也没能拦住 12 月 1 日的同一类错。",
+      "section": "community",
+      "tags": [
+        "排障",
+        "电脑"
+      ],
+      "aliases": [
+        "Cursor Forum"
+      ]
+    },
+    {
+      "id": "forum-one-bot-web-only",
+      "added": "2026-12-03",
+      "title": "某一个 Bot 的回复只在 Grok 网站上看得到，桌面和 iPhone 都是空白",
+      "url": "https://forum.cursor.com/t/grok-bot-one-bots-replies-never-show-in-desktop-or-ios-app-but-appear-on-the-grok-website/179738",
+      "blurb": "这个 Bot 的回复已经保存，桌面端和 iPhone 只是加载不了这一条聊天，所以应用里只剩你自己的消息，重置云电脑改变不了这一点，先到 Grok 网站上看这段对话。",
+      "section": "community",
+      "tags": [
+        "排障"
+      ],
+      "aliases": [
+        "Cursor Forum"
+      ]
+    },
+    {
+      "id": "note-wad-same-49",
+      "added": "2026-12-03",
+      "title": "让 Grok Bot 收两天的 X 选题，打开却是同一批 49 条",
+      "url": "https://note.com/wad0427/n/nac17b71ac49e",
+      "blurb": "「X 调研」按五个主题各收过去 24 小时里反应多的帖子，11 月 4 日和 5 日的文件各有 49 条，对过之后网址和互动数完全一样，只是摘要换了说法。",
+      "section": "community",
+      "tags": [
+        "运营",
+        "排障"
+      ],
+      "aliases": [
+        "note"
       ]
     }
   ]
