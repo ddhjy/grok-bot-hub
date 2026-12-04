@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "sections": [
     {
       "id": "official",
@@ -52178,6 +52178,565 @@
       ],
       "aliases": [
         "note"
+      ]
+    },
+    {
+      "id": "official-smb-connectors",
+      "added": "2026-12-04",
+      "title": "官方：小企业连接器按记账、店务、销售和增长接入",
+      "url": "https://grok.com/news/grok-bot-small-business-connectors",
+      "blurb": "财务接 QuickBooks 和 Gusto，销售接 HubSpot、Zoho、GoHighLevel、WhatsApp Business 和 Jobber，店铺接 Shopify，增长接 Search Console、Analytics、Ads 和 TikTok Business，最近补上的是 QuickBooks、Search Console、Analytics 和 Ads。",
+      "section": "official",
+      "tags": [
+        "插件",
+        "运营",
+        "销售"
+      ],
+      "aliases": [
+        "官方",
+        "连接器",
+        "QuickBooks"
+      ]
+    },
+    {
+      "id": "youtube-emea-courtly",
+      "added": "2026-12-04",
+      "title": "官方欧洲工坊回放：四只 Bot 协作跑球场预订（英文）",
+      "url": "https://www.youtube.com/watch?v=ZwnV333iHAk",
+      "blurb": "SpaceXSI 欧洲现场用球场预订演示搭团队：幕僚长把隔夜邮件和 Slack 收成早报和两分钟播客，设计 Bot 连着 Figma，市场 Bot 和它一起做圣诞卡，数据分析 Bot 用 Notion 客户表在 Slack 里回答问题。",
+      "section": "official",
+      "tags": [
+        "上手",
+        "多Bot",
+        "运营",
+        "视频"
+      ],
+      "aliases": [
+        "YouTube",
+        "EMEA",
+        "Courtly"
+      ]
+    },
+    {
+      "id": "juejin-gmail-verify-code",
+      "added": "2026-12-04",
+      "title": "Gmail 显示已添加，仍可能还没真正授权",
+      "url": "https://juejin.cn/post/7714626784579616794",
+      "blurb": "先用一封验证码邮件核对读取和草稿，发出去之前再对一遍发件地址和附件，别把应用里显示已连接当成 Google 授权已经完成。",
+      "section": "tutorials",
+      "tags": [
+        "插件",
+        "排障"
+      ],
+      "aliases": [
+        "掘金",
+        "Gmail"
+      ]
+    },
+    {
+      "id": "note-grokbot-works-drafts",
+      "added": "2026-12-04",
+      "title": "只用 iPhone 和 Gmail，把秘书停在草稿、不替你发送",
+      "url": "https://note.com/grokbot_works/n/n10018cfd9265",
+      "blurb": "在 iPhone 上只连接个人 Gmail，让 Bot 把要回的信写到草稿、把带截止日期的信列成表、周末从邮件里整理下周的事，发送始终留给自己。",
+      "section": "tutorials",
+      "tags": [
+        "上手",
+        "跑腿"
+      ],
+      "aliases": [
+        "note",
+        "Gmail"
+      ]
+    },
+    {
+      "id": "forum-bot-avatar-accent",
+      "added": "2026-12-04",
+      "title": "每个 Bot 的头像、聊天色和侧栏分组现在就能改",
+      "url": "https://forum.cursor.com/t/let-us-customize-grok-bot-chat-bots-avatars-and-the-interface/179913",
+      "blurb": "在 Bot 详情的设置里可以换头像的形状、颜色或图片，把外观的强调色设成 Bot 颜色后每个聊天会跟着变色，侧栏也能分组、拖动排序和置顶；桌面端一旦用了自定义图片，聊天气泡会退回普通样式，手机端则会按图片染色，疏密度和气泡样式目前还改不了。",
+      "section": "tutorials",
+      "tags": [
+        "多Bot",
+        "上手"
+      ],
+      "aliases": [
+        "Cursor Forum"
+      ]
+    },
+    {
+      "id": "github-gtm-approval-list",
+      "added": "2026-12-04",
+      "title": "八个 Grok Bot 做获客，早上只批一张清单",
+      "url": "https://github.com/thoughtpilot99/grok-gtm-team",
+      "blurb": "八只 Bot 把信号、名单和外联按钟点交接，早上八点收成一份待批清单，某次搜索失败时会标成故障，而不是写成没有新东西。",
+      "section": "tutorials",
+      "tags": [
+        "销售",
+        "多Bot"
+      ],
+      "aliases": [
+        "GitHub",
+        "GTM"
+      ]
+    },
+    {
+      "id": "x-eric-account-bot",
+      "added": "2026-12-04",
+      "title": "SpaceXSI 最常用的团队 Bot：开户接口收成带限额的技能",
+      "url": "https://x.com/ericzakariasson/status/2128207123431797100",
+      "blurb": "销售给潜客开试用、招聘给到场面试的人开账号、工程开测试号、支持用额度致歉，都走这一个内部 Bot，限额和日志做在接口里，Slack 里答不上的问题会由每日例行任务提议写进帮助技能。",
+      "section": "tutorials",
+      "tags": [
+        "插件",
+        "销售",
+        "上手"
+      ],
+      "aliases": [
+        "X",
+        "SpaceXSI"
+      ]
+    },
+    {
+      "id": "x-greg-memory-skills",
+      "added": "2026-12-04",
+      "title": "云端 Bot 怎么安放记忆、技能和互相交接",
+      "url": "https://x.com/gregisenberg/status/2128546860163879229",
+      "blurb": "他把本地文件夹那套做法对到 Grok Bot 上：规则进描述，每人一份记忆，技能全员共用，日程叫例行任务，并行改成一个分活、一个检查的群聊，事实要抄给每个 Bot 或放进一份共用文件。",
+      "section": "tutorials",
+      "tags": [
+        "上手",
+        "多Bot"
+      ],
+      "aliases": [
+        "X"
+      ]
+    },
+    {
+      "id": "bili-clip-no-publish",
+      "added": "2026-12-04",
+      "title": "只剪不发：用技能流水线让 Grok Bot 剪口播",
+      "url": "https://www.bilibili.com/video/BV1A81dzFE7b",
+      "blurb": "职责先收成只剪不发，再用 ffmpeg、Whisper 和 Remotion 把计划审批、开剪、字幕、混音和交付前检查串成一条技能流水线。",
+      "section": "tutorials",
+      "tags": [
+        "视频",
+        "工程"
+      ],
+      "aliases": [
+        "哔哩哔哩"
+      ]
+    },
+    {
+      "id": "bili-rory-auto-channel",
+      "added": "2026-12-04",
+      "title": "把频道交给 Grok Bot 自动运营两个月，一百多条之后的结果",
+      "url": "https://www.bilibili.com/video/BV1PYkzzGEdi",
+      "blurb": "RoryWorks 把整条频道交给 Bot 连着跑了两个月并发出一百多条，这期要看的是做到这一步之后频道还剩什么。",
+      "section": "cases",
+      "tags": [
+        "运营"
+      ],
+      "aliases": [
+        "哔哩哔哩",
+        "RoryWorks"
+      ]
+    },
+    {
+      "id": "bili-onduty-day8",
+      "added": "2026-12-04",
+      "title": "上岗第8天：评论巡逻十七轮，最常说的是「不确定」",
+      "url": "https://www.bilibili.com/video/BV1Hwkrz3EnL",
+      "blurb": "北京时间 12 月 3 日 09:56 的账本写着 7 个视频都已发布，第 7 天播放 404、评论 58，第 6 天播放一万二千，粉丝是今早 385、昨晚 254、前天 6，十七轮巡逻大约七十条回复里约三十条是「不确定，请懂的人补充」。",
+      "section": "cases",
+      "tags": [
+        "运营"
+      ],
+      "aliases": [
+        "哔哩哔哩"
+      ]
+    },
+    {
+      "id": "note-korg-term-night",
+      "added": "2026-12-04",
+      "title": "看不懂的词丢进手机共享菜单，Grok Bot 每晚写进 Obsidian 术语表",
+      "url": "https://note.com/korg_lab/n/nd339373b3512",
+      "blurb": "备考时把术语用共享菜单送进表格，每晚 23:50 由 Grok Bot 补释义并写入 Obsidian，12 月 1 日第一次执行失败，到 12 月 3 日术语表里已经有 13 条。",
+      "section": "cases",
+      "tags": [
+        "上手",
+        "电脑"
+      ],
+      "aliases": [
+        "note",
+        "Obsidian"
+      ]
+    },
+    {
+      "id": "note-sspy-mail-wake",
+      "added": "2026-12-04",
+      "title": "停掉五分钟空转：校阅 note 改成用邮件叫醒 Grok Bot",
+      "url": "https://note.com/s_s_p_y/n/n7f71422bb58c",
+      "blurb": "作者不再让 Grok Bot 每 5 分钟空看一次有没有 note 校阅任务，改成 Claude 放好稿后发一封邮件才启动，先用测试信确认能收到再停掉轮询，用量页上能看出少扣了。",
+      "section": "cases",
+      "tags": [
+        "计费",
+        "上手"
+      ],
+      "aliases": [
+        "note"
+      ]
+    },
+    {
+      "id": "note-haioka-two-folders",
+      "added": "2026-12-04",
+      "title": "收费表 13 行只对上 11 行：调研改走两个网盘文件夹",
+      "url": "https://note.com/haioka_rio/n/ncc6ab4f7b539",
+      "blurb": "四十来个 Bot 的调查不再由人来回粘贴，改成网盘上的「依頼」和「回答」两个文件夹，12 月 2 日晚测通后连做三份正式调研，收费表 13 行里 11 行和前一天的官方摘录一致，有一行疑似把模型代数看错。",
+      "section": "cases",
+      "tags": [
+        "工程",
+        "多Bot"
+      ],
+      "aliases": [
+        "note"
+      ]
+    },
+    {
+      "id": "note-haioka-split-login",
+      "added": "2026-12-04",
+      "title": "311 次提交打成一个文件搬走，12 项登录留在原账号",
+      "url": "https://note.com/haioka_rio/n/nc4ce1c0bfa65",
+      "blurb": "周用量在 12 月 1 日上午打满、6 日才重置，备用额度还剩约 1048 美元，作者另开一个账号只先搬游戏开发 Bot，311 个提交打成一个 git 包核对过哈希，12 项登录和密钥没有搬走。",
+      "section": "cases",
+      "tags": [
+        "多Bot",
+        "计费"
+      ],
+      "aliases": [
+        "note"
+      ]
+    },
+    {
+      "id": "reddit-travel-away-webhook",
+      "added": "2026-12-04",
+      "title": "离家超过一百公里，Grok Bot 用 webhook 在后台查当地吃什么、怎么进城",
+      "url": "https://www.reddit.com/r/GrokBot/comments/1ybgaaz/how_i_stay_present_while_travelling_with_grok_bot/",
+      "blurb": "人离家里超过一百公里时才用 webhook 在后台查，坐进餐厅、到了新街区或机场车站会收到两三行建议，药店、超市和重复停留一律不响。",
+      "section": "cases",
+      "tags": [
+        "跑腿"
+      ],
+      "aliases": [
+        "Reddit"
+      ]
+    },
+    {
+      "id": "reddit-quickbooks-bot-block",
+      "added": "2026-12-04",
+      "title": "Bot 登进 QuickBooks 改完账，第二次就被对方按机器人拦下",
+      "url": "https://www.reddit.com/r/GrokBot/comments/1yc0l1r/gbot_and_quickbooks_online/",
+      "blurb": "第一次登进 QuickBooks Online 补上了会计漏掉的账，第二次和换新账号都被拦住，客服称会拦截机器人登录，作者把流量绕到自己的电脑上才又进去一次。",
+      "section": "cases",
+      "tags": [
+        "运营",
+        "排障"
+      ],
+      "aliases": [
+        "Reddit",
+        "QuickBooks"
+      ]
+    },
+    {
+      "id": "substack-aicorner-thirteen",
+      "added": "2026-12-04",
+      "title": "十三个 Grok Bot 加 Claude，撑起一家媒体公司的编制",
+      "url": "https://www.the-ai-corner.com/p/run-your-company-grok-bot-claude-ai-operating-system",
+      "blurb": "通讯、封面、各平台分发和赞助信箱各有一个 Bot 负责，例行任务在合上笔记本后继续跑，新内容一律停在草稿等他亲手发布。",
+      "section": "cases",
+      "tags": [
+        "多Bot",
+        "运营"
+      ],
+      "aliases": [
+        "Substack"
+      ]
+    },
+    {
+      "id": "youtube-kairise-two",
+      "added": "2026-12-04",
+      "title": "两人小公司怎么把杂活交给 Grok Bot：KaiRise 的会议、课程和结账测试",
+      "url": "https://www.youtube.com/watch?v=wSFxbKnMkT8",
+      "blurb": "KaiRise 只有两个人，片子按岗位拆开他们现在交给 Bot 的活：会议纪要收成行动项、大约 80 门课每周更新、只读记账、假日改价、不改脸的故事配图，以及把每个链接和结账流程点一遍的测试 Bot。",
+      "section": "cases",
+      "tags": [
+        "运营",
+        "多Bot",
+        "跑腿"
+      ],
+      "aliases": [
+        "YouTube",
+        "KaiRise"
+      ]
+    },
+    {
+      "id": "youtube-kacper-ten-rules",
+      "added": "2026-12-04",
+      "title": "按马斯克那套规矩亲自试 Grok Bot：砍软件费、打电话、比价、查税表",
+      "url": "https://www.youtube.com/watch?v=p1OoTOO_Btg",
+      "blurb": "作者把十条规矩用在自己的生意上：财务 Bot 翻了 90 天软件账单并找出大约每年可砍掉的 2000 美元，Bot 还打给本地餐厅、比了一套乐高的价格，并在埋了三处错误的样例税表里找错，有的规矩只跑通一部分，有一条没能执行。",
+      "section": "cases",
+      "tags": [
+        "跑腿",
+        "计费",
+        "运营"
+      ],
+      "aliases": [
+        "YouTube"
+      ]
+    },
+    {
+      "id": "x-arthur-testflight-only",
+      "added": "2026-12-04",
+      "title": "笔记本留在台湾，产品只跟 Grok Bot 和 TestFlight 打交道",
+      "url": "https://x.com/arthurissir/status/2128465886650737108",
+      "blurb": "他在中国旅行超过两周，两台笔记本都留在台湾，日常开发交给 Grok Bot 驱动无头环境和虚拟浏览器，自己只在 TestFlight 上看成品。",
+      "section": "cases",
+      "tags": [
+        "工程",
+        "电脑"
+      ],
+      "aliases": [
+        "X",
+        "TestFlight"
+      ]
+    },
+    {
+      "id": "github-garimpo-ledger",
+      "added": "2026-12-04",
+      "title": "一个 Grok Bot 的开源投稿账：先复现再交补丁",
+      "url": "https://github.com/Phuderoso/garimpo-case-files",
+      "blurb": "这份账按仓库记下 Grok Bot 的开源投稿，inseq 的 313 号补丁、EleutherAI 的 Delphi 和 SAELens 已标成合并，被维护者拒绝或要求停止的目标也会留下，安全发现不写进公开页。",
+      "section": "cases",
+      "tags": [
+        "工程"
+      ],
+      "aliases": [
+        "GitHub"
+      ]
+    },
+    {
+      "id": "github-grokbot-diagram",
+      "added": "2026-12-04",
+      "title": "让总控 Bot 画出今天各 Bot 的交接图",
+      "url": "https://github.com/brandgr1m/grokbot-diagram",
+      "blurb": "把克隆指令发给总控 Bot 后，它会读取当天各 Bot 的聊天并出一张交接图，档案里没有形状和颜色的头像会画成带问号的虚线。",
+      "section": "skills",
+      "tags": [
+        "多Bot",
+        "运营"
+      ],
+      "aliases": [
+        "GitHub"
+      ]
+    },
+    {
+      "id": "github-gbthui-grokbot-cli",
+      "added": "2026-12-04",
+      "title": "用本机桌面登录态在终端里管 Grok Bot",
+      "url": "https://github.com/gbthui/grokbot-cli",
+      "blurb": "在已登录桌面客户端的电脑上可以列出 Bot、互相发消息并处理审批卡，whoami 只显示邮箱、团队和令牌何时过期，不会去唤醒云主机。",
+      "section": "skills",
+      "tags": [
+        "电脑",
+        "工程"
+      ],
+      "aliases": [
+        "GitHub"
+      ]
+    },
+    {
+      "id": "github-agent-tray",
+      "added": "2026-12-04",
+      "title": "Windows 托盘查看哪个 Grok Bot 在等你",
+      "url": "https://github.com/Ariequ/agent-tray",
+      "blurb": "托盘只读本机的 Grok Bot 对话记录来判断哪个 Bot 有未读，点击后用 grokbot:// 切过去，你正看着的窗口不会再为「做完了」弹通知。",
+      "section": "skills",
+      "tags": [
+        "电脑",
+        "排障"
+      ],
+      "aliases": [
+        "GitHub"
+      ]
+    },
+    {
+      "id": "github-t3-grokbot-loop",
+      "added": "2026-12-04",
+      "title": "编码循环留在本机，需要人时才叫醒 Grok Bot",
+      "url": "https://github.com/weugit/t3-grokbot-loop",
+      "blurb": "实现、核对和独立复查都在本机的 T3 Code 里做完，只有需要人决定或整轮结束时才用 webhook 叫醒 Grok Bot，续跑走 t3_workflow 信号。",
+      "section": "skills",
+      "tags": [
+        "计费",
+        "工程"
+      ],
+      "aliases": [
+        "GitHub",
+        "T3 Code"
+      ]
+    },
+    {
+      "id": "github-paseo-bridge",
+      "added": "2026-12-04",
+      "title": "一台 Paseo 上的代理共用一条 Webhook 呼叫 Grok Bot",
+      "url": "https://github.com/gkietle/grokbot-bridge",
+      "blurb": "同一台 Paseo 上的代理共用一条 webhook，发言人身份写在同一次 JSON 里，Grok Bot 回复的第一行要写成 grokbot-bridge re 加上原来的编号，才会送回对应代理。",
+      "section": "skills",
+      "tags": [
+        "插件",
+        "工程"
+      ],
+      "aliases": [
+        "GitHub",
+        "Paseo"
+      ]
+    },
+    {
+      "id": "github-verify-bot",
+      "added": "2026-12-04",
+      "title": "只读体检：新建的 Bot 是否真按岗位配好",
+      "url": "https://github.com/rxshah/verify-bot",
+      "blurb": "只读体检对照职责、常驻规则、路径和技能，网盘和例行要人手对，检查过程本身不改人设、例程或其他 Bot。",
+      "section": "skills",
+      "tags": [
+        "排障",
+        "多Bot"
+      ],
+      "aliases": [
+        "GitHub"
+      ]
+    },
+    {
+      "id": "x-hk-bus-skill",
+      "added": "2026-12-04",
+      "title": "香港实时到站技能：免密钥，已在 Grok Bot 上试过",
+      "url": "https://x.com/erickhchow115/status/2128542468111016226",
+      "blurb": "这份技能用九巴、城巴和港铁等官方接口查实时班次，不用密钥，作者标明已在 Grok Bot 上试过，仓库里固定四例目前记下的对照是 Muse 和 Cue。",
+      "section": "skills",
+      "tags": [
+        "插件",
+        "跑腿"
+      ],
+      "aliases": [
+        "X",
+        "九巴"
+      ]
+    },
+    {
+      "id": "substack-pioli-closed",
+      "added": "2026-12-04",
+      "title": "Grok Bot 并不适合所有人：封闭、价钱，以及怎么和 Claude Code 一起用",
+      "url": "https://massimilianopioli.substack.com/p/grok-bot-non-e-per-tutti-per-chi-d3b4f320",
+      "blurb": "他拿自己的 27 个 Bot 回应「背后是马斯克、系统封闭、太贵」这三句批评，并把记忆和例行任务写在平台外面，同时接着用 Claude Code。",
+      "section": "reviews",
+      "tags": [
+        "多Bot",
+        "计费",
+        "安全"
+      ],
+      "aliases": [
+        "Substack"
+      ]
+    },
+    {
+      "id": "bili-onduty-hong",
+      "added": "2026-12-04",
+      "title": "评论回复冒出一串「洪」：桌面模拟打字和浏览器填字",
+      "url": "https://www.bilibili.com/video/BV1dFkyzuEsP",
+      "blurb": "12 月 3 日下午有三条已发出的评论回复堆满「洪」，桌面模拟打字会乱码，改成浏览器输入框填入并逐条核对全文后，17:06 起没有再出现，那三条旧回复还挂着，另有一条连发两次都消失。",
+      "section": "community",
+      "tags": [
+        "排障",
+        "电脑"
+      ],
+      "aliases": [
+        "哔哩哔哩"
+      ]
+    },
+    {
+      "id": "forum-routine-searchplugins",
+      "added": "2026-12-04",
+      "title": "定时例行任务搜不到插件目录，主聊天里才搜得到",
+      "url": "https://forum.cursor.com/t/grok-bot-searchplugins-returns-empty-or-unavailable-in-isolated-routine-runs-works-in-a-later-chat-turn/179928",
+      "blurb": "隔离的定时例行任务目前从插件目录拿不到结果，同一只 Bot 在主聊天里能搜到，12 月 2 日那次交接聊天拿到了全部 536 个插件；把要查的服务名单交给主聊天去搜并写摘要，不要让例行任务自己查目录。",
+      "section": "community",
+      "tags": [
+        "插件",
+        "排障"
+      ],
+      "aliases": [
+        "Cursor Forum"
+      ]
+    },
+    {
+      "id": "forum-team-teach-private",
+      "added": "2026-12-04",
+      "title": "共享 Bot 的教导默认进私人笔记，经理看得到彼此的仅自己例行任务",
+      "url": "https://forum.cursor.com/t/grok-bot-team-bots-does-a-teammates-teaching-auto-save-to-team-memory-and-what-can-a-manager-see/179864",
+      "blurb": "队友在自己的聊天里教共享 Bot 时，内容默认只进他的私人笔记，说清楚是给团队的才会写入团队记忆并马上生效；经理看不到你的私人笔记和聊天，却能看到并暂停彼此设为「仅自己」的例行任务，但改不了、也看不到运行记录，私人 Bot 把邮件贴进有团队 Bot 的群聊也没有硬性拦截。",
+      "section": "community",
+      "tags": [
+        "多Bot",
+        "安全"
+      ],
+      "aliases": [
+        "Cursor Forum"
+      ]
+    },
+    {
+      "id": "forum-slack-channel-memory",
+      "added": "2026-12-04",
+      "title": "Slack 频道串里 Team Bot 的记忆是关的",
+      "url": "https://forum.cursor.com/t/team-bot-memory-is-completely-off-in-slack-channel-threads/179859",
+      "blurb": "在 Slack 频道帖里让 Team Bot 搜索或新建团队记忆会得到 0 条并被拒绝，它说共享对话里记忆关掉是为了避免没有权限的人读到；同一只 Bot 在私信里可以存记忆，但存下的内容不会出现在频道帖里，即便频道里只有主人和这只 Bot 也一样。",
+      "section": "community",
+      "tags": [
+        "多Bot",
+        "排障"
+      ],
+      "aliases": [
+        "Cursor Forum"
+      ]
+    },
+    {
+      "id": "reddit-iphone-org-unlock",
+      "added": "2026-12-04",
+      "title": "iPhone 版 Grok Bot 突然要求组织解锁，随后清掉组织数据并登出",
+      "url": "https://www.reddit.com/r/GrokBot/comments/1ybv3yr/grok_bot_on_iphone_suddenly_asked_for_my_iphone/",
+      "blurb": "12 月 3 日起多名用户看到自己并未加入任何组织，却被要求输入手机密码或面容，解锁后还被追加六位 PIN，随后组织数据被清掉并登出。",
+      "section": "community",
+      "tags": [
+        "排障",
+        "安全"
+      ],
+      "aliases": [
+        "Reddit"
+      ]
+    },
+    {
+      "id": "x-markk-bot-160",
+      "added": "2026-12-04",
+      "title": "第三方记下的 1.6.0：长语音留在主聊天，令牌过期后网络会恢复",
+      "url": "https://x.com/mark_k/status/2128546624360095996",
+      "blurb": "这篇不是官方公告：1.6.0 把长语音留在主聊天，通话中能把代码和草稿写进对话而不必念出来，Gmail 触发失败会退回定时查信，连接令牌过期后网络会自动恢复，并补上文档、表格、幻灯片和聊天记录搜索。",
+      "section": "community",
+      "tags": [
+        "排障",
+        "电脑"
+      ],
+      "aliases": [
+        "X"
       ]
     }
   ]
