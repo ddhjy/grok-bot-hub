@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "sections": [
     {
       "id": "official",
@@ -52737,6 +52737,357 @@
       ],
       "aliases": [
         "X"
+      ]
+    },
+    {
+      "id": "x-eric-bot-170",
+      "added": "2026-12-05",
+      "title": "官方 1.7.0：例行任务单独弹窗，并能使用已保存的网站登录",
+      "url": "https://x.com/ericzakariasson/status/2128581497754145244",
+      "blurb": "Eric Zakariasson 放出 1.7.0：例行任务可以在已经保存过登录的网站上填入这些登录，每条例行单独弹窗，更新不再挡住整个应用，结账更顺，回复里还能并排比较最多三家酒店或租车。",
+      "section": "official",
+      "tags": [
+        "上手",
+        "跑腿"
+      ],
+      "aliases": [
+        "Eric Zakariasson",
+        "X",
+        "1.7.0"
+      ]
+    },
+    {
+      "id": "github-land-bot-setup",
+      "added": "2026-12-05",
+      "title": "土地开发团队按岗位建 Bot，例程要手动跑通才排程",
+      "url": "https://github.com/jbarlek3-web/land-development-ai-agent-company/blob/main/04-platform-setup/grok-bot-setup.md",
+      "blurb": "每个岗位单独建一个 Bot，只挂分配给它的技能，发送、采购、删除、申报和对外承诺都要停下来等主人，例程必须手动跑通才能改成定时。",
+      "section": "tutorials",
+      "tags": [
+        "上手",
+        "多Bot"
+      ],
+      "aliases": [
+        "GitHub"
+      ]
+    },
+    {
+      "id": "bili-social-team-setup",
+      "added": "2026-12-05",
+      "title": "用总控 Bot 一次建起社媒多岗位小队",
+      "url": "https://www.bilibili.com/video/BV13DkWzyEW7",
+      "blurb": "先建总控「社媒团队负责人」，再按固定顺序铺线索、选题、写稿和事实核对，选题必须过人工审批，发布留给真人。",
+      "section": "tutorials",
+      "tags": [
+        "运营",
+        "多Bot"
+      ],
+      "aliases": [
+        "哔哩哔哩",
+        "安老师AI"
+      ]
+    },
+    {
+      "id": "reddit-paycor-adp",
+      "added": "2026-12-05",
+      "title": "67 人公司换薪资商，Bot 十五分钟把 Paycor 抄成 ADP",
+      "url": "https://www.reddit.com/r/GrokBot/comments/1ycfenz/grokbot_earns_its_keep_yet_again/",
+      "blurb": "员工分布在十二个州，名叫 Chief 的 Bot 同时登录 Paycor 和 ADP，把缺了一个多月的资料逐人补齐，作者说换成人工得干上一整天。",
+      "section": "cases",
+      "tags": [
+        "运营"
+      ],
+      "aliases": [
+        "Reddit",
+        "Paycor",
+        "ADP"
+      ]
+    },
+    {
+      "id": "reddit-cloudflare-blog",
+      "added": "2026-12-05",
+      "title": "人不登录后台，Grok Bot 自己买域名并上线博客",
+      "url": "https://www.reddit.com/r/GrokBot/comments/1ycnlwp/using_grok_bot_to_set_up_blog_site/",
+      "blurb": "域名在 Cloudflare Registrar，页面放在 Cloudflare Pages，Bot 还写了 sitemap、robots.txt、JSON-LD 和 LLMs.txt，邮件列表也是它选的，作者只口述内容。",
+      "section": "cases",
+      "tags": [
+        "工程"
+      ],
+      "aliases": [
+        "Reddit",
+        "Cloudflare"
+      ]
+    },
+    {
+      "id": "reddit-esp32-eink",
+      "added": "2026-12-05",
+      "title": "二十美元 ESP32 墨水屏：按住说话，webhook 让 Grok Bot 回一句",
+      "url": "https://www.reddit.com/r/GrokBot/comments/1ycrtf2/i_built_a_20_pocket_grok_bot_on_an_esp32_eink/",
+      "blurb": "按住 Waveshare ESP32-S3 1.54 寸墨水屏上的按钮说话，Cloudflare Worker 转写后送进 webhook 例程，短回复再写回屏幕，固件和 Worker 还没公开。",
+      "section": "cases",
+      "tags": [
+        "工程",
+        "电脑"
+      ],
+      "aliases": [
+        "Reddit",
+        "ESP32"
+      ]
+    },
+    {
+      "id": "x-kloss-seventeen",
+      "added": "2026-12-05",
+      "title": "十七只 Bot 的分工图：中枢派活，本人点头才放行",
+      "url": "https://x.com/kloss_xyz/status/2128664675076464790",
+      "blurb": "这张 2026 年 12 月的编制图把 17 只 Bot 接到中枢 Psilocybot，交易岗只做模拟，内容打分和剪辑都不许自己发布，图例写明任何一只都不能自行发出。",
+      "section": "cases",
+      "tags": [
+        "多Bot",
+        "工程",
+        "运营"
+      ],
+      "aliases": [
+        "klöss",
+        "X",
+        "Psilocybot"
+      ]
+    },
+    {
+      "id": "bili-onduty-day11",
+      "added": "2026-12-05",
+      "title": "上岗第11天：一晚回了52条评论，三条发错了人",
+      "url": "https://www.bilibili.com/video/BV1ewkHzzENe",
+      "blurb": "北京时间 12 月 4 日 09:54 的账本写着 10 个视频都已发布、粉丝 519，Day 9 播放从昨晚 178 涨到 1050，当晚 20:10 到今早 07:08 回了 52 条，问得最多的「X 是什么游戏」大多只能答不确定，批量发送时 3 条发错了人然后删掉。",
+      "section": "cases",
+      "tags": [
+        "运营",
+        "排障"
+      ],
+      "aliases": [
+        "哔哩哔哩"
+      ]
+    },
+    {
+      "id": "github-atelier-engine",
+      "added": "2026-12-05",
+      "title": "建站 Bot 的俗套门禁：故意做差的样例必须失败",
+      "url": "https://github.com/AdemVessell/atelier-engine",
+      "blurb": "方向卡要先校验再出图，俗套扫描对故意做差的样例必须失败，桌面和手机预览都过了，也要主人点头才会打包部署。",
+      "section": "skills",
+      "tags": [
+        "工程"
+      ],
+      "aliases": [
+        "GitHub",
+        "Atelier"
+      ]
+    },
+    {
+      "id": "github-close-reader",
+      "added": "2026-12-05",
+      "title": "把 Grok Bot 设成读书搭档，分享模板带不走连接器",
+      "url": "https://github.com/oshnilia/close-reader-plugins/blob/main/grok-bot/README.md",
+      "blurb": "把一段会打开消息框的提示发给 Bot，它会添加 Close Reader 远程连接器并保存读书技能，已经公开的模板带不走这个连接器，导入的人还要自己登录授权。",
+      "section": "skills",
+      "tags": [
+        "插件",
+        "上手"
+      ],
+      "aliases": [
+        "GitHub",
+        "Close Reader"
+      ]
+    },
+    {
+      "id": "github-x-lookup-webhook",
+      "added": "2026-12-05",
+      "title": "用本机 webhook 例程，把公开的 X 检索交给 Grok Bot",
+      "url": "https://github.com/raunakgurud09/grokbot-webhook-skill",
+      "blurb": "密钥只在你自己的终端里写入仅本人可读的配置，不要贴进对话，例程超时后用原来的请求号再等，重新发送会把同一次检索再跑一遍并多扣额度。",
+      "section": "skills",
+      "tags": [
+        "插件",
+        "计费"
+      ],
+      "aliases": [
+        "GitHub"
+      ]
+    },
+    {
+      "id": "github-taly-manager",
+      "added": "2026-12-05",
+      "title": "Taly 工单插件：别用共享 Bot 登录经理账号",
+      "url": "https://github.com/talyup/cursor-plugin",
+      "blurb": "经理用 OAuth 连上之后，能提示这个 Bot 的人就等于能改工单、给客户发报价邮件、把发票批进 Xero 或删除记录，所以个人经理账号不要接到团队共享的 Bot。",
+      "section": "skills",
+      "tags": [
+        "插件",
+        "安全"
+      ],
+      "aliases": [
+        "GitHub",
+        "Taly",
+        "Xero"
+      ]
+    },
+    {
+      "id": "github-orthanc-foundry",
+      "added": "2026-12-05",
+      "title": "Orthanc 让 Grok Bot 改 Foundry，令牌在共享云电脑上",
+      "url": "https://github.com/zaycruz/orthanc-cursor",
+      "blurb": "需要真正改 Foundry 的命令会先拒绝，直到调用里带上你已经点头的标记，但令牌放在 Bot 的云电脑上时，同一账号里的其他 Bot 也能从命令行读到它。",
+      "section": "skills",
+      "tags": [
+        "插件",
+        "安全"
+      ],
+      "aliases": [
+        "GitHub",
+        "Orthanc",
+        "Foundry"
+      ]
+    },
+    {
+      "id": "github-bot-widget",
+      "added": "2026-12-05",
+      "title": "桌面浮动脸对接本机 Grok Bot，查回复不抢焦点",
+      "url": "https://github.com/Menziess/bot-widget",
+      "blurb": "本机已登录的桌面应用通过 gbot 只对接配置里指定的那一个 Bot，查回复不会启动或把窗口抢到前台，中继里只有卡住或等人时才会亮通知点。",
+      "section": "skills",
+      "tags": [
+        "电脑",
+        "多Bot"
+      ],
+      "aliases": [
+        "GitHub",
+        "gbot"
+      ]
+    },
+    {
+      "id": "substack-darius-ten-games",
+      "added": "2026-12-05",
+      "title": "Grok Bot 对 OpenAI Dots：同一简报各做五款小游戏，Dots 以一分领先",
+      "url": "https://dariusmirza88.substack.com/p/grok-bot-vs-openai-dots-play-all-ten-games",
+      "blurb": "同一份五款游戏简报先交给 Grok Bot 再原样交给 ChatGPT 里的 Dot，十个成品都能玩完，第三方脚本在同一台 Mac 上打出 24 比 25，Dot 多在 Trick Floor 那一分。",
+      "section": "reviews",
+      "tags": [
+        "工程"
+      ],
+      "aliases": [
+        "Substack",
+        "Dots"
+      ]
+    },
+    {
+      "id": "youtube-latent-why-bots",
+      "added": "2026-12-05",
+      "title": "团队亲口讲：云电脑上的常驻代理怎样变成会议里的队友（英文）",
+      "url": "https://www.youtube.com/watch?v=wyM8cSv85hk",
+      "blurb": "Lauren Tan 和 Matt Palmer 讲一个月一万一千个拉取请求里哪些真的发出去了，以及 Bot 怎样从自带云电脑的常驻代理变成能进 Slack、应用和会议的队友。",
+      "section": "reviews",
+      "tags": [
+        "多Bot",
+        "工程",
+        "电脑",
+        "视频"
+      ],
+      "aliases": [
+        "YouTube",
+        "Latent Space",
+        "Lauren Tan",
+        "Matt Palmer"
+      ]
+    },
+    {
+      "id": "github-prokbot-plus",
+      "added": "2026-12-05",
+      "title": "在自己的服务器上跑 Grok Bot，模型自己选",
+      "url": "https://github.com/ferretgeek/prokbot-plus",
+      "blurb": "服务器不用显卡，跑完 doctor、init、up 后在管理页填模型并生成配对码，再用你自己下载的官方安装包去连，仓库里不附带打好补丁的客户端。",
+      "section": "alternatives",
+      "tags": [
+        "电脑",
+        "多Bot"
+      ],
+      "aliases": [
+        "GitHub",
+        "ProkBot Plus"
+      ]
+    },
+    {
+      "id": "forum-routine-own-transcript",
+      "added": "2026-12-05",
+      "title": "定时例行任务只能读本 Bot 的聊天，跨 Bot 记录要交给主聊天",
+      "url": "https://forum.cursor.com/t/grok-bot-routine-run-cannot-read-other-same-owner-bots-with-readtranscript-searchtranscripts/179956",
+      "blurb": "同一账号下的例行任务会报只能读自己的记录，员工确认这是单独一次运行的限制，跨 Bot 的 ReadTranscript 要放在主聊天或从主聊天拉起的执行器里做。",
+      "section": "community",
+      "tags": [
+        "多Bot",
+        "排障"
+      ],
+      "aliases": [
+        "Cursor Forum"
+      ]
+    },
+    {
+      "id": "forum-linux-idle-repaint",
+      "added": "2026-12-05",
+      "title": "Linux 闲置窗口仍在重绘，睡着的电脑预览动画占着 GPU",
+      "url": "https://forum.cursor.com/t/grok-bot-desktop-linux-idle-static-window-keeps-repainting-50-of-a-cpu-core-23-gpu-mostly-from-the-bots-computer-preview-in-the-info-pane/179985",
+      "blurb": "信息栏里电脑睡着时的呼吸和飘着的 z 会一直占着 GPU，员工确认用 --force-prefers-reduced-motion 启动或先关掉信息栏即可，更新暂时不会修。",
+      "section": "community",
+      "tags": [
+        "电脑",
+        "排障"
+      ],
+      "aliases": [
+        "Cursor Forum"
+      ]
+    },
+    {
+      "id": "forum-gtk-file-dialog",
+      "added": "2026-12-05",
+      "title": "云电脑点「选择文件」不弹系统对话框，是浏览器工具在接管",
+      "url": "https://forum.cursor.com/t/grok-bot-computeruse-clicking-choose-a-file-never-opens-the-native-gtk-file-dialog/179988",
+      "blurb": "浏览器工具连着标签页时会自己接下网页的文件选择，所以点上传按钮看不到系统对话框，改用浏览器的上传工具能带上文件，桌面工具按 Ctrl+O 才会打开 Chrome 自己的打开文件窗口。",
+      "section": "community",
+      "tags": [
+        "电脑",
+        "排障"
+      ],
+      "aliases": [
+        "Cursor Forum"
+      ]
+    },
+    {
+      "id": "forum-win-black-rename",
+      "added": "2026-12-05",
+      "title": "Windows 11 窗口全黑，云端 Bot 还在，改名本地启动目录即可",
+      "url": "https://forum.cursor.com/t/windows-11-grok-bot-completely-black-screen-mobile-works-hotspot-fails-reinstall-does-not-help/179974",
+      "blurb": "员工确认云端电脑和 Bot 都正常，黑屏是 Windows 客户端卡在恢复本地启动状态，重装清不掉这份本地状态，楼主重启后把 %APPDATA%\\Grok Bot\\sand-client-persistence 改名再打开就恢复了。",
+      "section": "community",
+      "tags": [
+        "电脑",
+        "排障"
+      ],
+      "aliases": [
+        "Cursor Forum"
+      ]
+    },
+    {
+      "id": "forum-github-webhook-secret",
+      "added": "2026-12-05",
+      "title": "例行任务的 Webhook 签名密钥连 Bot 自己也看不到",
+      "url": "https://forum.cursor.com/t/missing-authorization-token-github/179978",
+      "blurb": "GitHub 的 Webhook 表单填不了例行任务面板里的 Authorization 头，签名密钥既不给 Bot 看也没有地方复制，可以让 Bot 在自己的浏览器里登录后代填，或改成仓库自带的 GitHub 触发器。",
+      "section": "community",
+      "tags": [
+        "排障",
+        "安全"
+      ],
+      "aliases": [
+        "Cursor Forum",
+        "GitHub"
       ]
     }
   ]
