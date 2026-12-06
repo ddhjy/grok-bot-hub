@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "sections": [
     {
       "id": "official",
@@ -53485,6 +53485,323 @@
       ],
       "aliases": [
         "Cursor Forum"
+      ]
+    },
+    {
+      "id": "forum-dns-quad9",
+      "added": "2026-12-07",
+      "title": "云电脑把 DNS 改成 9.9.9.9 后，外网会整段断掉",
+      "url": "https://forum.cursor.com/t/grok-bot-computer-has-no-internet-since-dec-1-update-and-reset-dont-replace-it-same-as-179472-ticket-t-l93745/180088",
+      "blurb": "员工核对后发现不是中继掉线，也没有第二台电脑，这台电脑把每个域名都问到 9.9.9.9，而 Bot 电脑只能用内置解析器，把 nameserver 写回 10.0.0.2 就能恢复，若文件又变回去就要查当天装上的 DHCP 或 dnsmasq。",
+      "section": "community",
+      "tags": [
+        "电脑",
+        "排障"
+      ],
+      "aliases": [
+        "Cursor Forum",
+        "DNS"
+      ]
+    },
+    {
+      "id": "forum-tailscale-plugin-only",
+      "added": "2026-12-07",
+      "title": "尾巴网上的设备不在云电脑里，别自己装客户端",
+      "url": "https://forum.cursor.com/t/how-can-i-update-the-grok-bot-s-tailscale-version/180091",
+      "blurb": "员工说明重连不会改版本，目前仍是 1.104.6，设备跑在他们那边，自己把 Tailscale 装进云电脑会在休眠时掉线，更新电脑还会清掉安装，断开时也没有插件那种几秒内切断的保护。",
+      "section": "community",
+      "tags": [
+        "插件",
+        "电脑",
+        "安全"
+      ],
+      "aliases": [
+        "Cursor Forum",
+        "Tailscale"
+      ]
+    },
+    {
+      "id": "forum-aws-mcp-card",
+      "added": "2026-12-07",
+      "title": "自定义 aws_mcp 的重连卡片会被画成 AWS Core",
+      "url": "https://forum.cursor.com/t/grok-bot-keeps-labeling-the-custom-aws-mcp-connector-as-marketplace-aws-core/180087",
+      "blurb": "员工说卡片按名字去对目录，aws_mcp 因此用上了 AWS 插件的名字、标志和已验证徽章，点授权只会重新登入你自己的连接器，并不会装上 AWS Core，iOS 上的「还没添加」也是错的状态。",
+      "section": "community",
+      "tags": [
+        "插件",
+        "排障"
+      ],
+      "aliases": [
+        "Cursor Forum",
+        "AWS"
+      ]
+    },
+    {
+      "id": "forum-routine-sibling-read",
+      "added": "2026-12-07",
+      "title": "例行运行读不到同一只 Bot 上的其他例行任务",
+      "url": "https://forum.cursor.com/t/grok-bot-let-a-routine-run-read-other-routines-on-the-same-bot/180103",
+      "blurb": "12 月 6 日一次同步运行被拒，报错写明例行运行只能读启动它的那一条，同一条查询在主聊天里能做成，要比对同一只 Bot 上其他任务的提示词，还得交回主聊天去做。",
+      "section": "community",
+      "tags": [
+        "工程",
+        "排障"
+      ],
+      "aliases": [
+        "Cursor Forum"
+      ]
+    },
+    {
+      "id": "github-pinchbox-mcp",
+      "added": "2026-12-07",
+      "title": "额度见底时，用 pinchbox 把同一台 Linux 电脑交给别的助手",
+      "url": "https://github.com/ladaymm/pinchbox-mcp",
+      "blurb": "轻量入口只挂 11 个工具并把单次输出压到 8KB，进行中的工作和规矩记在本机 SQLite 里，别的助手能接上同一批 tmux 任务，Grok 额度恢复后再接回来，服务只绑定 127.0.0.1 并用 Bearer 校验。",
+      "section": "skills",
+      "tags": [
+        "插件",
+        "电脑",
+        "计费"
+      ],
+      "aliases": [
+        "GitHub",
+        "pinchbox"
+      ]
+    },
+    {
+      "id": "github-flight-checker",
+      "added": "2026-12-07",
+      "title": "航班邮件技能只报到该不该改签，付款停在你点头之前",
+      "url": "https://github.com/meetdliu/grok-bot-flight-checker",
+      "blurb": "西南伴侣票和出发地停车会标成缺失，一次真实信箱跑出五天停车 121.10 美元、来回网约车约 132 美元后停在下单前，同一航司省下至少 2000 积分或每人 25 美元才发提醒，周一没有缺口也留一行，用来区分安静和例程没跑。",
+      "section": "skills",
+      "tags": [
+        "跑腿",
+        "插件"
+      ],
+      "aliases": [
+        "GitHub"
+      ]
+    },
+    {
+      "id": "github-ops-report-queue",
+      "added": "2026-12-07",
+      "title": "聊天桥发送额度用尽时，多条汇报先排队再并成一条",
+      "url": "https://github.com/yandakuang1978/grok-ops-toolkit",
+      "blurb": "发送接口返回 5xx 而健康检查仍是 200 时，汇报先落在磁盘队列，下次成功就把积压合并成一条发出，邮箱任务先记日志再解析，自检全部正常就不主动出声。",
+      "section": "skills",
+      "tags": [
+        "插件",
+        "排障"
+      ],
+      "aliases": [
+        "GitHub"
+      ]
+    },
+    {
+      "id": "github-desk-buddy",
+      "added": "2026-12-07",
+      "title": "圆屏桌宠按住就能对 Grok Bot 说话，回答回到屏幕上",
+      "url": "https://github.com/greycoreindustries/esp32-desk-buddy",
+      "blurb": "按住期间语音以 16 kHz 边录边转写、最长 30 秒，松手后送到所选 Bot 的 webhook，回复经 ntfy 在脸上停留 20 秒，双击可不经麦克风发出预设问题，单击在两个 Bot 之间换脸。",
+      "section": "skills",
+      "tags": [
+        "插件",
+        "电脑"
+      ],
+      "aliases": [
+        "GitHub",
+        "ESP32"
+      ]
+    },
+    {
+      "id": "github-grok-claude-channel",
+      "added": "2026-12-07",
+      "title": "把 Grok Bot 的 webhook 送进指定的 Claude Code 会话",
+      "url": "https://github.com/mrtj/grok-claude-channel",
+      "blurb": "本机路由默认只听 127.0.0.1 的 8788 端口，单个会话可以自带至少 16 位的密钥，从而挡住共享密钥和广播，套接字目录必须是 0700，能打进 webhook 的人也就能给带 shell 的会话下指令。",
+      "section": "skills",
+      "tags": [
+        "插件",
+        "安全"
+      ],
+      "aliases": [
+        "GitHub",
+        "Claude Code"
+      ]
+    },
+    {
+      "id": "github-booking-evals",
+      "added": "2026-12-07",
+      "title": "订位巡查改一条规则前后各打一遍分，留出案例不参与改词",
+      "url": "https://github.com/jasonblurie/grok-bot-evals",
+      "blurb": "南非酒庄的未回复订位用 20 个可调案例和 5 个不参与改词的留出案例评分，12 月 5 日基线是 13/25，次日只加入「已回复」判定后两边都到 25/25，作者把这次满分限定为同一次会话里对邮件摘要做出的判断。",
+      "section": "tutorials",
+      "tags": [
+        "运营",
+        "工程"
+      ],
+      "aliases": [
+        "GitHub"
+      ]
+    },
+    {
+      "id": "github-grok-vm-image",
+      "added": "2026-12-07",
+      "title": "容器里的 Grok Bot 云电脑外观：桌面、浏览器和编码 CLI",
+      "url": "https://github.com/OpenSWE/grok-bot-vm-image",
+      "blurb": "镜像在 1920×1200 的 XFCE 上准备了 Chromium 以及 Claude Code、Codex、opencode 和 pi，网关地址在每次启动时写入配置，作者标明其中不含官方云电脑的专有守护进程、登录态和浏览器档案，未设 VNC 密码时不应把 6080 端口公开。",
+      "section": "alternatives",
+      "tags": [
+        "电脑",
+        "工程"
+      ],
+      "aliases": [
+        "GitHub"
+      ]
+    },
+    {
+      "id": "github-hard-to-vary",
+      "added": "2026-12-07",
+      "title": "解说频道的交接单必须写上文件的 SHA-256",
+      "url": "https://github.com/just-curious148/hard-to-vary",
+      "blurb": "七个角色里只有首席幕僚能来找人，三道闸分别卡住论点、锁定脚本和未公开成片，后补的句子要连同前后句朗读，并用两套检查器对照上一版，龙人那集锁定稿从指纹 af831231 开头换到下一版时，两句朗读仍然逐字节相同。",
+      "section": "cases",
+      "tags": [
+        "视频",
+        "多Bot"
+      ],
+      "aliases": [
+        "GitHub"
+      ]
+    },
+    {
+      "id": "zenn-x-file-not-chat",
+      "added": "2026-12-07",
+      "title": "新闻要在手机上读完：Grok Bot 只查 X，阅读交给 Muse",
+      "url": "https://zenn.dev/biscuit/articles/llm-wiki-muse-grokbot-trial",
+      "blurb": "作者把 X 速报从整条新闻流水线里拆出来，只让 Grok Bot 定期把过去 12 小时、三个领域各最多 10 条写成带时间的文件放进网盘，解读和手机未读交给 Muse，X 上的说法先当未核实素材，避免两个代理对聊把额度烧光。",
+      "section": "cases",
+      "tags": [
+        "运营",
+        "计费"
+      ],
+      "aliases": [
+        "Zenn",
+        "Muse"
+      ]
+    },
+    {
+      "id": "substack-eighteen-bot-week",
+      "added": "2026-12-07",
+      "title": "十八个 Bot 的一周用量：定时例行吃掉七成",
+      "url": "https://theaioperator.io/p/grok-bot-pricing-what-my-18-bots",
+      "blurb": "作者在自费的 Super 上跑 18 个 Bot，额度重置后约一天半用掉 12%，其中例行占 8.4%、自己说话占 3%、Bot 互相对话只占 0.2%，人多不多不重要，定时去读长内容才吃额度。",
+      "section": "cases",
+      "tags": [
+        "计费",
+        "多Bot"
+      ],
+      "aliases": [
+        "Substack"
+      ]
+    },
+    {
+      "id": "substack-kevin-local-cli",
+      "added": "2026-12-07",
+      "title": "手机一条消息，让醒着的 Mac 上的 Claude Code 和 Codex 接着做",
+      "url": "https://kevintengai.substack.com/p/i-plugged-claude-code-and-codex-into",
+      "blurb": "手机上的云端 Bot 用本机已有订阅、以无窗口命令把重活交给 Claude Code 或 Codex，消息以 CL 或 CX 开头才会走对应工具，电脑必须醒着、桌面应用开着，审批卡也要能送到手机，无窗口运行还得事先写明允许的工具。",
+      "section": "tutorials",
+      "tags": [
+        "工程",
+        "电脑",
+        "计费"
+      ],
+      "aliases": [
+        "Substack",
+        "Claude Code",
+        "Codex"
+      ]
+    },
+    {
+      "id": "x-corey-webhook-bible",
+      "added": "2026-12-07",
+      "title": "十六只 Bot 的自动化手册：线索 webhook 和审批时限",
+      "url": "https://x.com/coreyganim/status/2129637172189725176",
+      "blurb": "Meta 广告线索进 Notion 后由 webhook 叫醒销售 Bot，大约五分钟起草首封并在 Slack 留一行，每周大约 3 到 5 条，整行 171 个字段约 14KB 会被拒，密钥只能自己从例行面板复制，后台审批卡 30 分钟就过期。",
+      "section": "tutorials",
+      "tags": [
+        "多Bot",
+        "销售",
+        "计费"
+      ],
+      "aliases": [
+        "X",
+        "Notion"
+      ]
+    },
+    {
+      "id": "x-derooter-device-crm",
+      "added": "2026-12-07",
+      "title": "医疗器械销售的工作日：13 只 Bot，车上语音记 CRM",
+      "url": "https://x.com/Derooter/status/2129633215556055426",
+      "blurb": "幕僚长在 Grok 里管着 35 家医院和 500 多个联系人，他在车上用语音就能记通话、改商机、设跟进，15 条例程只在要他处理时才响，发给客户的稿仍等他点头。",
+      "section": "cases",
+      "tags": [
+        "销售",
+        "多Bot"
+      ],
+      "aliases": [
+        "X"
+      ]
+    },
+    {
+      "id": "x-nick-orgo-freeze",
+      "added": "2026-12-07",
+      "title": "云电脑隔几分钟就冻：他把 Grok Bot 接到另一台机器",
+      "url": "https://x.com/nickvasilescu/status/2129496987871699077",
+      "blurb": "长任务会因为虚拟机反复冻结而中断，他把 Grok Bot 接到一台 Orgo 机器上跑完整段，并让 Muse、Dot、Hermes 共用这台机器上的登录、技能和工作区。",
+      "section": "community",
+      "tags": [
+        "电脑",
+        "排障"
+      ],
+      "aliases": [
+        "X",
+        "Orgo"
+      ]
+    },
+    {
+      "id": "youtube-jerad-night-plan",
+      "added": "2026-12-07",
+      "title": "每晚大约八点，行政助手先把第二天的三件事排好",
+      "url": "https://www.youtube.com/watch?v=BK77-ZMGOhU",
+      "blurb": "他在 Grok Bot 里放了一位行政助手，每晚大约八点交来第二天的概览，他按顺序点三件优先事项，助手再写进 Google 日历、带上子任务并附上要用的资料，中午若被客户电话或孩子生病打乱还会改排。",
+      "section": "cases",
+      "tags": [
+        "运营",
+        "上手"
+      ],
+      "aliases": [
+        "YouTube"
+      ]
+    },
+    {
+      "id": "linkedin-kurt-gong-feedback",
+      "added": "2026-12-07",
+      "title": "用 Grok Bot 把会议和 Gong 里的反馈收成会前提醒",
+      "url": "https://www.linkedin.com/posts/kurt-glore1_we-get-a-lot-more-feedback-than-we-realize-activity-7533568191210553344-6Y0D",
+      "blurb": "作者让 Grok Bot 每天从会议记录和 Gong 通话里抽出做得好和要改的地方记进 Notion，一周两次对照旧记录做辅导，并在第二天会前按参会人和议程提醒该用上的反馈。",
+      "section": "cases",
+      "tags": [
+        "运营",
+        "上手"
+      ],
+      "aliases": [
+        "LinkedIn",
+        "Gong",
+        "Notion"
       ]
     }
   ]
