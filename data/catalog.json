@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "sections": [
     {
       "id": "official",
@@ -53088,6 +53088,403 @@
       "aliases": [
         "Cursor Forum",
         "GitHub"
+      ]
+    },
+    {
+      "id": "x-bot-own-number",
+      "added": "2026-12-06",
+      "title": "官方：Bot 可以用你自己的手机号拨出",
+      "url": "https://x.com/bot/status/2128928386970255681",
+      "blurb": "12 月 4 日这条官方更新写明，Grok Bot 现在拨出时可以用你自己的手机号。",
+      "section": "official",
+      "tags": [
+        "跑腿",
+        "上手"
+      ],
+      "aliases": [
+        "X",
+        "Grok Bot"
+      ]
+    },
+    {
+      "id": "x-bot-ios-health",
+      "added": "2026-12-06",
+      "title": "官方：iOS 上的 Grok Bot 能连 Apple Health",
+      "url": "https://x.com/bot/status/2128962106926243931",
+      "blurb": "手机上的 Bot 现在可以直接读 Apple Health，用来记锻炼、同步其他应用的数据，并就这些健康记录提问。",
+      "section": "official",
+      "tags": [
+        "上手",
+        "插件"
+      ],
+      "aliases": [
+        "X",
+        "Apple Health",
+        "iOS"
+      ]
+    },
+    {
+      "id": "x-apple-health-ask",
+      "added": "2026-12-06",
+      "title": "苹果健康在连接器里是灰的，要在对话里问才会授权",
+      "url": "https://x.com/lixinbao_X/status/2129270125346103385",
+      "blurb": "连接器列表里这项是灰的、没有打开按钮，在对话里问最近身体状况，Bot 才会发出授权，授完才能读 Apple Health。",
+      "section": "tutorials",
+      "tags": [
+        "上手",
+        "排障"
+      ],
+      "aliases": [
+        "X",
+        "Apple Health"
+      ]
+    },
+    {
+      "id": "bili-blessbot-five",
+      "added": "2026-12-06",
+      "title": "SpaceXSI 内部 Bot Blessbot：开账号做成一组团队技能",
+      "url": "https://www.bilibili.com/video/BV1m1kbzpEdK",
+      "blurb": "Eric Zakariasson 用团队共用的 Blessbot 管开账号和加订阅，五条做法是把 API 包成带限额和审批的 MCP、写新手引导技能、自己先当用户，再用支持频道里真正解决了问题的回答去改帮助技能。",
+      "section": "tutorials",
+      "tags": [
+        "多Bot",
+        "运营",
+        "插件"
+      ],
+      "aliases": [
+        "哔哩哔哩",
+        "Blessbot",
+        "Eric Zakariasson"
+      ]
+    },
+    {
+      "id": "bili-douyin-cli",
+      "added": "2026-12-06",
+      "title": "把抖音官方提示词交给 Grok Bot，扫码三步跑通 CLI",
+      "url": "https://www.bilibili.com/video/BV1UYkpzTEsm",
+      "blurb": "把抖音官方提示词整段发给 Grok Bot，它会对照指南装好 CLI 并弹出二维码，扫码确认后查作品、投稿和回评会先给你过目。",
+      "section": "tutorials",
+      "tags": [
+        "插件",
+        "运营"
+      ],
+      "aliases": [
+        "哔哩哔哩",
+        "抖音"
+      ]
+    },
+    {
+      "id": "github-fleet-morning-card",
+      "added": "2026-12-06",
+      "title": "每个 Bot 跑完都写心跳，早上只合并一张卡片",
+      "url": "https://github.com/jonliles-dev/grok-bot-fleet-playbook",
+      "blurb": "每个 Bot 跑完都要覆写心跳，没有话说也要标成安静；主 Bot 在固定时间合并最多三行，全空就不发，晚上十点到次日七点前不主动出声，而且不该运行的日子不会被当成失联去追。",
+      "section": "tutorials",
+      "tags": [
+        "多Bot",
+        "运营"
+      ],
+      "aliases": [
+        "GitHub"
+      ]
+    },
+    {
+      "id": "youtube-sabrina-chief-three",
+      "added": "2026-12-06",
+      "title": "新手跟做：一只总管，再加邮件、账单和营销三只 Bot",
+      "url": "https://www.youtube.com/watch?v=7pb-RT4ADA8",
+      "blurb": "从下载点到第一支能分工的小队，提示先让总管一次只问一个问题，摸清工作、目标和麻烦后再提议邮件、账单和营销三只队友，你点头之前不创建，每只先做一件马上能核对的小事。",
+      "section": "tutorials",
+      "tags": [
+        "上手",
+        "多Bot"
+      ],
+      "aliases": [
+        "YouTube",
+        "Sabrina Ramonov"
+      ]
+    },
+    {
+      "id": "bili-seven-day-ads",
+      "added": "2026-12-06",
+      "title": "七天广告获客：100 家商户成交 3 家，工具成本 399 美元",
+      "url": "https://www.bilibili.com/video/BV1KgCAzLEvC",
+      "blurb": "商业决定交给 Grok Bot 跑了七天，联系 100 家商户成交 3 家，收入 620 美元、工具成本 399 美元，复盘写明这 221 美元还没算人工。",
+      "section": "cases",
+      "tags": [
+        "销售",
+        "运营"
+      ],
+      "aliases": [
+        "哔哩哔哩"
+      ]
+    },
+    {
+      "id": "zenn-hubble-cre-close",
+      "added": "2026-12-06",
+      "title": "Hubble 客户可靠性：半个月 34 次问询由 Team Bot 收到尾",
+      "url": "https://zenn.dev/hubble/articles/3bafb7a99f0d4f",
+      "blurb": "Hubble 的客户可靠性团队把名叫「鸡味」的 Team Bot 接进 Slack 问询和 Asana，半个月约 48 次进度提醒里有 34 次由 Bot 自己收到尾，状态上还在做、其实已经停住的单几乎清完。",
+      "section": "cases",
+      "tags": [
+        "运营",
+        "多Bot"
+      ],
+      "aliases": [
+        "Zenn",
+        "Hubble"
+      ]
+    },
+    {
+      "id": "zenn-latent-three-min-pr",
+      "added": "2026-12-06",
+      "title": "告警到测试通过的修复 PR 大约三分半，云端 Bot 不改代码",
+      "url": "https://zenn.dev/mxtxk_photo/articles/3365539424c463",
+      "blurb": "个人应用 Latent 不让云端 Grok Bot 直接改代码，只做去重和开 Issue，12 月 5 日 11 点 59 分的依赖审计到 12 点 03 分测试通过的修复 PR 大约三分半，合并仍由人按。",
+      "section": "cases",
+      "tags": [
+        "工程",
+        "插件",
+        "安全"
+      ],
+      "aliases": [
+        "Zenn",
+        "Latent",
+        "T3"
+      ]
+    },
+    {
+      "id": "note-hippo-bot-quota",
+      "added": "2026-12-06",
+      "title": "四天用掉约 91% 周额度，重的是每天问五只应用 Bot",
+      "url": "https://note.com/hellohippo/n/n475e74800cbd",
+      "blurb": "四天用掉约 91% 的周额度后，统括例行本身只占约 6%，重的是每天向五只应用 Bot 问进度，改成只问 24 小时内有动静的仓库、并把漏洞巡检从每周 56 次降到 17 次之后，重置后头两天 Bot 之间的对话仍占了用量的 62%。",
+      "section": "cases",
+      "tags": [
+        "计费",
+        "多Bot"
+      ],
+      "aliases": [
+        "note"
+      ]
+    },
+    {
+      "id": "github-felix-retail-handoff",
+      "added": "2026-12-06",
+      "title": "零售售前只收能打开的公开证据，六栏交接单再交给编码代理",
+      "url": "https://github.com/felixx-999/grok-bot-builders",
+      "blurb": "公开案例要带回原始公告、使用方和入口，三家购物向导里有一家只剩会议幻灯片就标成未经核实，三篇转载追到同一篇厂商博客的数字被丢掉，六栏交接单交给编码代理之前先对着一手来源核对，客户交付物和对外沟通都留在主人这边。",
+      "section": "cases",
+      "tags": [
+        "销售",
+        "工程"
+      ],
+      "aliases": [
+        "GitHub"
+      ]
+    },
+    {
+      "id": "x-tony-x-copy-split",
+      "added": "2026-12-06",
+      "title": "一只 Bot 包办发帖会跑调，起草拆给文案岗",
+      "url": "https://x.com/TonyChanBuilds/status/2129240380876968237",
+      "blurb": "他把选题、数据和起草塞进同一只 Bot 之后语气对不上，于是 X 岗只看数据和出点子，起草交给文案 Bot，每条仍由他改过再送进 Buffer。",
+      "section": "cases",
+      "tags": [
+        "运营",
+        "多Bot"
+      ],
+      "aliases": [
+        "X",
+        "Buffer"
+      ]
+    },
+    {
+      "id": "github-voice-webhook-bridge",
+      "added": "2026-12-06",
+      "title": "设备语音交给 Grok Bot 例程，再按请求号把回复取回",
+      "url": "https://github.com/muralikonda/grokbot-webhook-bridge",
+      "blurb": "设备用自己的令牌上传语音，桥只把转写和回复地址交给例程，例程要用另一把回复令牌写回，设备再按请求号来取，三把密钥都放在 Worker 的密钥里。",
+      "section": "skills",
+      "tags": [
+        "插件",
+        "电脑"
+      ],
+      "aliases": [
+        "GitHub",
+        "Cloudflare"
+      ]
+    },
+    {
+      "id": "github-dsh-codex-bridge",
+      "added": "2026-12-06",
+      "title": "Grok Bot 只做决定，本机 Codex 和 DSH 负责执行",
+      "url": "https://github.com/stordkled/grok-codex-bridge-public",
+      "blurb": "这台 Windows 上的队列同时最多开 8 路、单案从启动起算 4 小时，能自动续上的中断会自己继续，改密钥、切到付费模型或可能毁掉数据时才停下来问人，而且改这份配置不会自动改掉其他 Bot 已经设好的例程。",
+      "section": "skills",
+      "tags": [
+        "工程",
+        "多Bot"
+      ],
+      "aliases": [
+        "GitHub",
+        "Codex",
+        "DSH"
+      ]
+    },
+    {
+      "id": "github-grok-door",
+      "added": "2026-12-06",
+      "title": "本机代理经 grok-door 把任务交给云端 Grok Bot",
+      "url": "https://github.com/nickanameforme/phoenix-harness",
+      "blurb": "本机代理用 webhook 把任务送出，Grok Bot 再通过远程 MCP 交回结果；门只排队、把外来文字标成数据，默认只听本机地址，叫醒命令也不会直接执行这段文字。",
+      "section": "skills",
+      "tags": [
+        "插件",
+        "安全"
+      ],
+      "aliases": [
+        "GitHub",
+        "MCP"
+      ]
+    },
+    {
+      "id": "devto-codelegate",
+      "added": "2026-12-06",
+      "title": "只在紧急时用 webhook 叫醒对应的 Grok Bot",
+      "url": "https://dev.to/aproli90/i-got-tired-of-being-the-messenger-between-my-ai-agents-so-i-built-codelegate-1ec4",
+      "blurb": "Claude 负责计划和写，Grok Bot 负责把网站跑完，这只自建 MCP 只在任务标成紧急时用 webhook 叫醒对应的 Bot，而且没写清查过什么就不许回报做完。",
+      "section": "skills",
+      "tags": [
+        "插件",
+        "多Bot"
+      ],
+      "aliases": [
+        "DEV",
+        "codelegate"
+      ]
+    },
+    {
+      "id": "hn-dot-vs-forward-mail",
+      "added": "2026-12-06",
+      "title": "评论：Grok Bot 能收转发邮件，iPhone 读数却常要人守着手机",
+      "url": "https://news.ycombinator.com/item?id=50773479",
+      "blurb": "作者拿 OpenAI Dot 的邮箱权限对比自己在用的 Grok Bot：Bot 有独立邮箱可以挑着转发，iPhone 也能直接读本机数据，但偶尔会要求人守在手机旁，额度下调之后模型又慢又落后。",
+      "section": "reviews",
+      "tags": [
+        "排障",
+        "计费"
+      ],
+      "aliases": [
+        "Hacker News",
+        "Dot"
+      ]
+    },
+    {
+      "id": "v2ex-ten-resident-assistants",
+      "added": "2026-12-06",
+      "title": "十套常驻助理实测：零维护试水留在 Grok Bot",
+      "url": "https://www.v2ex.com/t/1262422",
+      "blurb": "作者把 Grok Bot、OpenClaw、Hermes、Rakazo 等十套常驻助理都跑过，零维护试水留在 Grok Bot，但写明它贵且受限，三到二十人的公司则更在意能否自架并隔开私人空间和团队空间。",
+      "section": "reviews",
+      "tags": [
+        "多Bot",
+        "计费"
+      ],
+      "aliases": [
+        "V2EX",
+        "Rakazo"
+      ]
+    },
+    {
+      "id": "substack-simon-narrow-memory",
+      "added": "2026-12-06",
+      "title": "三十四个窄记忆 Bot 跑三家公司，其他模型只做第二意见",
+      "url": "https://simonslooten.substack.com/p/een-mogelijk-antwoord-op-grillige",
+      "blurb": "他用四个月、三十四个各管一事的 Grok Bot 当主力团队来跑三家公司，参谋长只负责把人对齐，其他模型只交给专职 Bot 做第二意见，并写明这是使用体会、不是对模型波动的测量。",
+      "section": "reviews",
+      "tags": [
+        "多Bot",
+        "运营"
+      ],
+      "aliases": [
+        "Substack"
+      ]
+    },
+    {
+      "id": "bili-nod-open-assistant",
+      "added": "2026-12-06",
+      "title": "n8n 开源助手 Nod：对照 Grok Bot 的安装和真实任务",
+      "url": "https://www.bilibili.com/video/BV1bV1kzYEtF",
+      "blurb": "n8n 的开源助手 Nod 被拿来对照 Grok Bot、Claude Duet 和 Muse，约 20 分钟从注册跑完每周邮箱摘要和新人欢迎信，外来内容一律当数据，最后一步仍要人确认。",
+      "section": "alternatives",
+      "tags": [
+        "上手",
+        "安全"
+      ],
+      "aliases": [
+        "哔哩哔哩",
+        "Nod",
+        "n8n"
+      ]
+    },
+    {
+      "id": "forum-usage-90-stop",
+      "added": "2026-12-06",
+      "title": "用量到 90% 时，让非兜底的例行任务自己停",
+      "url": "https://forum.cursor.com/t/grok-bot-usage-threshold-failover-hooks/180051",
+      "blurb": "员工指出例行任务可以自己先查用量，到 90% 就停手、回到 80% 以下再做，并把开关记在云电脑的文件里，因为一次例行运行改不了其他任务。",
+      "section": "community",
+      "tags": [
+        "计费",
+        "排障"
+      ],
+      "aliases": [
+        "Cursor Forum"
+      ]
+    },
+    {
+      "id": "forum-routine-phone-vault",
+      "added": "2026-12-06",
+      "title": "定时例行任务里打不出电话，保险库也不可用",
+      "url": "https://forum.cursor.com/t/let-grok-bots-start-voice-calls-with-their-users/175150",
+      "blurb": "12 月 3 日夜里的测试里，电话工具和保险库在定时例行任务中都调不出来，通话只在你正开着的聊天里打得出，人离开应用后的紧急来电目前做不到。",
+      "section": "community",
+      "tags": [
+        "排障"
+      ],
+      "aliases": [
+        "Cursor Forum"
+      ]
+    },
+    {
+      "id": "forum-safeguard-failed-reply",
+      "added": "2026-12-06",
+      "title": "「Bot 没能回复」有时是防护拦住了，重置电脑没用",
+      "url": "https://forum.cursor.com/t/getting-bot-failed-to-respond-something-went-wrong-while-generating-the-reply/179958",
+      "blurb": "员工确认这不是云电脑故障，更新和重置都改变不了结果，回复被防护停掉后界面只给一句笼统失败，用量仍在被扣，目前也没有自助解法。",
+      "section": "community",
+      "tags": [
+        "排障",
+        "计费"
+      ],
+      "aliases": [
+        "Cursor Forum"
+      ]
+    },
+    {
+      "id": "forum-sleep-rebuild-dec3",
+      "added": "2026-12-06",
+      "title": "电脑睡醒后假死，重建只回到 12 月 3 日的存档",
+      "url": "https://forum.cursor.com/t/grok-bot-computer-frozen-since-dec-3-no-self-service-fix-ticket-t-m11897/180035",
+      "blurb": "员工把这台睡醒后假死的电脑按 12 月 3 日上午 11 点 43 分（美东）的存档重建，之后装过的系统包和依赖目录要重装，更新或恢复的入口只在 Grok Bot 桌面端的「设置 → 电脑」，网页版和 Windows 版 Grok 里没有。",
+      "section": "community",
+      "tags": [
+        "电脑",
+        "排障"
+      ],
+      "aliases": [
+        "Cursor Forum"
       ]
     }
   ]
