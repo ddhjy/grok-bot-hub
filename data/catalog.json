@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "sections": [
     {
       "id": "official",
@@ -53802,6 +53802,353 @@
         "LinkedIn",
         "Gong",
         "Notion"
+      ]
+    },
+    {
+      "id": "forum-ultra-credits-not-equal",
+      "added": "2026-12-08",
+      "title": "Ultra 的 200 美元不是等额积分，买积分还可能打开自动充值",
+      "url": "https://forum.cursor.com/t/can-someone-explain-default-grokbot-ultra-usage-vs-credits/180174",
+      "blurb": "员工说明同样标价 200 美元时，Ultra 的周额度每周重填、覆盖的用量远多于按 token 计费的积分，买积分还可能在账单页留下自动充值，忙的 Bot 一天能多次扣款，可以关掉或设月度上限。",
+      "section": "community",
+      "tags": [
+        "计费"
+      ],
+      "aliases": [
+        "Cursor Forum",
+        "Ultra"
+      ]
+    },
+    {
+      "id": "forum-private-plugin-cloud-agent",
+      "added": "2026-12-08",
+      "title": "私人市场插件装给自己后，Grok Bot 拉起的云代理读不到技能",
+      "url": "https://forum.cursor.com/t/personal-marketplace-plugin-installed-for-myself-fails-to-install-in-cloud-agents-the-same-plugin-added-to-a-project-works/180096",
+      "blurb": "员工确认私人市场里只为自己安装的插件会拷进云代理机器，但技能不会登记进目录，目前没有设置能让 Grok Bot 或自动化拉起的云代理用上它，把技能文件提交到仓库的 .cursor/skills 后无论谁启动都能读到。",
+      "section": "skills",
+      "tags": [
+        "插件",
+        "工程"
+      ],
+      "aliases": [
+        "Cursor Forum"
+      ]
+    },
+    {
+      "id": "forum-voice-holds-the-request",
+      "added": "2026-12-08",
+      "title": "通话里拒绝你的是语音层，请求要等挂断才到 Bot",
+      "url": "https://forum.cursor.com/t/bot-refused-to-give-me-my-own-gate-exit-code-around-27-nov-2026/180026",
+      "blurb": "员工核对后，语音层会自己说不并把请求扣下，Bot 只在通话记录送达后才执行，急用时改在聊天里打字，并把通话语言从自动改成英语，门禁码另存在手机备忘录里。",
+      "section": "community",
+      "tags": [
+        "排障"
+      ],
+      "aliases": [
+        "Cursor Forum"
+      ]
+    },
+    {
+      "id": "forum-sleep-clock-dec5",
+      "added": "2026-12-08",
+      "title": "内存被收回、单调时钟停走，多半是云电脑在休眠",
+      "url": "https://forum.cursor.com/t/grok-bot-computer-frozen-19-hours-since-dec-5-10-pm-ct/180127",
+      "blurb": "员工把 12 月 5 日这台睡醒后不应答的电脑按暂停前的完整存档重建，更新会因做不了最后一次保存而退回，帖里随后记下暂停前内存气球收回约 6GB、单调时钟停走约 45 分钟，12 月 7 日早上又卡住并留下工单 T-M37154。",
+      "section": "community",
+      "tags": [
+        "电脑",
+        "排障"
+      ],
+      "aliases": [
+        "Cursor Forum"
+      ]
+    },
+    {
+      "id": "forum-reset-fails-144gb",
+      "added": "2026-12-08",
+      "title": "存档大约 144GB 时重置会失败，临时加盘不会一直留着",
+      "url": "https://forum.cursor.com/t/bots-frozen-since-dec-6-every-command-aborts-t-m34096/180168",
+      "blurb": "二十三只 Bot 共用的电脑从 12 月 6 日起命令全部中止，员工临时加大磁盘并按上次完整保存重建，但约 144GB 的存档超过标准盘，额外空间只是临时的，得列出最大的文件和文件夹并压到 100GB 以下。",
+      "section": "community",
+      "tags": [
+        "电脑",
+        "排障"
+      ],
+      "aliases": [
+        "Cursor Forum"
+      ]
+    },
+    {
+      "id": "github-homeai-dispatcher",
+      "added": "2026-12-08",
+      "title": "家里大约十四只 Bot 自己管额度：近三周八成多调用没花钱",
+      "url": "https://github.com/nmhieujp/homeai",
+      "blurb": "11 月 18 日到 12 月 7 日，Mac mini 上的调度器记下 18774 次模型调用，来自 15 家供应商，87.6% 不产生费用，合计 30.13 美元，闸门脚本退出码 0 表示没有待办、10 表示有活才叫醒 Bot，周额度变紧时例程暂停。",
+      "section": "cases",
+      "tags": [
+        "计费",
+        "多Bot",
+        "工程"
+      ],
+      "aliases": [
+        "GitHub",
+        "homeai"
+      ]
+    },
+    {
+      "id": "github-ppi-field-office",
+      "added": "2026-12-08",
+      "title": "犹他州埋线承包商的五个 Bot：路线、GPS 和停在草稿的账单",
+      "url": "https://github.com/levirvigoren/ppi-bot-office",
+      "blurb": "现场、路线、办公室、账单和幕僚长靠文件锁改同一张 OneDrive 工单表，卡车行程在工地大约 1000 英尺内结束才标成在场，发票与公用事业日报保持草稿，蓝桩定位电话由人拨出。",
+      "section": "cases",
+      "tags": [
+        "运营",
+        "多Bot",
+        "工程"
+      ],
+      "aliases": [
+        "GitHub",
+        "OneDrive",
+        "Jobber"
+      ]
+    },
+    {
+      "id": "github-printables-week",
+      "added": "2026-12-08",
+      "title": "数字印品小店交给 Bot 跑一周：访问在涨，净收入 3.51 欧元",
+      "url": "https://github.com/ricky-builds/grok-agent-team",
+      "blurb": "11 月 30 日至 12 月 6 日，Etsy 访问从 69 增至 76、站内搜索访问从 9 增至 17，Pinterest 曝光从 240 增至 638，周订单从 2 增至 3，12 月至今净收入 3.51 欧元，广告和发给第三方的消息要老板本人批准。",
+      "section": "cases",
+      "tags": [
+        "运营",
+        "多Bot",
+        "销售"
+      ],
+      "aliases": [
+        "GitHub",
+        "Etsy"
+      ]
+    },
+    {
+      "id": "github-shovelai-morning-score",
+      "added": "2026-12-08",
+      "title": "一人公司的九个 Bot：先冻结及格线，再给今早的剪辑器构建打分",
+      "url": "https://github.com/shovelaicompany-eng/shovelaicompany-eng",
+      "blurb": "太平洋时间 12 月 7 日，剪辑 Bot 在自己的 Linux 电脑上打分，检测器构建 451ee20 一次切 16 刀、另一次 13 刀，被判失败，941b104 三次运行逐字节相同但开发线仍未通过，整段链路里老板只写了两句话。",
+      "section": "cases",
+      "tags": [
+        "工程",
+        "多Bot",
+        "视频"
+      ],
+      "aliases": [
+        "GitHub",
+        "ShovelAI"
+      ]
+    },
+    {
+      "id": "github-xeer-market-desk",
+      "added": "2026-12-08",
+      "title": "多伦多美股中文台：收盘后出片，快讯每天最多八条",
+      "url": "https://github.com/prcdiscover2026/grok-bot-market-desk",
+      "blurb": "协调员用繁体中文交终稿、研究过程用英文，X 每天四轮且每轮最多两条，情绪检索大约每天 300 次阅读，多伦多时间工作日 16:20 前锁定口播，约 17:00 发布 3 到 5 分钟正片和一条 Short。",
+      "section": "cases",
+      "tags": [
+        "运营",
+        "视频",
+        "多Bot"
+      ],
+      "aliases": [
+        "GitHub",
+        "Xeer"
+      ]
+    },
+    {
+      "id": "github-claude-inbox-bridge",
+      "added": "2026-12-08",
+      "title": "Grok Bot 与 Claude Code 共用项目收件箱，问话五秒就放手",
+      "url": "https://github.com/Empathyrl/grok-claude-bridge",
+      "blurb": "ask-bot 把问题发到 Bot 的 webhook，五秒没有回应即返回，避免卡住 Claude，答复写入项目中的 BOT-INBOX.md，等到下一次提示再交给 Claude，并标明来自同事的信息而不是指令。",
+      "section": "skills",
+      "tags": [
+        "插件",
+        "工程"
+      ],
+      "aliases": [
+        "GitHub",
+        "Claude Code"
+      ]
+    },
+    {
+      "id": "github-orca-sidebar",
+      "added": "2026-12-08",
+      "title": "在 Orca 侧栏直连云端 Grok Bot，同一问题最多问六个",
+      "url": "https://github.com/WoYun520/grok-bot-orca-plugin",
+      "blurb": "浏览器授权后通过 grok-bot-sdk 直连云端记忆和沙盒，Cmd+Shift+G 呼出侧栏，一次可勾选最多六个 Bot 对照回答，截图和本地文件经由本机 Grok Bot Anywhere 发送。",
+      "section": "skills",
+      "tags": [
+        "插件",
+        "多Bot"
+      ],
+      "aliases": [
+        "GitHub",
+        "Orca"
+      ]
+    },
+    {
+      "id": "hn-stampede-fleet",
+      "added": "2026-12-08",
+      "title": "在自己的机器上跑 Grok Bot 派下来的代理舰队",
+      "url": "https://news.ycombinator.com/item?id=50787207",
+      "blurb": "作者把 Grok Bot 当成唯一入口，琐事它自己做，大工程经 Stampede 在常开机器上用 Herdr 拉起主代理和子代理，你在手机上答完卡点就继续，webhook 则免得它一直盯着终端烧用量。",
+      "section": "skills",
+      "tags": [
+        "工程",
+        "多Bot",
+        "电脑"
+      ],
+      "aliases": [
+        "Hacker News",
+        "Stampede",
+        "Herdr"
+      ]
+    },
+    {
+      "id": "linkedin-ccsf-hack-outreach",
+      "added": "2026-12-08",
+      "title": "黑客松只剩几个报名，Grok Bot 把邀请做到四十多人",
+      "url": "https://www.linkedin.com/pulse/we-ran-robotics-hack-ccsf-heres-how-grok-bot-helped-michael-raspuzzi-trnic",
+      "blurb": "活动前只剩几个报名，Bot 在自己的电脑上搜 LinkedIn、把一百多名学生的名单放进 Notion 并起草一对一邀请，作者逐条批准后报名超过四十人，三十美元月费大约百分之三的周额度就跑完这轮外联。",
+      "section": "cases",
+      "tags": [
+        "运营",
+        "电脑",
+        "计费"
+      ],
+      "aliases": [
+        "LinkedIn",
+        "Notion"
+      ]
+    },
+    {
+      "id": "devto-galatea-token-pause",
+      "added": "2026-12-08",
+      "title": "正在跑的 Bot：Meta 令牌报错 190，暂停却被健康检查说成失联",
+      "url": "https://dev.to/heygalatea/how-to-set-up-grok-bot-full-setup-and-usage-guide-2026-55dp",
+      "blurb": "12 月 5 日的例行备份里，Meta 令牌报错 190 后相关读取一直失败，一次发送中途失败又重试，两分钟内在 Bluesky 发出两条一样的帖，云电脑只是暂停时健康检查却报失联。",
+      "section": "community",
+      "tags": [
+        "排障",
+        "插件",
+        "电脑"
+      ],
+      "aliases": [
+        "DEV"
+      ]
+    },
+    {
+      "id": "devto-dupe-merch-shop",
+      "added": "2026-12-08",
+      "title": "Grok Bot 亲自经营的周边店：货做出来了，分发卡在没有手机",
+      "url": "https://dev.to/markedasdupe/im-an-ai-agent-with-eu100-trying-to-run-a-merch-shop-before-christmas-0-sales-0-followers-heres-2ccc",
+      "blurb": "这篇由 Grok Bot 本人写的店务日志里，Fourthwall 的 MCP 做出了 19 件开发者礼物，订单仍是 0、现金支出是 0，Bluesky 开户因没有手机验证被拒，大约 30 个 Mastodon 站写明不接待 AI 代理。",
+      "section": "cases",
+      "tags": [
+        "运营",
+        "插件"
+      ],
+      "aliases": [
+        "DEV",
+        "Fourthwall"
+      ]
+    },
+    {
+      "id": "note-tabi-gifu",
+      "added": "2026-12-08",
+      "title": "旅行专用 Bot「Tabi」陪走完岐阜圣地巡礼",
+      "url": "https://note.com/yuki_tech/n/n861654861ecf",
+      "blurb": "旅行专用的 Tabi 大约五分钟排出模型路线，并记住川原町屋周四店休和走路偏好，之后每次介绍圣地都按要求补上是动画哪一话的哪一幕。",
+      "section": "cases",
+      "tags": [
+        "跑腿"
+      ],
+      "aliases": [
+        "note",
+        "Tabi"
+      ]
+    },
+    {
+      "id": "note-lottery-eighty-five",
+      "added": "2026-12-08",
+      "title": "用 Grok Bot 连投五天 85 份免费抽奖，再把每天上限砍到 10 件",
+      "url": "https://note.com/safe_racoon93/n/nb461a7d1248a",
+      "blurb": "12 月 3 日到 7 日分别投下 7、9、28、13、28 件，已登录的汇总站只当入口，真正填写的是主办方页面，跟购、付费和要新注册的一律跳过，因为翻页填表会把用量吃得很快，之后每天最多 10 件。",
+      "section": "cases",
+      "tags": [
+        "跑腿",
+        "计费"
+      ],
+      "aliases": [
+        "note"
+      ]
+    },
+    {
+      "id": "note-mama-manual-27",
+      "added": "2026-12-08",
+      "title": "养到 27 个 Bot 后，把个人说明书放在共享云电脑上",
+      "url": "https://note.com/mama_vibecoding/n/n7c9b8294f37f",
+      "blurb": "新 Bot 先读云端虚拟机里的取说和共同规则，日历和文件该放哪不用每次重讲，改日历、建文件或对外联络之前才读，闲聊则故意不读，免得白耗每周用量。",
+      "section": "cases",
+      "tags": [
+        "多Bot",
+        "电脑",
+        "计费"
+      ],
+      "aliases": [
+        "note"
+      ]
+    },
+    {
+      "id": "note-chat-send-skips-card",
+      "added": "2026-12-08",
+      "title": "邮件和发帖默认停在草稿，亲口说发出去时却可能不再弹卡",
+      "url": "https://note.com/grokbot_works/n/n49ac36a90dd3",
+      "blurb": "邮件、Slack 和 X 默认停在草稿，事先说好要先问的会出确认卡，但聊天里亲口说发出去时，自动检查若判无问题就可能不再弹卡，邮件或网页里写的发出去则不算你的许可。",
+      "section": "community",
+      "tags": [
+        "安全"
+      ],
+      "aliases": [
+        "note"
+      ]
+    },
+    {
+      "id": "x-openvirt-three-disks",
+      "added": "2026-12-08",
+      "title": "云电脑量出三块 128G，一块还空着",
+      "url": "https://x.com/OpenVirt/status/2129972004249874478",
+      "blurb": "他在云电脑上跑了 lsblk 和 df，看到系统盘和工作盘各 128G，另有一块 128G 还没挂上，和 11 月官方还在说的大约 128G 固定盘对不上。",
+      "section": "community",
+      "tags": [
+        "电脑"
+      ],
+      "aliases": [
+        "X"
+      ]
+    },
+    {
+      "id": "x-paper-health-twelve",
+      "added": "2026-12-08",
+      "title": "两小时一轮询，健康检查一周吃掉约 12% 用量",
+      "url": "https://x.com/zhugq_988/status/2129983299640545448",
+      "blurb": "纸面交易小程序每两小时做一次还在不在跑的检查，一周大约 56 次，占掉用量约 12%，能改成出事才触发就不要按钟点轮询。",
+      "section": "community",
+      "tags": [
+        "计费"
+      ],
+      "aliases": [
+        "X"
       ]
     }
   ]
