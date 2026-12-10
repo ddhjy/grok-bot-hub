@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "sections": [
     {
       "id": "official",
@@ -54815,6 +54815,313 @@
         "Reddit",
         "T-H45478",
         "T-M43437"
+      ]
+    },
+    {
+      "id": "official-grok-bot-best-practices",
+      "added": "2026-12-11",
+      "title": "官方最佳实践：20 条用法，可把指南交给 Bot 审计现有设置",
+      "url": "https://learn.grok.com/learn/article/grok-bot-best-practices",
+      "blurb": "SpaceXAI 学习站把团队整理的 20 条用法写成一篇指南，从先养小编制、把一件任务写成四部分，到例行保持安静、发出去之前先审批，Ben Lang 让人把这个链接交给自己的 Bot，按这份清单检查现有设置。",
+      "section": "official",
+      "tags": [
+        "上手"
+      ],
+      "aliases": [
+        "Ben Lang",
+        "best practices"
+      ]
+    },
+    {
+      "id": "youtube-local-government",
+      "added": "2026-12-11",
+      "title": "官方工作坊：市政府用 Bot 分流 311、拼档案时间线并起草许可证回复（英文）",
+      "url": "https://www.youtube.com/watch?v=0NLQWzSFz_k",
+      "blurb": "官方频道用虚构城市 Moonbase 演示分流 311、从已连接档案拼出来源时间线、把聊天里报来的网站故障做到拉取请求，以及用邮件里的许可申请起草待人工发出的回复。",
+      "section": "official",
+      "tags": [
+        "运营",
+        "工程",
+        "视频"
+      ],
+      "aliases": [
+        "YouTube",
+        "Moonbase",
+        "Grok"
+      ]
+    },
+    {
+      "id": "forum-teams-seat-supergrok-heavy",
+      "added": "2026-12-11",
+      "title": "自助开团队会取消个人 SuperGrok Heavy，自己的席位要另选付费档",
+      "url": "https://forum.cursor.com/t/does-a-self-serve-teams-seat-keep-a-personal-supergrok-heavy-link/180376",
+      "blurb": "员工说明新团队跑在 X 订阅上，个人 SuperGrok 关联带不过去，结账时取消 Heavy 并按未用时间退款，自己的席位要选 Premium、Super 或 Ultra，第一位队友加入后才算你的席位，原有 Bot、记忆和连接器会留下，特斯拉里的 Grok Bot 是否跟着走他还没能确认。",
+      "section": "community",
+      "tags": [
+        "计费"
+      ],
+      "aliases": [
+        "Cursor 论坛",
+        "SuperGrok Heavy"
+      ]
+    },
+    {
+      "id": "forum-missing-custom-bots",
+      "added": "2026-12-11",
+      "title": "自定义 Bot 还在原账号：登录被切到另一个没有这些 Bot 的账号",
+      "url": "https://forum.cursor.com/t/missing-custom-grok-bots-after-update-ticket-t-m27001-supergrok-account-johnwells-wellstc-us/180366",
+      "blurb": "十个自定义 Bot 没有被更新删掉，12 月 5 日 SuperGrok 关联被挪到用邮箱或 GitHub 登录的另一个账号之后，各端打开的都是空名单，退出重登也回不到旧账号，只能继续找支持，工单 T-M27001。",
+      "section": "community",
+      "tags": [
+        "排障"
+      ],
+      "aliases": [
+        "Cursor 论坛",
+        "T-M27001"
+      ]
+    },
+    {
+      "id": "forum-no-gpt-cloud-agents",
+      "added": "2026-12-11",
+      "title": "Grok Bot 不能再替你启动 GPT 与 Codex 云代理",
+      "url": "https://forum.cursor.com/t/grok-bot-cant-launch-cloud-agents-on-gpt-codex-models-56-39-since-dec-8/180405",
+      "blurb": "员工确认这是有意为之：OpenAI 的 GPT 和 Codex 目前只能在 Grok Build 里自己开云代理，Grok Bot 用来启动云代理的模型列表从 56 个降到 39 个，里面已经没有 GPT 和 Codex。",
+      "section": "community",
+      "tags": [
+        "工程",
+        "排障"
+      ],
+      "aliases": [
+        "Cursor 论坛",
+        "Grok Build"
+      ]
+    },
+    {
+      "id": "forum-remote-xai-browser",
+      "added": "2026-12-11",
+      "title": "浏览器操作被送到未登录的远程浏览器，桌面版让流量走本机才能回到自己的 Chrome",
+      "url": "https://forum.cursor.com/t/grok-bot-computer-use-helpers-forced-into-a-signed-out-remote-xai-browser-sand-external-browser-xai-persists-after-reset/180359",
+      "blurb": "自 12 月 9 日起，Bot 电脑上的浏览器操作会进到未登录的远程 xAI 浏览器，电脑上的登录态过不去，Reset 也改不了去向，桌面版打开 Route traffic through this computer 并保持应用开着，操作才会回到电脑自己的 Chrome，应用关掉后新开的运行仍会去远程浏览器。",
+      "section": "community",
+      "tags": [
+        "电脑",
+        "排障"
+      ],
+      "aliases": [
+        "Cursor 论坛"
+      ]
+    },
+    {
+      "id": "forum-android-screenshot",
+      "added": "2026-12-11",
+      "title": "安卓版点不开聊天里的截图和例行链接，表情搜索框也唤不出键盘",
+      "url": "https://forum.cursor.com/t/grok-bot-android-app-galaxy-s10-screenshots-wont-open-emoji-search-broken-routine-links-in-chat-dont-open/180354",
+      "blurb": "Galaxy S10 上的安卓版里，聊天截图点了没反应，可以到桌面或网页打开，例行链接没反应时点聊天顶部的 Bot 名字再进例行，表情搜索框在长按消息和输入冒号两处都唤不出光标，同一账号的 iPhone 上没有这个问题。",
+      "section": "community",
+      "tags": [
+        "排障"
+      ],
+      "aliases": [
+        "Cursor 论坛",
+        "Android"
+      ]
+    },
+    {
+      "id": "reddit-permission-card-stall",
+      "added": "2026-12-11",
+      "title": "定时例行被只能点一次的 Gmail 草稿权限卡堵住，周中就把周用量推到大约 95%",
+      "url": "https://www.reddit.com/r/GrokBot/comments/1yhdmql/grok_bot_scheduled_routine_burned_most_of_my/",
+      "blurb": "一个每 10 分钟从 Gmail 发出已批准邮件的例行，从 12 月 8 日起反复弹出创建草稿的权限卡且只给 Allow once，人不在时卡片过期、运行卡住，下一次又醒来，原本大约 4 小时的一批拖到 27 小时，这个 Bot 从每天约占用量 1% 到 2% 升到 6% 到 8%，周额度在周中到了大约 95%。",
+      "section": "community",
+      "tags": [
+        "计费",
+        "排障"
+      ],
+      "aliases": [
+        "Reddit"
+      ]
+    },
+    {
+      "id": "reddit-study-skill-backup",
+      "added": "2026-12-11",
+      "title": "Bot 不会自己记住网上读过的岗位知识，写成技能并在保存当下再备份一份",
+      "url": "https://www.reddit.com/r/GrokBot/comments/1yhjmje/getting_my_grok_bots_to_study_up_on_their_own/",
+      "blurb": "作者让广告、搜索优化、升学和报税几只 Bot 各做一次只看官方来源的岗位复习，每条附链接和日期，他点头后才存成技能，这些技能赶在当天早上的加密备份之后才写下，所以他又加了一层，技能或清单刚保存就立刻把这一份加密传到自己的 Drive。",
+      "section": "cases",
+      "tags": [
+        "多Bot",
+        "安全"
+      ],
+      "aliases": [
+        "Reddit"
+      ]
+    },
+    {
+      "id": "reddit-110-hidden-bots",
+      "added": "2026-12-11",
+      "title": "Grok Bot 1.10.0 开始推送：可隐藏 Bot、自定义形象会动、团队可移交 Team Bot",
+      "url": "https://www.reddit.com/r/GrokBot/comments/1yh9yet/grok_bot_1100_is_rolling_out_hidden_bots_animated/",
+      "blurb": "这份更新说明列出把 Bot 拖进隐藏列表、工作时会动的自定义形象、不拨打拒接来电名单上的号码、团队管理员移交 Team Bot，以及团队锁定 Private Inference 后全员都走它，页面上的名称和价格也可以选中复制。",
+      "section": "community",
+      "tags": [
+        "多Bot"
+      ],
+      "aliases": [
+        "Reddit",
+        "1.10.0"
+      ]
+    },
+    {
+      "id": "reddit-downgrade-lockout",
+      "added": "2026-12-11",
+      "title": "从每月 130 美元降到 30 美元后，应用只剩升级页",
+      "url": "https://www.reddit.com/r/GrokBot/comments/1yh8emv/payment_plan_downgrade_app_unusable_happened_to/",
+      "blurb": "作者从每月 130 美元的方案降到 30 美元后，打开 Grok Bot 应用只看到升级选项，到普通 Grok 聊天里找原来的 Bot 会提示不可用，用量重置后他在普通聊天里问了五六句排障，周用量从 0% 升到 75%，工单还开着。",
+      "section": "community",
+      "tags": [
+        "计费",
+        "排障"
+      ],
+      "aliases": [
+        "Reddit"
+      ]
+    },
+    {
+      "id": "arclight-austin-card",
+      "added": "2026-12-11",
+      "title": "两名市民和四样 AI 工具追出奥斯汀公务卡付给自家公司的 21.58 万美元",
+      "url": "https://www.arclightaction.com/insights/you-got-caught-by-grok-bot",
+      "blurb": "Lance McNeill 和开放数据账号 ATX Data 用公开记录追查，奥斯汀一张公务卡在近两年里用 83 笔、每笔不到 3000 美元，付给 ATX Design Studio LLC 共 21.58 万美元，公司管理人是社区法院管理员 Robert Kingham，Grok Bot 从 9 月 25 日第一次信息公开申请跟到最后一天，留下带日期的申请、费用和回复记录。",
+      "section": "cases",
+      "tags": [
+        "运营"
+      ],
+      "aliases": [
+        "Arclight",
+        "Austin"
+      ]
+    },
+    {
+      "id": "x-agentdesk-notebook",
+      "added": "2026-12-11",
+      "title": "只说需求，Grok Bot 几天做出给各 Bot 写笔记、由本人核对的共享本",
+      "url": "https://x.com/Texas_Twins_Dad/status/2130829583700144418",
+      "blurb": "他只要一个让各个 Bot 记笔记、自己来核对的共享本，几天里收到 34 个拉取请求和 157 次提交，线上在 Cloudflare，已经有登录、内测邀请和每晚加密备份。",
+      "section": "cases",
+      "tags": [
+        "工程",
+        "多Bot"
+      ],
+      "aliases": [
+        "X",
+        "AgentDesk"
+      ]
+    },
+    {
+      "id": "linkedin-tour-company-eight",
+      "added": "2026-12-11",
+      "title": "小型旅行社的八只 Bot：同一班期两封确认信要分清是新单还是改人数",
+      "url": "https://www.linkedin.com/pulse/eight-ai-bots-i-built-small-tour-company-oliver-green-n6pdf",
+      "blurb": "Oliver Green 给一家小型旅行社搭了八只 Bot，Bookie 要分清同一班期的两封确认信是新订单还是四人改成三人，Custy 起草集合点回复并往 Google 商家资料发每周更新，一次每周运行里两篇都按草稿上线，照片却重复用了上次的两张，因为只有它们对得上题目。",
+      "section": "cases",
+      "tags": [
+        "运营",
+        "多Bot"
+      ],
+      "aliases": [
+        "LinkedIn",
+        "Oliver Green"
+      ]
+    },
+    {
+      "id": "devto-daily-stats-bot",
+      "added": "2026-12-11",
+      "title": "分析接口被关后，Grok Bot 每天早上 8 点用浏览器登录分析后台，更新私人统计页",
+      "url": "https://dev.to/rsiena/building-a-daily-stats-website-with-a-grok-bot-42ec",
+      "blurb": "Google 关掉服务账号拉数之后，这个 Bot 每天早上 8 点在自己的浏览器里登录 Google Analytics 并导出报告，把多个站点的流量以及 Grok、Poe 和博客数字收成一页只有作者能登录的按月统计。",
+      "section": "cases",
+      "tags": [
+        "运营",
+        "电脑"
+      ],
+      "aliases": [
+        "Dev.to",
+        "Richard Siena"
+      ]
+    },
+    {
+      "id": "x-brian-claim-runner",
+      "added": "2026-12-11",
+      "title": "犯罪受害者补偿申请压了几个月，Claim Runner 当天填完并在他点头后送出",
+      "url": "https://x.com/BrianRoemmele/status/2130711813423800369",
+      "blurb": "Brian Roemmele 做的 Claim Runner 每次现查本州官方表格，把账单、误工和搬迁材料填进对应栏，未经他当次点头不会发送，他说一份压在抽屉里几个月的申请，连同账单在一天内从手机交到了州检察长办公室。",
+      "section": "cases",
+      "tags": [
+        "跑腿"
+      ],
+      "aliases": [
+        "X",
+        "Brian Roemmele"
+      ]
+    },
+    {
+      "id": "github-wechat-relay",
+      "added": "2026-12-11",
+      "title": "个人微信中继：长轮询只把主人的话交给 Grok Bot 例程",
+      "url": "https://github.com/Crusheart-7/wechat-grokbot-relay",
+      "blurb": "这套不装依赖的 Node 中继用微信 iLink 长轮询，扫码的人是唯一白名单，别人的消息丢掉，再把允许的文本交给 webhook 触发的 Grok Bot 例程，并从本机回传接口把回复送回原对话。",
+      "section": "skills",
+      "tags": [
+        "插件",
+        "安全"
+      ],
+      "aliases": [
+        "GitHub",
+        "iLink"
+      ]
+    },
+    {
+      "id": "github-grokbot-guard",
+      "added": "2026-12-11",
+      "title": "企业推理钩子的自建策略服务：5 秒内扫密钥和敏感外传再放行或拦截",
+      "url": "https://github.com/robertoamoreno/grokbot-guard",
+      "blurb": "企业版会把模型请求签名发给你自己的地址，这个 Rust 服务要在默认 5 秒内用本地规则和 LiteLLM 判定扫出密钥、凭据和敏感外传，再返回允许或拒绝。",
+      "section": "skills",
+      "tags": [
+        "安全"
+      ],
+      "aliases": [
+        "GitHub",
+        "Inference Hooks"
+      ]
+    },
+    {
+      "id": "github-reading-tutor",
+      "added": "2026-12-11",
+      "title": "读书私教讲完按 1、3、7、30 天排复习，复习私教只出题打分",
+      "url": "https://github.com/koma-wz/reading-tutor-bots",
+      "blurb": "讲书的 Bot 用 40 分钟拆完一本书并按 1、3、7、30 天排出复习，到期内容交给只负责出题和按准确、理解、应用打分的复习 Bot，两份设定、技能和排期脚本都在仓库里，档案放在同一台云电脑。",
+      "section": "skills",
+      "tags": [
+        "多Bot",
+        "上手"
+      ],
+      "aliases": [
+        "GitHub"
+      ]
+    },
+    {
+      "id": "github-handover-bot",
+      "added": "2026-12-11",
+      "title": "交接 Bot 只读对方最新 15 条，收成可粘贴的短笔记",
+      "url": "https://github.com/webneco/handover-bot",
+      "blurb": "输入要交接的 Bot 名字后，它先搜索再只读那段对话的最新 15 条，读满三次仍缺的就标成未知，整理出目标、已完成和待办，贴进新 Bot 就能接着做。",
+      "section": "skills",
+      "tags": [
+        "多Bot"
+      ],
+      "aliases": [
+        "GitHub"
       ]
     }
   ]
