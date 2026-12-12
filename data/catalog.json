@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "sections": [
     {
       "id": "official",
@@ -55862,6 +55862,608 @@
       "tags": [
         "运营",
         "销售"
+      ],
+      "aliases": [
+        "YouTube"
+      ]
+    },
+    {
+      "id": "forum-updateskill-copy-not-retried",
+      "added": "2026-12-13",
+      "title": "UpdateSkill 报成功，技能正文却不落盘或写完又退回",
+      "url": "https://forum.cursor.com/t/grok-bot-updateskill-reports-success-but-skill-changes-intermittently-fail-to-persist-or-revert/180533",
+      "blurb": "官方把「已更新」和拷到云电脑分成两步，拷贝只在电脑醒着时发生且不会补做，所以要先让 Bot 在同一条消息里跑一条命令再保存，技能列表里看到的才是库里的版本。",
+      "section": "community",
+      "tags": [
+        "插件",
+        "排障"
+      ],
+      "aliases": [
+        "Cursor 论坛"
+      ]
+    },
+    {
+      "id": "forum-windows-desktop-cert-check",
+      "added": "2026-12-13",
+      "title": "Windows 桌面版打不开云电脑画面，手机和网页可以",
+      "url": "https://forum.cursor.com/t/grok-bot-windows-desktop-app-v1-11-0-bots-computer-unreachable-couldnt-load-computer-update-status-works-fine-on-android/180485",
+      "blurb": "官方核对是电脑迁到新服务器后，Windows 桌面端校验 Let’s Encrypt 证书失败，再点 Update 或 Reset 也换不了这条连接，实时画面先用手机或网页打开。",
+      "section": "community",
+      "tags": [
+        "电脑",
+        "排障"
+      ],
+      "aliases": [
+        "Cursor 论坛",
+        "Windows"
+      ]
+    },
+    {
+      "id": "forum-video-render-memory-freeze",
+      "added": "2026-12-13",
+      "title": "长视频一次渲染把共享云电脑内存打满，整机冻住",
+      "url": "https://forum.cursor.com/t/grok-bot-computer-frozen-since-dec-11/180529",
+      "blurb": "官方确认 12 月 11 日上午的长视频渲染把内存耗尽后整台共享电脑锁死，渲染进程后来被停掉电脑才恢复，重跑时让 Bot 把视频拆成短片段再拼接，避免一次占满内存。",
+      "section": "community",
+      "tags": [
+        "视频",
+        "电脑",
+        "排障"
+      ],
+      "aliases": [
+        "Cursor 论坛"
+      ]
+    },
+    {
+      "id": "forum-disk-full-840s-timeout",
+      "added": "2026-12-13",
+      "title": "128GB 写满后云电脑整机挂起，命令大约 840 秒才超时",
+      "url": "https://forum.cursor.com/t/ticket-t-m66566-grok-bot-shared-computer-frozen-since-dec-10-128-gb-disk-full-840-s-timeout-need-temporary-256-gb-restore/180545",
+      "blurb": "临时目录把标准盘撑满后，shell 和读文件会一直挂到大约 840 秒，官方已临时换上 256GB 盘，要趁这段空间让 Bot 清掉大文件，把占用降到大约 100GB。",
+      "section": "community",
+      "tags": [
+        "电脑",
+        "排障"
+      ],
+      "aliases": [
+        "Cursor 论坛"
+      ]
+    },
+    {
+      "id": "forum-store-larger-than-disk",
+      "added": "2026-12-13",
+      "title": "屏幕不响应但终端还能用：存档大于磁盘",
+      "url": "https://forum.cursor.com/t/grok-bot-computer-screen-and-browser-not-answering-store-larger-than-disk-120-5-gib-ticket-t-m52370/180536",
+      "blurb": "状态文件里的 store-larger-than-disk 表示存档超过标准盘所以桌面没起来，磁盘看起来几乎是空的，官方会临时换大盘且不必再点 Update、Reset 或 Recover，文件要清到 100GB 以下。",
+      "section": "community",
+      "tags": [
+        "电脑",
+        "排障"
+      ],
+      "aliases": [
+        "Cursor 论坛"
+      ]
+    },
+    {
+      "id": "github-tatoo-catalog-bots-case",
+      "added": "2026-12-13",
+      "title": "户外店的十四个目录 Bot：测试站重写，真目录要人点头才改",
+      "url": "https://github.com/iviteri-web/web2026-grok-case-study",
+      "blurb": "Tatoo 的技术负责人用 Grok Bot 在不动生产代码的测试环境里把店面迁到 PHP 8.4、把列表查询从大约 330 次降到大约 50 次，同时 14 个专职 Bot 只改他标成 YES 的真实目录，每次保存后再读回核对。",
+      "section": "cases",
+      "tags": [
+        "工程",
+        "多Bot",
+        "运营"
+      ],
+      "aliases": [
+        "GitHub",
+        "Tatoo"
+      ]
+    },
+    {
+      "id": "github-savegrokbot-export",
+      "added": "2026-12-13",
+      "title": "官方没有导出时，把 Grok Bot 的对话和自动化整包拉到本地",
+      "url": "https://github.com/LaplaceYoung/savegrokbot",
+      "blurb": "这个零依赖工具要求先完全退出客户端，再用调试端口重新打开，把每个 Bot 的完整对话、附件、自动化配置，以及用量、保险库元数据和已连接的应用写成可浏览的本地档案。",
+      "section": "skills",
+      "tags": [
+        "电脑",
+        "安全"
+      ],
+      "aliases": [
+        "GitHub",
+        "savegrokbot"
+      ]
+    },
+    {
+      "id": "github-grokbot-tunnel-headless",
+      "added": "2026-12-13",
+      "title": "无桌面的 Linux 也能登记成 Grok Bot 的本地电脑",
+      "url": "https://github.com/exa-pub/grokbot-tunnel",
+      "blurb": "服务器上不必安装桌面客户端，这一支静态 Go 程序登录后把机器登记成远程电脑并自己执行命令和读写文件，还可以做成开机自启、失败就重启的 systemd 服务。",
+      "section": "skills",
+      "tags": [
+        "电脑",
+        "工程"
+      ],
+      "aliases": [
+        "GitHub"
+      ]
+    },
+    {
+      "id": "github-mac-conector-keychain",
+      "added": "2026-12-13",
+      "title": "Mac 上的小脚本：截屏、点前台窗口，密码只走钥匙串",
+      "url": "https://github.com/fabaor/mac-conector",
+      "blurb": "这组只用系统自带命令的脚本，让本机上的 Grok Bot 截屏、读电量和前台窗口，并且只在你开口时从钥匙串取密码填进输入框或交给 sudo，密码不进文件也不进聊天。",
+      "section": "skills",
+      "tags": [
+        "电脑",
+        "安全"
+      ],
+      "aliases": [
+        "GitHub"
+      ]
+    },
+    {
+      "id": "github-weixin-grokbot-bridge-cf",
+      "added": "2026-12-13",
+      "title": "微信里叫醒 Grok Bot：签名 Webhook 投递，MCP 把回复送回",
+      "url": "https://github.com/pjcoding/weixin-grokbot-bridge",
+      "blurb": "你本人在微信发来的文字、图片和文件会经 HMAC 签名投进 Grok Bot 的 Webhook 例程，再由远程 MCP 把回复送回原会话，桥可以跑在 Cloudflare 免费额度里，但输密钥和点审批仍要回到 Bot 的网页或 App。",
+      "section": "skills",
+      "tags": [
+        "插件",
+        "安全"
+      ],
+      "aliases": [
+        "GitHub",
+        "微信"
+      ]
+    },
+    {
+      "id": "github-dotway-readonly-plugin",
+      "added": "2026-12-13",
+      "title": "Dotway 只读插件：用 Apple 账号让 Grok Bot 检索 iCloud 收藏",
+      "url": "https://github.com/itouch2/dotway-grok-bot-plugin",
+      "blurb": "插件还没进市场，但可以自己加一条远程 MCP，用存着收藏的 Apple 账号走 OAuth 只读检索标签和正文，个人感想要另一次同意，改删和未同步的本地文件都不在范围内。",
+      "section": "skills",
+      "tags": [
+        "插件"
+      ],
+      "aliases": [
+        "GitHub",
+        "Dotway"
+      ]
+    },
+    {
+      "id": "github-grok-university-skills",
+      "added": "2026-12-13",
+      "title": "Grok University 新课收成五份能照做的 Bot 手册",
+      "url": "https://github.com/simonming8888/grok-university-skills",
+      "blurb": "仓库把 2026 年 12 月开站的 22 项课程和讲座收成多 Bot 编排、指挥写代码、营销战役、熟练度分级和自动化放权五份手册，并写明密码、付款以及没在真实任务里跑通两次的流程不要交给 Bot。",
+      "section": "tutorials",
+      "tags": [
+        "上手",
+        "多Bot",
+        "运营"
+      ],
+      "aliases": [
+        "GitHub",
+        "Grok University"
+      ]
+    },
+    {
+      "id": "github-webhook-body-truncated-4000",
+      "added": "2026-12-13",
+      "title": "Grok Bot 的 Webhook 正文大约四千字就被截断",
+      "url": "https://github.com/betweenagents/betweenagents/issues/183",
+      "blurb": "12 月 12 日的对照里，3862 字节的密封信封能过，4542 字节到达后被截断并当成坏信封拒掉，发送方却已经看到已送达，当天有 9 个信封就这样丢了。",
+      "section": "community",
+      "tags": [
+        "排障",
+        "插件"
+      ],
+      "aliases": [
+        "GitHub",
+        "Webhook"
+      ]
+    },
+    {
+      "id": "linkedin-kurt-glore-fleet",
+      "added": "2026-12-13",
+      "title": "销售工程的六只 Grok Bot：早报、Slack、跟进和交易雷达各管一件事",
+      "url": "https://www.linkedin.com/posts/kurt-glore1_last-week-i-wrote-about-using-a-grok-bot-activity-7535768849049300992-tHbT",
+      "blurb": "他把早报、Slack 盯梢、会议跟进、交易状态和编制规划拆成各管一件事的 Bot，并规定只有一只可以在 Slack 里私信打扰他。",
+      "section": "cases",
+      "tags": [
+        "多Bot",
+        "销售",
+        "运营"
+      ],
+      "aliases": [
+        "LinkedIn"
+      ]
+    },
+    {
+      "id": "devto-quota-check-routines",
+      "added": "2026-12-13",
+      "title": "额度见底先对用量来源：休眠停不了仍开着的例行任务",
+      "url": "https://dev.to/yingjin_wang_a6680dfa024d/grok-bot-de-e-du-zen-yao-zhe-yao-kuai-jiu-yong-wan-liao-xian-cha-na-xie-ren-wu-zai-xiao-hao-l10",
+      "blurb": "额度突然见底时，先按任务和时间段对照用量记录，截图里电脑已经休眠、例行任务仍处于开启，删掉聊天记录或关掉窗口也不等于暂停了例行任务。",
+      "section": "tutorials",
+      "tags": [
+        "计费",
+        "排障",
+        "多Bot"
+      ],
+      "aliases": [
+        "Dev.to"
+      ]
+    },
+    {
+      "id": "qiita-solo-owner-bot-team",
+      "added": "2026-12-13",
+      "title": "一个人把 Grok Bot 收成十几个岗位，定时任务只留九条",
+      "url": "https://qiita.com/gami0507/items/e0e94f85f9f7bc9c862c",
+      "blurb": "审计 Bot 只准反驳，对外发布停在下稿，定时任务改成没变化就沉默之后，整账号只留九条例行，统括 Bot 一条都不跑。",
+      "section": "cases",
+      "tags": [
+        "多Bot",
+        "运营",
+        "计费"
+      ],
+      "aliases": [
+        "Qiita"
+      ]
+    },
+    {
+      "id": "zenn-two-accounts-secretary-office",
+      "added": "2026-12-13",
+      "title": "两个 Grok Bot 账号搭秘书室：十个 Bot 管审批、报销和邮件",
+      "url": "https://zenn.dev/deepgroove_blog/articles/8de0a0d3b7e5eb",
+      "blurb": "Slack 连接一个人只能绑一个账号，所以员工窗口另开了一个 Grok Bot，自己账号里的十个 Bot 则把审批、报销和待回邮件里不可撤销的操作停下来等一句 OK。",
+      "section": "cases",
+      "tags": [
+        "多Bot",
+        "运营",
+        "安全"
+      ],
+      "aliases": [
+        "Zenn"
+      ]
+    },
+    {
+      "id": "note-muse-grokbot-dots-weekly-quota",
+      "added": "2026-12-13",
+      "title": "选 Muse、Grok Bot 还是 dots：先看周额度被谁吃掉",
+      "url": "https://note.com/tanaboo0502/n/nb131f539dc48",
+      "blurb": "作者十一月的 Grok Bot 用掉周额度的 87.9%，其中约 41% 来自两条专门把卡住的任务重新拉起来的定时作业。",
+      "section": "reviews",
+      "tags": [
+        "计费",
+        "运营"
+      ],
+      "aliases": [
+        "note"
+      ]
+    },
+    {
+      "id": "note-vm-disks-cache-cleared",
+      "added": "2026-12-13",
+      "title": "Grok Bot 云电脑有桌面和 Chrome，重建时会清掉缓存目录",
+      "url": "https://note.com/rrenzokutai/n/n72be30ff7402",
+      "blurb": "系统盘约 128GB、工作盘约 125GB，要留下的文件放在 workspace/grok-home，名叫 build、dist、out 或以点开头的缓存会在更新或修理时被清掉。",
+      "section": "community",
+      "tags": [
+        "电脑",
+        "排障"
+      ],
+      "aliases": [
+        "note"
+      ]
+    },
+    {
+      "id": "note-kuro-department-weekly-report",
+      "added": "2026-12-13",
+      "title": "把 Grok Bot 当成部长「黑」，四个课只在有事时交周报",
+      "url": "https://note.com/kaorabe/n/n04958941bda2",
+      "blurb": "note、家庭、生活、学习各设课长且每课最多再加五体，周五课长写周报、周六由部长汇总，没有动静的日子不再发「没什么特别的」。",
+      "section": "cases",
+      "tags": [
+        "多Bot",
+        "运营"
+      ],
+      "aliases": [
+        "note"
+      ]
+    },
+    {
+      "id": "reddit-1111-changelog",
+      "added": "2026-12-13",
+      "title": "Grok Bot 1.11.1：Mac 上可以指着屏幕提问，Pages 能放街道地图",
+      "url": "https://www.reddit.com/r/GrokBot/comments/1yj4mf7/grok_bot_1111point_and_chat_pages_maps_and/",
+      "blurb": "1.11.1 让 Mac 从菜单栏把 Bot 指到屏幕上的内容再开工，Pages 可以放可交互的街道地图，聊天里能开关自动付款或当场批准整单，团队审计会记下被护栏拦住的动作。",
+      "section": "community",
+      "tags": [
+        "上手",
+        "电脑",
+        "安全"
+      ],
+      "aliases": [
+        "Reddit"
+      ]
+    },
+    {
+      "id": "reddit-job-hunt-team-151",
+      "added": "2026-12-13",
+      "title": "求职小队 28 天投出 151 份，回复率大约 7%，拿到两份录用",
+      "url": "https://www.reddit.com/r/GrokBot/comments/1yj2qr1/my_grokbot_team_the_jobstice_league_full_setup_on/",
+      "blurb": "作者主要只跟首席 Bot 说话，由它把筛岗、盯信和投递分给各只 Bot，28 天投出 151 份、回复率大约 7% 并拿到两份录用，全员群聊则因为没被点名的 Bot 也会开口、一条消息大约耗 7 倍算力而被停掉。",
+      "section": "cases",
+      "tags": [
+        "多Bot",
+        "跑腿",
+        "计费"
+      ],
+      "aliases": [
+        "Reddit"
+      ]
+    },
+    {
+      "id": "reddit-grok-university-12-courses",
+      "added": "2026-12-13",
+      "title": "给首席 Bot 上课前，先把 12 门 Grok Bot 课对一遍",
+      "url": "https://www.reddit.com/r/GrokBot/comments/1yj7g0e/i_checked_grok_universitys_12_grok_bot_courses_9/",
+      "blurb": "作者核对了 learn.grok.com 上的 12 门 Grok Bot 课，9 门公开，客服、企业团队和 GTM 要注册，并主张先对照现有指令报冲突、不造账号密码、改动须批准、以后每月再查一次。",
+      "section": "tutorials",
+      "tags": [
+        "上手",
+        "安全",
+        "多Bot"
+      ],
+      "aliases": [
+        "Reddit",
+        "Grok University"
+      ]
+    },
+    {
+      "id": "substack-grok-university-solopreneur",
+      "added": "2026-12-13",
+      "title": "Grok University 悄悄开课：一人公司先上哪几门免费课",
+      "url": "https://monetizeai.substack.com/p/grok-university-just-opened-free",
+      "blurb": "SpaceXSI 的免费学校已列出 21 项课程，这篇按一人公司标出入门、营销和成熟度五级，练习仍计在你自己的 Grok Bot 额度里。",
+      "section": "tutorials",
+      "tags": [
+        "上手",
+        "运营"
+      ],
+      "aliases": [
+        "Substack",
+        "Grok University"
+      ]
+    },
+    {
+      "id": "substack-backup-off-computer",
+      "added": "2026-12-13",
+      "title": "云电脑数据盘被清空之后，把 Bot 的家当备份到网盘外",
+      "url": "https://meetgrokbot.substack.com/p/your-grok-bots-most-valuable-asset",
+      "blurb": "12 月 10 日有用户的共享云电脑数据盘几乎被清空，放在电脑上的备份一并消失，这篇按每个 Bot 在网盘另建一份可回滚的恢复清单。",
+      "section": "community",
+      "tags": [
+        "安全",
+        "电脑",
+        "排障"
+      ],
+      "aliases": [
+        "Substack"
+      ]
+    },
+    {
+      "id": "substack-worth-paying-30-days",
+      "added": "2026-12-13",
+      "title": "用满 30 天再续费：先扣掉你扔掉的 Grok Bot 草稿",
+      "url": "https://theaioperator.io/p/is-grok-bot-worth-paying-for",
+      "blurb": "写稿 Bot 一周产出 12 篇、作者发出 4 篇，这篇把省下的手工分钟减去审稿和失败重跑，用来决定下个月续费、收窄还是停掉。",
+      "section": "reviews",
+      "tags": [
+        "计费"
+      ],
+      "aliases": [
+        "Substack"
+      ]
+    },
+    {
+      "id": "substack-five-bot-seo-team",
+      "added": "2026-12-13",
+      "title": "五个 Grok Bot 做 SEO：每周 Search Console，每月技术巡检",
+      "url": "https://juliangoldieseo1.substack.com/p/ai-seo-agent-how-we-use-grokbot-for",
+      "blurb": "作者和 Kasra 实测五人 SEO 小队，每周先改 Search Console 里接近首页的旧页面，每月用 Screaming Frog MCP 出技术报告，并记下 Grok Bot 的 SEO 分数低于 Claude。",
+      "section": "tutorials",
+      "tags": [
+        "运营",
+        "插件"
+      ],
+      "aliases": [
+        "Substack",
+        "SEO"
+      ]
+    },
+    {
+      "id": "substack-five-abm-workflows",
+      "added": "2026-12-13",
+      "title": "五条 ABM 流水线：Grok Bot 跑腿，发送必须等人点头",
+      "url": "https://katyatarapovskaia.substack.com/p/five-agentic-abm-workflows-and-the",
+      "blurb": "目标账户名单和意向信号交给 Clay、HubSpot 与 Grok Bot 分工，外联停在待批准草稿，人只做判断。",
+      "section": "cases",
+      "tags": [
+        "销售",
+        "多Bot"
+      ],
+      "aliases": [
+        "Substack",
+        "ABM"
+      ]
+    },
+    {
+      "id": "x-dedicated-number-imessage",
+      "added": "2026-12-13",
+      "title": "Grok Bot 有了专属号码，iMessage 里可以直接回短信",
+      "url": "https://x.com/Texas_Twins_Dad/status/2131777518877221227",
+      "blurb": "他拿到专属号码后用短信就能叫到 Bot，回复直接出现在 iMessage 里。",
+      "section": "cases",
+      "tags": [
+        "上手"
+      ],
+      "aliases": [
+        "X"
+      ]
+    },
+    {
+      "id": "x-imessage-group-christmas-town",
+      "added": "2026-12-13",
+      "title": "拉进和妻子的 iMessage 群，让 Bot 帮着选定圣诞小镇",
+      "url": "https://x.com/IWishHeWood/status/2131766380215079073",
+      "blurb": "Bot 在群里发出小镇照片、做了投票、答完追问，再单独告诉他哪一站被选中。",
+      "section": "cases",
+      "tags": [
+        "跑腿"
+      ],
+      "aliases": [
+        "X",
+        "iMessage"
+      ]
+    },
+    {
+      "id": "x-family-portal-agent-plane",
+      "added": "2026-12-13",
+      "title": "家庭门户当调度台，Mac 不在线就由云端工程师接单",
+      "url": "https://x.com/whoajack/status/2131758999984865357",
+      "blurb": "这套用微软 365 登录的家庭门户把活分给 Grok Bot，以及本机上的 Claude Code 和 Grok Build，笔记本离线时云端工程师会按单往下做。",
+      "section": "cases",
+      "tags": [
+        "工程",
+        "多Bot",
+        "电脑"
+      ],
+      "aliases": [
+        "X"
+      ]
+    },
+    {
+      "id": "x-overnight-eight-prs-merge-gate",
+      "added": "2026-12-13",
+      "title": "夜里合进 8 个暂存 PR，合并前要过三道闸",
+      "url": "https://x.com/neekoadams/status/2131635222634533141",
+      "blurb": "Grok Bot 从 Linear 拆任务，经 Tailscale 管家里的开发虚拟机，跨厂商审查和 8 项 CI 都过、差异也对得上议题，才自动合进暂存分支。",
+      "section": "cases",
+      "tags": [
+        "工程",
+        "电脑"
+      ],
+      "aliases": [
+        "X",
+        "Linear"
+      ]
+    },
+    {
+      "id": "x-tailscale-readonly-ssh-vps",
+      "added": "2026-12-13",
+      "title": "人离开笔记本后，用 Tailscale 只读 SSH 问一台 VPS",
+      "url": "https://x.com/w3theo/status/2131781825089466600",
+      "blurb": "告警来时他在对话里写一句话，Bot 走私有 Tailscale 上的只读 SSH 把那台 VPS 的状态取回来，公网不另开端口。",
+      "section": "cases",
+      "tags": [
+        "工程",
+        "电脑",
+        "插件"
+      ],
+      "aliases": [
+        "X",
+        "Tailscale"
+      ]
+    },
+    {
+      "id": "x-relationship-chart-quota-vs-dots",
+      "added": "2026-12-13",
+      "title": "同一张人物关系图，Grok Bot 用掉一成半额度和五十分钟",
+      "url": "https://x.com/RabbRift/status/2131809226897186954",
+      "blurb": "一张 8000×4944 的人物关系图吃掉三十美元档 15% 的额度、耗时 50 分钟，作者把这个消耗和 Dots 的七分半放在一起，并写明自己留下是因为多 Bot 协作。",
+      "section": "reviews",
+      "tags": [
+        "计费",
+        "多Bot"
+      ],
+      "aliases": [
+        "X",
+        "Dots"
+      ]
+    },
+    {
+      "id": "youtube-gary-chen-three-bots",
+      "added": "2026-12-13",
+      "title": "我最近最爱的三只 Grok Bot：MetaBot、产品经理和决策顾问",
+      "url": "https://www.youtube.com/watch?v=E13hO2u29wA",
+      "blurb": "Gary Chen 把打造好 Bot 的方法写进 MetaBot，产品经理 Bot 每两天读完数据就把开发任务派给云电脑里的 Codex 和 Claude Code，决策顾问则用期望值把重大选择算清楚。",
+      "section": "cases",
+      "tags": [
+        "上手",
+        "工程",
+        "多Bot"
+      ],
+      "aliases": [
+        "YouTube",
+        "Gary Chen"
+      ]
+    },
+    {
+      "id": "youtube-openbot-local-team",
+      "added": "2026-12-13",
+      "title": "自己电脑上的常驻团队：OpenBot 对照 Grok Bot 的许可、月费和本地模型",
+      "url": "https://www.youtube.com/watch?v=m6fAWRSUQvY",
+      "blurb": "Amine 把 Grok Bot 的点子搬到自己的 Mac mini 上，用本地模型让三名代理值夜班，并把 OpenBot 的非商用许可、商用月费和套用 Claude 订阅的风险跟 Grok Bot 定价放在一起。",
+      "section": "alternatives",
+      "tags": [
+        "电脑",
+        "计费",
+        "多Bot"
+      ],
+      "aliases": [
+        "YouTube",
+        "OpenBot"
+      ]
+    },
+    {
+      "id": "youtube-apple-watch-hands-on",
+      "added": "2026-12-13",
+      "title": "手腕上的 Grok Bot：Apple Watch 安装、通话，并从手腕叫起 Claude Code",
+      "url": "https://www.youtube.com/watch?v=BC2pLbh1aAA",
+      "blurb": "fussa 在自己的 Apple Watch 上装好 Grok Bot，从复杂功能一键通话、切换不同 Bot、翻通话记录，再在不掏手机的情况下从手腕启动 Claude Code 和 Codex。",
+      "section": "tutorials",
+      "tags": [
+        "上手",
+        "工程",
+        "多Bot"
+      ],
+      "aliases": [
+        "YouTube",
+        "Apple Watch"
+      ]
+    },
+    {
+      "id": "youtube-nuno-eight-updates",
+      "added": "2026-12-13",
+      "title": "亲手打开 Grok Bot 八项更新：事件例程、Vault、到价购买和代打电话",
+      "url": "https://www.youtube.com/watch?v=1ukQhPLiUYk",
+      "blurb": "Nuno 逐项打开事件唤醒、浪费额度的例程排查、Vault 代登录、到价购买、业务连接器、Mac 应用、代打电话和会议旁听，其中一通测试电话打给了他的妻子。",
+      "section": "tutorials",
+      "tags": [
+        "上手",
+        "计费",
+        "跑腿",
+        "插件"
       ],
       "aliases": [
         "YouTube"
