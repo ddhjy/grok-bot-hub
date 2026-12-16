@@ -1,5 +1,39 @@
 [
   {
+    "file": "og-q-1号同学.png",
+    "badge": "非官方 · 搜索",
+    "title": "「1号同学」的搜索",
+    "footer": "五个细节看 Grok Bot 的 AI 团队：互相对话、云电脑接管本机",
+    "accent": [
+      194,
+      59,
+      34
+    ],
+    "paper": [
+      245,
+      236,
+      220
+    ],
+    "kicker": "一个结果"
+  },
+  {
+    "file": "og-q-1号同学-tutorials.png",
+    "badge": "非官方 · 教程",
+    "title": "「1号同学」的搜索",
+    "footer": "五个细节看 Grok Bot 的 AI 团队：互相对话、云电脑接管本机",
+    "accent": [
+      90,
+      64,
+      24
+    ],
+    "paper": [
+      246,
+      240,
+      224
+    ],
+    "kicker": "一个结果"
+  },
+  {
     "file": "og-q-27 美元.png",
     "badge": "非官方 · 搜索",
     "title": "「27 美元」的搜索",
@@ -167,7 +201,7 @@
       236,
       220
     ],
-    "kicker": "511个结果"
+    "kicker": "527个结果"
   },
   {
     "file": "og-q-安全-official.png",
@@ -184,7 +218,7 @@
       236,
       228
     ],
-    "kicker": "13个结果"
+    "kicker": "14个结果"
   },
   {
     "file": "og-q-安全-tutorials.png",
@@ -201,7 +235,7 @@
       240,
       224
     ],
-    "kicker": "98个结果"
+    "kicker": "100个结果"
   },
   {
     "file": "og-q-安全-cases.png",
@@ -218,7 +252,7 @@
       244,
       236
     ],
-    "kicker": "78个结果"
+    "kicker": "80个结果"
   },
   {
     "file": "og-q-安全-skills.png",
@@ -235,7 +269,7 @@
       232,
       236
     ],
-    "kicker": "130个结果"
+    "kicker": "135个结果"
   },
   {
     "file": "og-q-安全-reviews.png",
@@ -252,7 +286,7 @@
       234,
       228
     ],
-    "kicker": "46个结果"
+    "kicker": "49个结果"
   },
   {
     "file": "og-q-安全-alternatives.png",
@@ -269,7 +303,7 @@
       242,
       242
     ],
-    "kicker": "22个结果"
+    "kicker": "23个结果"
   },
   {
     "file": "og-q-安全-community.png",
@@ -286,7 +320,7 @@
       232,
       226
     ],
-    "kicker": "124个结果"
+    "kicker": "126个结果"
   },
   {
     "file": "og-q-安全边界.png",
@@ -303,7 +337,7 @@
       236,
       220
     ],
-    "kicker": "四个结果"
+    "kicker": "五个结果"
   },
   {
     "file": "og-q-安全边界-tutorials.png",
@@ -326,7 +360,7 @@
     "file": "og-q-安全边界-reviews.png",
     "badge": "非官方 · 评测对比",
     "title": "「安全边界」的搜索",
-    "footer": "Stripe Link 单次卡 + 每次 Allow：Grok Bot 代购走卡网，共享登录仍不是安全边界",
+    "footer": "Stripe Link 单次卡 + 每次 Allow：Grok Bot 代购走卡网，共享登录仍不是安全边界 · 搭建 Personal Agent（一）：从常驻、定时到权限，拆开 Grok Bot 等五款产品",
     "accent": [
       28,
       25,
@@ -337,7 +371,7 @@
       234,
       228
     ],
-    "kicker": "一个结果"
+    "kicker": "两个结果"
   },
   {
     "file": "og-q-安全边界-community.png",
@@ -644,6 +678,40 @@
       226
     ],
     "kicker": "六个结果"
+  },
+  {
+    "file": "og-q-案例核对.png",
+    "badge": "非官方 · 搜索",
+    "title": "「案例核对」的搜索",
+    "footer": "发客户案例前用两个 Grok Bot 核对引文：溯源和改写分开，不许补数字（英文）",
+    "accent": [
+      194,
+      59,
+      34
+    ],
+    "paper": [
+      245,
+      236,
+      220
+    ],
+    "kicker": "一个结果"
+  },
+  {
+    "file": "og-q-案例核对-tutorials.png",
+    "badge": "非官方 · 教程",
+    "title": "「案例核对」的搜索",
+    "footer": "发客户案例前用两个 Grok Bot 核对引文：溯源和改写分开，不许补数字（英文）",
+    "accent": [
+      90,
+      64,
+      24
+    ],
+    "paper": [
+      246,
+      240,
+      224
+    ],
+    "kicker": "一个结果"
   },
   {
     "file": "og-q-八岗.png",
@@ -1357,7 +1425,7 @@
       236,
       220
     ],
-    "kicker": "十个结果"
+    "kicker": "12个结果"
   },
   {
     "file": "og-q-比价-tutorials.png",
@@ -1391,7 +1459,7 @@
       244,
       236
     ],
-    "kicker": "五个结果"
+    "kicker": "六个结果"
   },
   {
     "file": "og-q-比价-skills.png",
@@ -1425,7 +1493,7 @@
       234,
       228
     ],
-    "kicker": "两个结果"
+    "kicker": "三个结果"
   },
   {
     "file": "og-q-彼德.png",
@@ -1476,7 +1544,7 @@
       236,
       220
     ],
-    "kicker": "32个结果"
+    "kicker": "34个结果"
   },
   {
     "file": "og-q-笔记-tutorials.png",
@@ -1510,7 +1578,7 @@
       244,
       236
     ],
-    "kicker": "14个结果"
+    "kicker": "15个结果"
   },
   {
     "file": "og-q-笔记-skills.png",
@@ -1527,7 +1595,7 @@
       232,
       236
     ],
-    "kicker": "六个结果"
+    "kicker": "七个结果"
   },
   {
     "file": "og-q-笔记-alternatives.png",
@@ -1714,7 +1782,7 @@
       236,
       220
     ],
-    "kicker": "91个结果"
+    "kicker": "92个结果"
   },
   {
     "file": "og-q-编制-official.png",
@@ -1765,7 +1833,7 @@
       244,
       236
     ],
-    "kicker": "36个结果"
+    "kicker": "37个结果"
   },
   {
     "file": "og-q-编制-skills.png",
@@ -2020,7 +2088,7 @@
       236,
       220
     ],
-    "kicker": "13个结果"
+    "kicker": "14个结果"
   },
   {
     "file": "og-q-菜单栏-skills.png",
@@ -2037,7 +2105,7 @@
       232,
       236
     ],
-    "kicker": "12个结果"
+    "kicker": "13个结果"
   },
   {
     "file": "og-q-菜单栏-community.png",
@@ -2224,7 +2292,7 @@
       236,
       220
     ],
-    "kicker": "948个结果"
+    "kicker": "961个结果"
   },
   {
     "file": "og-q-插件-official.png",
@@ -2241,7 +2309,7 @@
       236,
       228
     ],
-    "kicker": "35个结果"
+    "kicker": "36个结果"
   },
   {
     "file": "og-q-插件-tutorials.png",
@@ -2258,7 +2326,7 @@
       240,
       224
     ],
-    "kicker": "141个结果"
+    "kicker": "142个结果"
   },
   {
     "file": "og-q-插件-cases.png",
@@ -2275,7 +2343,7 @@
       244,
       236
     ],
-    "kicker": "112个结果"
+    "kicker": "114个结果"
   },
   {
     "file": "og-q-插件-skills.png",
@@ -2292,7 +2360,7 @@
       232,
       236
     ],
-    "kicker": "511个结果"
+    "kicker": "516个结果"
   },
   {
     "file": "og-q-插件-reviews.png",
@@ -2326,7 +2394,7 @@
       242,
       242
     ],
-    "kicker": "八个结果"
+    "kicker": "九个结果"
   },
   {
     "file": "og-q-插件-community.png",
@@ -2343,7 +2411,7 @@
       232,
       226
     ],
-    "kicker": "119个结果"
+    "kicker": "122个结果"
   },
   {
     "file": "og-q-插件市场.png",
@@ -2669,6 +2737,74 @@
     "kicker": "一个结果"
   },
   {
+    "file": "og-q-磁盘.png",
+    "badge": "非官方 · 搜索",
+    "title": "「磁盘」的搜索",
+    "footer": "Clearmud · grok-bot-skills：多岗技能包，磁盘交接、审批门和建岗检查单",
+    "accent": [
+      194,
+      59,
+      34
+    ],
+    "paper": [
+      245,
+      236,
+      220
+    ],
+    "kicker": "14个结果"
+  },
+  {
+    "file": "og-q-磁盘-tutorials.png",
+    "badge": "非官方 · 教程",
+    "title": "「磁盘」的搜索",
+    "footer": "Clearmud · 把云电脑的磁盘、内存和例程心跳送进 Splunk",
+    "accent": [
+      90,
+      64,
+      24
+    ],
+    "paper": [
+      246,
+      240,
+      224
+    ],
+    "kicker": "两个结果"
+  },
+  {
+    "file": "og-q-磁盘-skills.png",
+    "badge": "非官方 · 技能",
+    "title": "「磁盘」的搜索",
+    "footer": "grok-bot-skills：多岗技能包，磁盘交接、审批门和建岗检查单 · 云电脑心跳",
+    "accent": [
+      110,
+      58,
+      74
+    ],
+    "paper": [
+      246,
+      232,
+      236
+    ],
+    "kicker": "两个结果"
+  },
+  {
+    "file": "og-q-磁盘-community.png",
+    "badge": "非官方 · 社区与坑",
+    "title": "「磁盘」的搜索",
+    "footer": "还原把 117GB 的 Projects 灌满磁盘，云电脑开不了机 · 磁盘写满会静默回滚，恢复过程把删掉的目录拷回来",
+    "accent": [
+      154,
+      40,
+      28
+    ],
+    "paper": [
+      248,
+      232,
+      226
+    ],
+    "kicker": "十个结果"
+  },
+  {
     "file": "og-q-促销.png",
     "badge": "非官方 · 搜索",
     "title": "「促销」的搜索",
@@ -2836,7 +2972,7 @@
       236,
       220
     ],
-    "kicker": "82个结果"
+    "kicker": "83个结果"
   },
   {
     "file": "og-q-代理-official.png",
@@ -2887,7 +3023,7 @@
       244,
       236
     ],
-    "kicker": "16个结果"
+    "kicker": "17个结果"
   },
   {
     "file": "og-q-代理-skills.png",
@@ -3210,7 +3346,7 @@
       236,
       220
     ],
-    "kicker": "126个结果"
+    "kicker": "131个结果"
   },
   {
     "file": "og-q-登录-official.png",
@@ -3227,7 +3363,7 @@
       236,
       228
     ],
-    "kicker": "三个结果"
+    "kicker": "四个结果"
   },
   {
     "file": "og-q-登录-tutorials.png",
@@ -3278,7 +3414,7 @@
       232,
       236
     ],
-    "kicker": "30个结果"
+    "kicker": "31个结果"
   },
   {
     "file": "og-q-登录-reviews.png",
@@ -3295,7 +3431,7 @@
       234,
       228
     ],
-    "kicker": "九个结果"
+    "kicker": "十个结果"
   },
   {
     "file": "og-q-登录-alternatives.png",
@@ -3329,7 +3465,7 @@
       232,
       226
     ],
-    "kicker": "44个结果"
+    "kicker": "46个结果"
   },
   {
     "file": "og-q-登录帮助.png",
@@ -3448,7 +3584,7 @@
       236,
       220
     ],
-    "kicker": "31个结果"
+    "kicker": "32个结果"
   },
   {
     "file": "og-q-电话-official.png",
@@ -3499,7 +3635,7 @@
       244,
       236
     ],
-    "kicker": "十个结果"
+    "kicker": "11个结果"
   },
   {
     "file": "og-q-电话-skills.png",
@@ -3788,7 +3924,7 @@
       236,
       220
     ],
-    "kicker": "630个结果"
+    "kicker": "646个结果"
   },
   {
     "file": "og-q-定价-official.png",
@@ -3805,7 +3941,7 @@
       236,
       228
     ],
-    "kicker": "25个结果"
+    "kicker": "26个结果"
   },
   {
     "file": "og-q-定价-tutorials.png",
@@ -3822,7 +3958,7 @@
       240,
       224
     ],
-    "kicker": "111个结果"
+    "kicker": "117个结果"
   },
   {
     "file": "og-q-定价-cases.png",
@@ -3839,7 +3975,7 @@
       244,
       236
     ],
-    "kicker": "133个结果"
+    "kicker": "135个结果"
   },
   {
     "file": "og-q-定价-skills.png",
@@ -3856,7 +3992,7 @@
       232,
       236
     ],
-    "kicker": "61个结果"
+    "kicker": "64个结果"
   },
   {
     "file": "og-q-定价-reviews.png",
@@ -3873,7 +4009,7 @@
       234,
       228
     ],
-    "kicker": "91个结果"
+    "kicker": "92个结果"
   },
   {
     "file": "og-q-定价-alternatives.png",
@@ -3890,7 +4026,7 @@
       242,
       242
     ],
-    "kicker": "21个结果"
+    "kicker": "22个结果"
   },
   {
     "file": "og-q-定价-community.png",
@@ -3907,7 +4043,7 @@
       232,
       226
     ],
-    "kicker": "188个结果"
+    "kicker": "190个结果"
   },
   {
     "file": "og-q-东京黑客松.png",
@@ -4009,7 +4145,7 @@
       236,
       220
     ],
-    "kicker": "17个结果"
+    "kicker": "18个结果"
   },
   {
     "file": "og-q-短信-tutorials.png",
@@ -4043,7 +4179,7 @@
       244,
       236
     ],
-    "kicker": "六个结果"
+    "kicker": "七个结果"
   },
   {
     "file": "og-q-短信-skills.png",
@@ -4061,6 +4197,91 @@
       236
     ],
     "kicker": "八个结果"
+  },
+  {
+    "file": "og-q-对比.png",
+    "badge": "非官方 · 搜索",
+    "title": "「对比」的搜索",
+    "footer": "把 Bot、例行任务和自建技能备份成可对比的纯文本 · 旧版 Cursor Pro 对比 X Premium：11 月 1 日后 Grok Bot 额度怎么变",
+    "accent": [
+      194,
+      59,
+      34
+    ],
+    "paper": [
+      245,
+      236,
+      220
+    ],
+    "kicker": "八个结果"
+  },
+  {
+    "file": "og-q-对比-cases.png",
+    "badge": "非官方 · 实战案例",
+    "title": "「对比」的搜索",
+    "footer": "大纲已经写好",
+    "accent": [
+      46,
+      92,
+      64
+    ],
+    "paper": [
+      236,
+      244,
+      236
+    ],
+    "kicker": "一个结果"
+  },
+  {
+    "file": "og-q-对比-skills.png",
+    "badge": "非官方 · 技能",
+    "title": "「对比」的搜索",
+    "footer": "把 Bot、例行任务和自建技能备份成可对比的纯文本",
+    "accent": [
+      110,
+      58,
+      74
+    ],
+    "paper": [
+      246,
+      232,
+      236
+    ],
+    "kicker": "一个结果"
+  },
+  {
+    "file": "og-q-对比-reviews.png",
+    "badge": "非官方 · 评测对比",
+    "title": "「对比」的搜索",
+    "footer": "评论 · Halfcycle 对比 Grok Bot：写代码前先审计划，还是交给云端编码代理（英文）",
+    "accent": [
+      28,
+      25,
+      22
+    ],
+    "paper": [
+      236,
+      234,
+      228
+    ],
+    "kicker": "五个结果"
+  },
+  {
+    "file": "og-q-对比-community.png",
+    "badge": "非官方 · 社区与坑",
+    "title": "「对比」的搜索",
+    "footer": "旧版 Cursor Pro 对比 X Premium：11 月 1 日后 Grok Bot 额度怎么变",
+    "accent": [
+      154,
+      40,
+      28
+    ],
+    "paper": [
+      248,
+      232,
+      226
+    ],
+    "kicker": "一个结果"
   },
   {
     "file": "og-q-对冲.png",
@@ -4148,6 +4369,159 @@
     "kicker": "一个结果"
   },
   {
+    "file": "og-q-多Bot.png",
+    "badge": "非官方 · 搜索",
+    "title": "「多Bot」的搜索",
+    "footer": "岗位示例 · 创建与管理",
+    "accent": [
+      194,
+      59,
+      34
+    ],
+    "paper": [
+      245,
+      236,
+      220
+    ],
+    "kicker": "1322个结果"
+  },
+  {
+    "file": "og-q-多Bot-official.png",
+    "badge": "非官方 · 官方资源",
+    "title": "「多Bot」的搜索",
+    "footer": "岗位示例 · 创建与管理",
+    "accent": [
+      194,
+      59,
+      34
+    ],
+    "paper": [
+      247,
+      236,
+      228
+    ],
+    "kicker": "47个结果"
+  },
+  {
+    "file": "og-q-多Bot-tutorials.png",
+    "badge": "非官方 · 教程",
+    "title": "「多Bot」的搜索",
+    "footer": "如何开始用 Grok Bot（Debbie） · Grok Bot 是什么（配真实编制）",
+    "accent": [
+      90,
+      64,
+      24
+    ],
+    "paper": [
+      246,
+      240,
+      224
+    ],
+    "kicker": "254个结果"
+  },
+  {
+    "file": "og-q-多Bot-cases.png",
+    "badge": "非官方 · 实战案例",
+    "title": "「多Bot」的搜索",
+    "footer": "产品编制与拉取请求交接（n2parko） · 水管公司的 Atlas 编制（Jon ONeill）",
+    "accent": [
+      46,
+      92,
+      64
+    ],
+    "paper": [
+      236,
+      244,
+      236
+    ],
+    "kicker": "514个结果"
+  },
+  {
+    "file": "og-q-多Bot-skills.png",
+    "badge": "非官方 · 技能",
+    "title": "「多Bot」的搜索",
+    "footer": "HyperGrok · grokbot-for-gtm：把冷邮和领英外呼交给 Bot 跑",
+    "accent": [
+      110,
+      58,
+      74
+    ],
+    "paper": [
+      246,
+      232,
+      236
+    ],
+    "kicker": "173个结果"
+  },
+  {
+    "file": "og-q-多Bot-reviews.png",
+    "badge": "非官方 · 评测对比",
+    "title": "「多Bot」的搜索",
+    "footer": "r/hermesagent：试用两天就把开发队搬回 Hermes · VelvetShark：把 OpenClaw 活迁到 Grok Bot，五天六十七单",
+    "accent": [
+      28,
+      25,
+      22
+    ],
+    "paper": [
+      236,
+      234,
+      228
+    ],
+    "kicker": "104个结果"
+  },
+  {
+    "file": "og-q-多Bot-alternatives.png",
+    "badge": "非官方 · 开源替代",
+    "title": "「多Bot」的搜索",
+    "footer": "Hydo · Gravity",
+    "accent": [
+      36,
+      92,
+      102
+    ],
+    "paper": [
+      232,
+      242,
+      242
+    ],
+    "kicker": "85个结果"
+  },
+  {
+    "file": "og-q-多Bot-community.png",
+    "badge": "非官方 · 社区与坑",
+    "title": "「多Bot」的搜索",
+    "footer": "常驻工人还是话题线程 · 驯服 Grok Bot：Memory 会脏，日文要用固定规则",
+    "accent": [
+      154,
+      40,
+      28
+    ],
+    "paper": [
+      248,
+      232,
+      226
+    ],
+    "kicker": "141个结果"
+  },
+  {
+    "file": "og-q-多Bot-takes.png",
+    "badge": "非官方 · 观点与实测",
+    "title": "「多Bot」的搜索",
+    "footer": "Nate · 查阿提哈德里程票并写每日简报（9to5Mac）",
+    "accent": [
+      90,
+      64,
+      24
+    ],
+    "paper": [
+      246,
+      240,
+      224
+    ],
+    "kicker": "四个结果"
+  },
+  {
     "file": "og-q-额度.png",
     "badge": "非官方 · 搜索",
     "title": "「额度」的搜索",
@@ -4162,7 +4536,7 @@
       236,
       220
     ],
-    "kicker": "253个结果"
+    "kicker": "259个结果"
   },
   {
     "file": "og-q-额度-official.png",
@@ -4179,7 +4553,7 @@
       236,
       228
     ],
-    "kicker": "九个结果"
+    "kicker": "十个结果"
   },
   {
     "file": "og-q-额度-tutorials.png",
@@ -4196,7 +4570,7 @@
       240,
       224
     ],
-    "kicker": "50个结果"
+    "kicker": "53个结果"
   },
   {
     "file": "og-q-额度-cases.png",
@@ -4230,7 +4604,7 @@
       232,
       236
     ],
-    "kicker": "32个结果"
+    "kicker": "34个结果"
   },
   {
     "file": "og-q-额度-reviews.png",
@@ -4570,7 +4944,7 @@
       236,
       220
     ],
-    "kicker": "13个结果"
+    "kicker": "14个结果"
   },
   {
     "file": "og-q-飞书-tutorials.png",
@@ -4621,7 +4995,7 @@
       232,
       236
     ],
-    "kicker": "三个结果"
+    "kicker": "四个结果"
   },
   {
     "file": "og-q-飞云.png",
@@ -4722,6 +5096,74 @@
       248,
       232,
       226
+    ],
+    "kicker": "一个结果"
+  },
+  {
+    "file": "og-q-封面设计.png",
+    "badge": "非官方 · 搜索",
+    "title": "「封面设计」的搜索",
+    "footer": "封面图文设计流水线",
+    "accent": [
+      194,
+      59,
+      34
+    ],
+    "paper": [
+      245,
+      236,
+      220
+    ],
+    "kicker": "一个结果"
+  },
+  {
+    "file": "og-q-封面设计-tutorials.png",
+    "badge": "非官方 · 教程",
+    "title": "「封面设计」的搜索",
+    "footer": "封面图文设计流水线",
+    "accent": [
+      90,
+      64,
+      24
+    ],
+    "paper": [
+      246,
+      240,
+      224
+    ],
+    "kicker": "一个结果"
+  },
+  {
+    "file": "og-q-服务条款.png",
+    "badge": "非官方 · 搜索",
+    "title": "「服务条款」的搜索",
+    "footer": "条款哨兵读到美国银行禁外部智能体，Figma 也加了限制（英文）",
+    "accent": [
+      194,
+      59,
+      34
+    ],
+    "paper": [
+      245,
+      236,
+      220
+    ],
+    "kicker": "一个结果"
+  },
+  {
+    "file": "og-q-服务条款-cases.png",
+    "badge": "非官方 · 实战案例",
+    "title": "「服务条款」的搜索",
+    "footer": "条款哨兵读到美国银行禁外部智能体，Figma 也加了限制（英文）",
+    "accent": [
+      46,
+      92,
+      64
+    ],
+    "paper": [
+      236,
+      244,
+      236
     ],
     "kicker": "一个结果"
   },
@@ -4876,7 +5318,7 @@
       236,
       220
     ],
-    "kicker": "38个结果"
+    "kicker": "40个结果"
   },
   {
     "file": "og-q-岗位-official.png",
@@ -4910,7 +5352,7 @@
       240,
       224
     ],
-    "kicker": "15个结果"
+    "kicker": "16个结果"
   },
   {
     "file": "og-q-岗位-cases.png",
@@ -4961,7 +5403,7 @@
       234,
       228
     ],
-    "kicker": "三个结果"
+    "kicker": "四个结果"
   },
   {
     "file": "og-q-岗位-alternatives.png",
@@ -5321,6 +5763,142 @@
     "kicker": "一个结果"
   },
   {
+    "file": "og-q-共享 Bot.png",
+    "badge": "非官方 · 搜索",
+    "title": "「共享 Bot」的搜索",
+    "footer": "两分钟更新 · 官方",
+    "accent": [
+      194,
+      59,
+      34
+    ],
+    "paper": [
+      245,
+      236,
+      220
+    ],
+    "kicker": "七个结果"
+  },
+  {
+    "file": "og-q-共享 Bot-official.png",
+    "badge": "非官方 · 官方资源",
+    "title": "「共享 Bot」的搜索",
+    "footer": "两分钟更新 · 官方",
+    "accent": [
+      194,
+      59,
+      34
+    ],
+    "paper": [
+      247,
+      236,
+      228
+    ],
+    "kicker": "两个结果"
+  },
+  {
+    "file": "og-q-共享 Bot-tutorials.png",
+    "badge": "非官方 · 教程",
+    "title": "「共享 Bot」的搜索",
+    "footer": "团队共享 Bot 的插件登录：先开经理共享，再按连接器选",
+    "accent": [
+      90,
+      64,
+      24
+    ],
+    "paper": [
+      246,
+      240,
+      224
+    ],
+    "kicker": "一个结果"
+  },
+  {
+    "file": "og-q-共享 Bot-skills.png",
+    "badge": "非官方 · 技能",
+    "title": "「共享 Bot」的搜索",
+    "footer": "Taly 工单插件",
+    "accent": [
+      110,
+      58,
+      74
+    ],
+    "paper": [
+      246,
+      232,
+      236
+    ],
+    "kicker": "一个结果"
+  },
+  {
+    "file": "og-q-共享 Bot-community.png",
+    "badge": "非官方 · 社区与坑",
+    "title": "「共享 Bot」的搜索",
+    "footer": "共享 Bot 的教导默认进私人笔记，经理看得到彼此的仅自己例行任务 · 共享 Bot 的屏幕和浏览器失灵：机主的云电脑睡着约一天后被回收",
+    "accent": [
+      154,
+      40,
+      28
+    ],
+    "paper": [
+      248,
+      232,
+      226
+    ],
+    "kicker": "三个结果"
+  },
+  {
+    "file": "og-q-共享登录.png",
+    "badge": "非官方 · 搜索",
+    "title": "「共享登录」的搜索",
+    "footer": "Aditi · Stripe Link 单次卡 + 每次 Allow：Grok Bot 代购走卡网，共享登录仍不是安全边界",
+    "accent": [
+      194,
+      59,
+      34
+    ],
+    "paper": [
+      245,
+      236,
+      220
+    ],
+    "kicker": "三个结果"
+  },
+  {
+    "file": "og-q-共享登录-reviews.png",
+    "badge": "非官方 · 评测对比",
+    "title": "「共享登录」的搜索",
+    "footer": "Aditi · Stripe Link 单次卡 + 每次 Allow：Grok Bot 代购走卡网，共享登录仍不是安全边界",
+    "accent": [
+      28,
+      25,
+      22
+    ],
+    "paper": [
+      236,
+      234,
+      228
+    ],
+    "kicker": "两个结果"
+  },
+  {
+    "file": "og-q-共享登录-community.png",
+    "badge": "非官方 · 社区与坑",
+    "title": "「共享登录」的搜索",
+    "footer": "第二个 Grok Bot 不是一间单独的房间（英文）",
+    "accent": [
+      154,
+      40,
+      28
+    ],
+    "paper": [
+      248,
+      232,
+      226
+    ],
+    "kicker": "一个结果"
+  },
+  {
     "file": "og-q-购物.png",
     "badge": "非官方 · 搜索",
     "title": "「购物」的搜索",
@@ -5421,6 +5999,40 @@
       226
     ],
     "kicker": "三个结果"
+  },
+  {
+    "file": "og-q-咕咕.png",
+    "badge": "非官方 · 搜索",
+    "title": "「咕咕」的搜索",
+    "footer": "咕咕",
+    "accent": [
+      194,
+      59,
+      34
+    ],
+    "paper": [
+      245,
+      236,
+      220
+    ],
+    "kicker": "一个结果"
+  },
+  {
+    "file": "og-q-咕咕-alternatives.png",
+    "badge": "非官方 · 开源替代",
+    "title": "「咕咕」的搜索",
+    "footer": "咕咕",
+    "accent": [
+      36,
+      92,
+      102
+    ],
+    "paper": [
+      232,
+      242,
+      242
+    ],
+    "kicker": "一个结果"
   },
   {
     "file": "og-q-故障.png",
@@ -5539,7 +6151,7 @@
       236,
       220
     ],
-    "kicker": "189个结果"
+    "kicker": "198个结果"
   },
   {
     "file": "og-q-官方-official.png",
@@ -5556,7 +6168,7 @@
       236,
       228
     ],
-    "kicker": "78个结果"
+    "kicker": "83个结果"
   },
   {
     "file": "og-q-官方-tutorials.png",
@@ -5573,7 +6185,7 @@
       240,
       224
     ],
-    "kicker": "23个结果"
+    "kicker": "25个结果"
   },
   {
     "file": "og-q-官方-cases.png",
@@ -5607,7 +6219,7 @@
       232,
       236
     ],
-    "kicker": "39个结果"
+    "kicker": "41个结果"
   },
   {
     "file": "og-q-官方-reviews.png",
@@ -5879,7 +6491,7 @@
       236,
       220
     ],
-    "kicker": "七个结果"
+    "kicker": "八个结果"
   },
   {
     "file": "og-q-管理-official.png",
@@ -5947,7 +6559,7 @@
       232,
       226
     ],
-    "kicker": "两个结果"
+    "kicker": "三个结果"
   },
   {
     "file": "og-q-硅谷101.png",
@@ -6797,7 +7409,7 @@
       236,
       220
     ],
-    "kicker": "43个结果"
+    "kicker": "44个结果"
   },
   {
     "file": "og-q-会话-official.png",
@@ -6865,7 +7477,7 @@
       232,
       236
     ],
-    "kicker": "九个结果"
+    "kicker": "十个结果"
   },
   {
     "file": "og-q-会话-reviews.png",
@@ -6919,6 +7531,57 @@
     "kicker": "22个结果"
   },
   {
+    "file": "og-q-会计.png",
+    "badge": "非官方 · 搜索",
+    "title": "「会计」的搜索",
+    "footer": "会计事务所把税研／记账岗立上：电车里用手机审 Grok Bot 的月结 · 荒井悠輔",
+    "accent": [
+      194,
+      59,
+      34
+    ],
+    "paper": [
+      245,
+      236,
+      220
+    ],
+    "kicker": "六个结果"
+  },
+  {
+    "file": "og-q-会计-cases.png",
+    "badge": "非官方 · 实战案例",
+    "title": "「会计」的搜索",
+    "footer": "会计事务所把税研／记账岗立上：电车里用手机审 Grok Bot 的月结 · 养猪经营者的花名册",
+    "accent": [
+      46,
+      92,
+      64
+    ],
+    "paper": [
+      236,
+      244,
+      236
+    ],
+    "kicker": "五个结果"
+  },
+  {
+    "file": "og-q-会计-reviews.png",
+    "badge": "非官方 · 评测对比",
+    "title": "「会计」的搜索",
+    "footer": "荒井悠輔",
+    "accent": [
+      28,
+      25,
+      22
+    ],
+    "paper": [
+      236,
+      234,
+      228
+    ],
+    "kicker": "一个结果"
+  },
+  {
     "file": "og-q-机票.png",
     "badge": "非官方 · 搜索",
     "title": "「机票」的搜索",
@@ -6933,7 +7596,7 @@
       236,
       220
     ],
-    "kicker": "17个结果"
+    "kicker": "19个结果"
   },
   {
     "file": "og-q-机票-official.png",
@@ -6984,7 +7647,7 @@
       244,
       236
     ],
-    "kicker": "13个结果"
+    "kicker": "14个结果"
   },
   {
     "file": "og-q-机票-reviews.png",
@@ -7001,7 +7664,7 @@
       234,
       228
     ],
-    "kicker": "两个结果"
+    "kicker": "三个结果"
   },
   {
     "file": "og-q-即刻.png",
@@ -7120,7 +7783,7 @@
       236,
       220
     ],
-    "kicker": "628个结果"
+    "kicker": "644个结果"
   },
   {
     "file": "og-q-计费-official.png",
@@ -7137,7 +7800,7 @@
       236,
       228
     ],
-    "kicker": "25个结果"
+    "kicker": "26个结果"
   },
   {
     "file": "og-q-计费-tutorials.png",
@@ -7154,7 +7817,7 @@
       240,
       224
     ],
-    "kicker": "112个结果"
+    "kicker": "118个结果"
   },
   {
     "file": "og-q-计费-cases.png",
@@ -7171,7 +7834,7 @@
       244,
       236
     ],
-    "kicker": "133个结果"
+    "kicker": "135个结果"
   },
   {
     "file": "og-q-计费-skills.png",
@@ -7188,7 +7851,7 @@
       232,
       236
     ],
-    "kicker": "60个结果"
+    "kicker": "63个结果"
   },
   {
     "file": "og-q-计费-reviews.png",
@@ -7205,7 +7868,7 @@
       234,
       228
     ],
-    "kicker": "91个结果"
+    "kicker": "92个结果"
   },
   {
     "file": "og-q-计费-alternatives.png",
@@ -7222,7 +7885,7 @@
       242,
       242
     ],
-    "kicker": "20个结果"
+    "kicker": "21个结果"
   },
   {
     "file": "og-q-计费-community.png",
@@ -7239,7 +7902,7 @@
       232,
       226
     ],
-    "kicker": "187个结果"
+    "kicker": "189个结果"
   },
   {
     "file": "og-q-记忆.png",
@@ -7256,7 +7919,7 @@
       236,
       220
     ],
-    "kicker": "54个结果"
+    "kicker": "57个结果"
   },
   {
     "file": "og-q-记忆-official.png",
@@ -7290,7 +7953,7 @@
       240,
       224
     ],
-    "kicker": "14个结果"
+    "kicker": "15个结果"
   },
   {
     "file": "og-q-记忆-cases.png",
@@ -7324,7 +7987,7 @@
       232,
       236
     ],
-    "kicker": "15个结果"
+    "kicker": "16个结果"
   },
   {
     "file": "og-q-记忆-reviews.png",
@@ -7375,7 +8038,7 @@
       232,
       226
     ],
-    "kicker": "十个结果"
+    "kicker": "11个结果"
   },
   {
     "file": "og-q-记忆串扰.png",
@@ -7408,6 +8071,40 @@
       248,
       232,
       226
+    ],
+    "kicker": "一个结果"
+  },
+  {
+    "file": "og-q-记忆迁移.png",
+    "badge": "非官方 · 搜索",
+    "title": "「记忆迁移」的搜索",
+    "footer": "把一只 Bot 的记忆打包交给一只全新的空 Bot（英文）",
+    "accent": [
+      194,
+      59,
+      34
+    ],
+    "paper": [
+      245,
+      236,
+      220
+    ],
+    "kicker": "一个结果"
+  },
+  {
+    "file": "og-q-记忆迁移-skills.png",
+    "badge": "非官方 · 技能",
+    "title": "「记忆迁移」的搜索",
+    "footer": "把一只 Bot 的记忆打包交给一只全新的空 Bot（英文）",
+    "accent": [
+      110,
+      58,
+      74
+    ],
+    "paper": [
+      246,
+      232,
+      236
     ],
     "kicker": "一个结果"
   },
@@ -7650,6 +8347,74 @@
     "kicker": "一个结果"
   },
   {
+    "file": "og-q-建筑.png",
+    "badge": "非官方 · 搜索",
+    "title": "「建筑」的搜索",
+    "footer": "Bot 建筑师 · 建筑商务总监岗自己招出五名专员",
+    "accent": [
+      194,
+      59,
+      34
+    ],
+    "paper": [
+      245,
+      236,
+      220
+    ],
+    "kicker": "四个结果"
+  },
+  {
+    "file": "og-q-建筑-tutorials.png",
+    "badge": "非官方 · 教程",
+    "title": "「建筑」的搜索",
+    "footer": "给建筑公司搭 Grok Bot：五分钟起步、采购演示和项目 Bot 加职能 Bot 两层结构（英文）",
+    "accent": [
+      90,
+      64,
+      24
+    ],
+    "paper": [
+      246,
+      240,
+      224
+    ],
+    "kicker": "一个结果"
+  },
+  {
+    "file": "og-q-建筑-cases.png",
+    "badge": "非官方 · 实战案例",
+    "title": "「建筑」的搜索",
+    "footer": "建筑商务总监岗自己招出五名专员 · 工地项目经理近两个月没开笔记本，更新、报价和分包短信交给 Bot（英文）",
+    "accent": [
+      46,
+      92,
+      64
+    ],
+    "paper": [
+      236,
+      244,
+      236
+    ],
+    "kicker": "两个结果"
+  },
+  {
+    "file": "og-q-建筑-skills.png",
+    "badge": "非官方 · 技能",
+    "title": "「建筑」的搜索",
+    "footer": "Bot 建筑师",
+    "accent": [
+      110,
+      58,
+      74
+    ],
+    "paper": [
+      246,
+      232,
+      236
+    ],
+    "kicker": "一个结果"
+  },
+  {
     "file": "og-q-交接.png",
     "badge": "非官方 · 搜索",
     "title": "「交接」的搜索",
@@ -7800,7 +8565,7 @@
       236,
       220
     ],
-    "kicker": "18个结果"
+    "kicker": "19个结果"
   },
   {
     "file": "og-q-交易-tutorials.png",
@@ -7834,7 +8599,7 @@
       244,
       236
     ],
-    "kicker": "十个结果"
+    "kicker": "11个结果"
   },
   {
     "file": "og-q-交易-skills.png",
@@ -7953,7 +8718,24 @@
       236,
       220
     ],
-    "kicker": "27个结果"
+    "kicker": "29个结果"
+  },
+  {
+    "file": "og-q-脚本-official.png",
+    "badge": "非官方 · 官方资源",
+    "title": "「脚本」的搜索",
+    "footer": "官方把例行任务收成可重复脚本，复杂任务少用约三成额度（英文）",
+    "accent": [
+      194,
+      59,
+      34
+    ],
+    "paper": [
+      247,
+      236,
+      228
+    ],
+    "kicker": "一个结果"
   },
   {
     "file": "og-q-脚本-tutorials.png",
@@ -7970,7 +8752,7 @@
       240,
       224
     ],
-    "kicker": "七个结果"
+    "kicker": "八个结果"
   },
   {
     "file": "og-q-脚本-cases.png",
@@ -8463,7 +9245,7 @@
       236,
       220
     ],
-    "kicker": "14个结果"
+    "kicker": "17个结果"
   },
   {
     "file": "og-q-掘金-tutorials.png",
@@ -8497,13 +9279,13 @@
       244,
       236
     ],
-    "kicker": "五个结果"
+    "kicker": "六个结果"
   },
   {
     "file": "og-q-掘金-reviews.png",
     "badge": "非官方 · 评测对比",
     "title": "「掘金」的搜索",
-    "footer": "Grok Bot 正在吞掉电脑：买 Mac mini 给 Agent 用可以先缓缓",
+    "footer": "Grok Bot 正在吞掉电脑：买 Mac mini 给 Agent 用可以先缓缓 · 搭建 Personal Agent（一）：从常驻、定时到权限，拆开 Grok Bot 等五款产品",
     "accent": [
       28,
       25,
@@ -8514,7 +9296,7 @@
       234,
       228
     ],
-    "kicker": "一个结果"
+    "kicker": "三个结果"
   },
   {
     "file": "og-q-掘金-alternatives.png",
@@ -8736,6 +9518,40 @@
       226
     ],
     "kicker": "四个结果"
+  },
+  {
+    "file": "og-q-客户故事.png",
+    "badge": "非官方 · 搜索",
+    "title": "「客户故事」的搜索",
+    "footer": "官方客户故事",
+    "accent": [
+      194,
+      59,
+      34
+    ],
+    "paper": [
+      245,
+      236,
+      220
+    ],
+    "kicker": "一个结果"
+  },
+  {
+    "file": "og-q-客户故事-official.png",
+    "badge": "非官方 · 官方资源",
+    "title": "「客户故事」的搜索",
+    "footer": "官方客户故事",
+    "accent": [
+      194,
+      59,
+      34
+    ],
+    "paper": [
+      247,
+      236,
+      228
+    ],
+    "kicker": "一个结果"
   },
   {
     "file": "og-q-课程.png",
@@ -9364,7 +10180,7 @@
       236,
       220
     ],
-    "kicker": "74个结果"
+    "kicker": "75个结果"
   },
   {
     "file": "og-q-例程-official.png",
@@ -9432,7 +10248,7 @@
       232,
       236
     ],
-    "kicker": "22个结果"
+    "kicker": "23个结果"
   },
   {
     "file": "og-q-例程-reviews.png",
@@ -9500,7 +10316,7 @@
       236,
       220
     ],
-    "kicker": "80个结果"
+    "kicker": "86个结果"
   },
   {
     "file": "og-q-例行-official.png",
@@ -9517,7 +10333,7 @@
       236,
       228
     ],
-    "kicker": "五个结果"
+    "kicker": "七个结果"
   },
   {
     "file": "og-q-例行-tutorials.png",
@@ -9534,7 +10350,7 @@
       240,
       224
     ],
-    "kicker": "20个结果"
+    "kicker": "22个结果"
   },
   {
     "file": "og-q-例行-cases.png",
@@ -9619,7 +10435,109 @@
       232,
       226
     ],
-    "kicker": "26个结果"
+    "kicker": "28个结果"
+  },
+  {
+    "file": "og-q-例行任务.png",
+    "badge": "非官方 · 搜索",
+    "title": "「例行任务」的搜索",
+    "footer": "技能与例程 · Show HN",
+    "accent": [
+      194,
+      59,
+      34
+    ],
+    "paper": [
+      245,
+      236,
+      220
+    ],
+    "kicker": "43个结果"
+  },
+  {
+    "file": "og-q-例行任务-official.png",
+    "badge": "非官方 · 官方资源",
+    "title": "「例行任务」的搜索",
+    "footer": "技能与例程 · 同一档方案大约多出 7% 用量，例行任务最多再多 15%",
+    "accent": [
+      194,
+      59,
+      34
+    ],
+    "paper": [
+      247,
+      236,
+      228
+    ],
+    "kicker": "七个结果"
+  },
+  {
+    "file": "og-q-例行任务-tutorials.png",
+    "badge": "非官方 · 教程",
+    "title": "「例行任务」的搜索",
+    "footer": "同一账号只配一台云电脑：先跑通，再收成技能和例行任务 · 例行任务醒得越勤，周额度烧得越快",
+    "accent": [
+      90,
+      64,
+      24
+    ],
+    "paper": [
+      246,
+      240,
+      224
+    ],
+    "kicker": "九个结果"
+  },
+  {
+    "file": "og-q-例行任务-cases.png",
+    "badge": "非官方 · 实战案例",
+    "title": "「例行任务」的搜索",
+    "footer": "译文 · 只负责检查的例行任务，改成云电脑上的定时脚本",
+    "accent": [
+      46,
+      92,
+      64
+    ],
+    "paper": [
+      236,
+      244,
+      236
+    ],
+    "kicker": "三个结果"
+  },
+  {
+    "file": "og-q-例行任务-skills.png",
+    "badge": "非官方 · 技能",
+    "title": "「例行任务」的搜索",
+    "footer": "Show HN · 把 Bot、例行任务和自建技能备份成可对比的纯文本",
+    "accent": [
+      110,
+      58,
+      74
+    ],
+    "paper": [
+      246,
+      232,
+      236
+    ],
+    "kicker": "四个结果"
+  },
+  {
+    "file": "og-q-例行任务-community.png",
+    "badge": "非官方 · 社区与坑",
+    "title": "「例行任务」的搜索",
+    "footer": "收信例行任务按钟点跑，来信不会立刻叫醒 Bot · Mac 点不开例行任务详情，让 Bot 把已存提示词原文念出来",
+    "accent": [
+      154,
+      40,
+      28
+    ],
+    "paper": [
+      248,
+      232,
+      226
+    ],
+    "kicker": "20个结果"
   },
   {
     "file": "og-q-连不上.png",
@@ -9704,7 +10622,7 @@
       236,
       220
     ],
-    "kicker": "48个结果"
+    "kicker": "49个结果"
   },
   {
     "file": "og-q-连接器-official.png",
@@ -9806,7 +10724,58 @@
       232,
       226
     ],
-    "kicker": "15个结果"
+    "kicker": "16个结果"
+  },
+  {
+    "file": "og-q-链上.png",
+    "badge": "非官方 · 搜索",
+    "title": "「链上」的搜索",
+    "footer": "给 Grok Bot 的云电脑装一只有花费上限的链上钱包 · 让 Grok Bot 做的链上观察所盯了一周：清算预判是零（日文）",
+    "accent": [
+      194,
+      59,
+      34
+    ],
+    "paper": [
+      245,
+      236,
+      220
+    ],
+    "kicker": "两个结果"
+  },
+  {
+    "file": "og-q-链上-cases.png",
+    "badge": "非官方 · 实战案例",
+    "title": "「链上」的搜索",
+    "footer": "让 Grok Bot 做的链上观察所盯了一周：清算预判是零（日文）",
+    "accent": [
+      46,
+      92,
+      64
+    ],
+    "paper": [
+      236,
+      244,
+      236
+    ],
+    "kicker": "一个结果"
+  },
+  {
+    "file": "og-q-链上-skills.png",
+    "badge": "非官方 · 技能",
+    "title": "「链上」的搜索",
+    "footer": "给 Grok Bot 的云电脑装一只有花费上限的链上钱包",
+    "accent": [
+      110,
+      58,
+      74
+    ],
+    "paper": [
+      246,
+      232,
+      236
+    ],
+    "kicker": "一个结果"
   },
   {
     "file": "og-q-两百.png",
@@ -9942,7 +10911,7 @@
       236,
       220
     ],
-    "kicker": "80个结果"
+    "kicker": "85个结果"
   },
   {
     "file": "og-q-浏览器-official.png",
@@ -9993,7 +10962,7 @@
       244,
       236
     ],
-    "kicker": "12个结果"
+    "kicker": "13个结果"
   },
   {
     "file": "og-q-浏览器-skills.png",
@@ -10061,7 +11030,7 @@
       232,
       226
     ],
-    "kicker": "36个结果"
+    "kicker": "40个结果"
   },
   {
     "file": "og-q-浏览器测试.png",
@@ -10096,6 +11065,57 @@
       236
     ],
     "kicker": "一个结果"
+  },
+  {
+    "file": "og-q-旅行.png",
+    "badge": "非官方 · 搜索",
+    "title": "「旅行」的搜索",
+    "footer": "rogersmj · 旅行社总监用了两周",
+    "accent": [
+      194,
+      59,
+      34
+    ],
+    "paper": [
+      245,
+      236,
+      220
+    ],
+    "kicker": "13个结果"
+  },
+  {
+    "file": "og-q-旅行-cases.png",
+    "badge": "非官方 · 实战案例",
+    "title": "「旅行」的搜索",
+    "footer": "rogersmj · 旅行社总监用了两周",
+    "accent": [
+      46,
+      92,
+      64
+    ],
+    "paper": [
+      236,
+      244,
+      236
+    ],
+    "kicker": "11个结果"
+  },
+  {
+    "file": "og-q-旅行-reviews.png",
+    "badge": "非官方 · 评测对比",
+    "title": "「旅行」的搜索",
+    "footer": "购物、旅行、开站 · 实测 Grok Bot 旅行预订：机票酒店能一起比价改期，付款、酒店预订和租车网站没走通（英文）",
+    "accent": [
+      28,
+      25,
+      22
+    ],
+    "paper": [
+      236,
+      234,
+      228
+    ],
+    "kicker": "两个结果"
   },
   {
     "file": "og-q-乱码.png",
@@ -10537,7 +11557,7 @@
       236,
       220
     ],
-    "kicker": "59个结果"
+    "kicker": "61个结果"
   },
   {
     "file": "og-q-模板-official.png",
@@ -10605,7 +11625,7 @@
       232,
       236
     ],
-    "kicker": "28个结果"
+    "kicker": "30个结果"
   },
   {
     "file": "og-q-模板-reviews.png",
@@ -11016,6 +12036,40 @@
     "kicker": "五个结果"
   },
   {
+    "file": "og-q-年度回顾.png",
+    "badge": "非官方 · 搜索",
+    "title": "「年度回顾」的搜索",
+    "footer": "用 Bot 电脑上的记录做年度回顾，聊天原文不离开本机（英文）",
+    "accent": [
+      194,
+      59,
+      34
+    ],
+    "paper": [
+      245,
+      236,
+      220
+    ],
+    "kicker": "一个结果"
+  },
+  {
+    "file": "og-q-年度回顾-skills.png",
+    "badge": "非官方 · 技能",
+    "title": "「年度回顾」的搜索",
+    "footer": "用 Bot 电脑上的记录做年度回顾，聊天原文不离开本机（英文）",
+    "accent": [
+      110,
+      58,
+      74
+    ],
+    "paper": [
+      246,
+      232,
+      236
+    ],
+    "kicker": "一个结果"
+  },
+  {
     "file": "og-q-拍板.png",
     "badge": "非官方 · 搜索",
     "title": "「拍板」的搜索",
@@ -11030,7 +12084,7 @@
       236,
       220
     ],
-    "kicker": "十个结果"
+    "kicker": "11个结果"
   },
   {
     "file": "og-q-拍板-tutorials.png",
@@ -11064,7 +12118,7 @@
       244,
       236
     ],
-    "kicker": "六个结果"
+    "kicker": "七个结果"
   },
   {
     "file": "og-q-拍板-skills.png",
@@ -11098,7 +12152,7 @@
       236,
       220
     ],
-    "kicker": "740个结果"
+    "kicker": "757个结果"
   },
   {
     "file": "og-q-排障-official.png",
@@ -11149,7 +12203,7 @@
       244,
       236
     ],
-    "kicker": "51个结果"
+    "kicker": "52个结果"
   },
   {
     "file": "og-q-排障-skills.png",
@@ -11166,7 +12220,7 @@
       232,
       236
     ],
-    "kicker": "58个结果"
+    "kicker": "59个结果"
   },
   {
     "file": "og-q-排障-reviews.png",
@@ -11217,7 +12271,126 @@
       232,
       226
     ],
-    "kicker": "562个结果"
+    "kicker": "577个结果"
+  },
+  {
+    "file": "og-q-派活.png",
+    "badge": "非官方 · 搜索",
+    "title": "「派活」的搜索",
+    "footer": "可以派活的 AI 队友（The Verge） · Raycast 非正式扩展：启动器里给 Bot 同事派活",
+    "accent": [
+      194,
+      59,
+      34
+    ],
+    "paper": [
+      245,
+      236,
+      220
+    ],
+    "kicker": "35个结果"
+  },
+  {
+    "file": "og-q-派活-official.png",
+    "badge": "非官方 · 官方资源",
+    "title": "「派活」的搜索",
+    "footer": "群聊改成只读",
+    "accent": [
+      194,
+      59,
+      34
+    ],
+    "paper": [
+      247,
+      236,
+      228
+    ],
+    "kicker": "一个结果"
+  },
+  {
+    "file": "og-q-派活-tutorials.png",
+    "badge": "非官方 · 教程",
+    "title": "「派活」的搜索",
+    "footer": "四项更新 · 从 Eggbot 拉起社媒小队：总管派活，云端电脑排程发 X",
+    "accent": [
+      90,
+      64,
+      24
+    ],
+    "paper": [
+      246,
+      240,
+      224
+    ],
+    "kicker": "九个结果"
+  },
+  {
+    "file": "og-q-派活-cases.png",
+    "badge": "非官方 · 实战案例",
+    "title": "「派活」的搜索",
+    "footer": "一周实操 · Garvin",
+    "accent": [
+      46,
+      92,
+      64
+    ],
+    "paper": [
+      236,
+      244,
+      236
+    ],
+    "kicker": "九个结果"
+  },
+  {
+    "file": "og-q-派活-skills.png",
+    "badge": "非官方 · 技能",
+    "title": "「派活」的搜索",
+    "footer": "Raycast 非正式扩展：启动器里给 Bot 同事派活 · 让 Grok Bot 和自建 Hermes 经 Tailscale 互相派活",
+    "accent": [
+      110,
+      58,
+      74
+    ],
+    "paper": [
+      246,
+      232,
+      236
+    ],
+    "kicker": "十个结果"
+  },
+  {
+    "file": "og-q-派活-reviews.png",
+    "badge": "非官方 · 评测对比",
+    "title": "「派活」的搜索",
+    "footer": "可以派活的 AI 队友（The Verge）",
+    "accent": [
+      28,
+      25,
+      22
+    ],
+    "paper": [
+      236,
+      234,
+      228
+    ],
+    "kicker": "一个结果"
+  },
+  {
+    "file": "og-q-派活-community.png",
+    "badge": "非官方 · 社区与坑",
+    "title": "「派活」的搜索",
+    "footer": "r/GrokBot · 团队账号里哪些 Bot 能互相派活，哪些必须保持私人",
+    "accent": [
+      154,
+      40,
+      28
+    ],
+    "paper": [
+      248,
+      232,
+      226
+    ],
+    "kicker": "五个结果"
   },
   {
     "file": "og-q-彭政.png",
@@ -11404,7 +12577,7 @@
       236,
       220
     ],
-    "kicker": "五个结果"
+    "kicker": "七个结果"
   },
   {
     "file": "og-q-葡语-tutorials.png",
@@ -11455,7 +12628,7 @@
       234,
       228
     ],
-    "kicker": "三个结果"
+    "kicker": "五个结果"
   },
   {
     "file": "og-q-七岗.png",
@@ -12186,7 +13359,7 @@
       236,
       220
     ],
-    "kicker": "18个结果"
+    "kicker": "20个结果"
   },
   {
     "file": "og-q-权限-official.png",
@@ -12237,7 +13410,7 @@
       244,
       236
     ],
-    "kicker": "四个结果"
+    "kicker": "五个结果"
   },
   {
     "file": "og-q-权限-skills.png",
@@ -12271,7 +13444,7 @@
       234,
       228
     ],
-    "kicker": "四个结果"
+    "kicker": "五个结果"
   },
   {
     "file": "og-q-权限-community.png",
@@ -12543,7 +13716,7 @@
       236,
       220
     ],
-    "kicker": "158个结果"
+    "kicker": "169个结果"
   },
   {
     "file": "og-q-日文-tutorials.png",
@@ -12560,7 +13733,7 @@
       240,
       224
     ],
-    "kicker": "39个结果"
+    "kicker": "42个结果"
   },
   {
     "file": "og-q-日文-cases.png",
@@ -12577,7 +13750,7 @@
       244,
       236
     ],
-    "kicker": "77个结果"
+    "kicker": "82个结果"
   },
   {
     "file": "og-q-日文-skills.png",
@@ -12611,7 +13784,7 @@
       234,
       228
     ],
-    "kicker": "16个结果"
+    "kicker": "18个结果"
   },
   {
     "file": "og-q-日文-alternatives.png",
@@ -12645,7 +13818,7 @@
       232,
       226
     ],
-    "kicker": "15个结果"
+    "kicker": "16个结果"
   },
   {
     "file": "og-q-日文-takes.png",
@@ -13175,6 +14348,142 @@
     "kicker": "一个结果"
   },
   {
+    "file": "og-q-上手.png",
+    "badge": "非官方 · 搜索",
+    "title": "「上手」的搜索",
+    "footer": "发布稿 · 文档总览",
+    "accent": [
+      194,
+      59,
+      34
+    ],
+    "paper": [
+      245,
+      236,
+      220
+    ],
+    "kicker": "521个结果"
+  },
+  {
+    "file": "og-q-上手-official.png",
+    "badge": "非官方 · 官方资源",
+    "title": "「上手」的搜索",
+    "footer": "发布稿 · 文档总览",
+    "accent": [
+      194,
+      59,
+      34
+    ],
+    "paper": [
+      247,
+      236,
+      228
+    ],
+    "kicker": "50个结果"
+  },
+  {
+    "file": "og-q-上手-tutorials.png",
+    "badge": "非官方 · 教程",
+    "title": "「上手」的搜索",
+    "footer": "如何开始用 Grok Bot（Debbie） · 安装并建立第一批 Bot",
+    "accent": [
+      90,
+      64,
+      24
+    ],
+    "paper": [
+      246,
+      240,
+      224
+    ],
+    "kicker": "294个结果"
+  },
+  {
+    "file": "og-q-上手-cases.png",
+    "badge": "非官方 · 实战案例",
+    "title": "「上手」的搜索",
+    "footer": "歸藏 · Migue Baena：西语实机七岗，邮箱、HubSpot、盯网和自动发票",
+    "accent": [
+      46,
+      92,
+      64
+    ],
+    "paper": [
+      236,
+      244,
+      236
+    ],
+    "kicker": "52个结果"
+  },
+  {
+    "file": "og-q-上手-skills.png",
+    "badge": "非官方 · 技能",
+    "title": "「上手」的搜索",
+    "footer": "grokbots.best：可导入的 Grok Bot 模板橱窗 · Superposition：从市集导入 Copy Humanizer，先核对记忆、技能和例行再动手",
+    "accent": [
+      110,
+      58,
+      74
+    ],
+    "paper": [
+      246,
+      232,
+      236
+    ],
+    "kicker": "41个结果"
+  },
+  {
+    "file": "og-q-上手-reviews.png",
+    "badge": "非官方 · 评测对比",
+    "title": "「上手」的搜索",
+    "footer": "小红书 · Sven Böttger：用了一周，觉得它比 Claude Cowork / ChatGPT Work 更好上手",
+    "accent": [
+      28,
+      25,
+      22
+    ],
+    "paper": [
+      236,
+      234,
+      228
+    ],
+    "kicker": "28个结果"
+  },
+  {
+    "file": "og-q-上手-alternatives.png",
+    "badge": "非官方 · 开源替代",
+    "title": "「上手」的搜索",
+    "footer": "开源仿 Grok Bot：Windows 上用 Docker Compose 把 OpenMausBot 接到本机浏览器 · 自建 Hermes 常驻助理：模型、记忆和微信入口留在自己手里",
+    "accent": [
+      36,
+      92,
+      102
+    ],
+    "paper": [
+      232,
+      242,
+      242
+    ],
+    "kicker": "七个结果"
+  },
+  {
+    "file": "og-q-上手-community.png",
+    "badge": "非官方 · 社区与坑",
+    "title": "「上手」的搜索",
+    "footer": "grok-bot-linux：官网不给按钮的官方 Linux 安装包 · 刚上手就要把密钥贴进聊天：当婴儿岗来带",
+    "accent": [
+      154,
+      40,
+      28
+    ],
+    "paper": [
+      248,
+      232,
+      226
+    ],
+    "kicker": "49个结果"
+  },
+  {
     "file": "og-q-上下文.png",
     "badge": "非官方 · 搜索",
     "title": "「上下文」的搜索",
@@ -13461,7 +14770,7 @@
       236,
       220
     ],
-    "kicker": "19个结果"
+    "kicker": "21个结果"
   },
   {
     "file": "og-q-设计-official.png",
@@ -13484,7 +14793,7 @@
     "file": "og-q-设计-tutorials.png",
     "badge": "非官方 · 教程",
     "title": "「设计」的搜索",
-    "footer": "编制不是加人",
+    "footer": "编制不是加人 · 封面图文设计流水线",
     "accent": [
       90,
       64,
@@ -13495,7 +14804,7 @@
       240,
       224
     ],
-    "kicker": "一个结果"
+    "kicker": "两个结果"
   },
   {
     "file": "og-q-设计-cases.png",
@@ -13512,7 +14821,7 @@
       244,
       236
     ],
-    "kicker": "11个结果"
+    "kicker": "12个结果"
   },
   {
     "file": "og-q-设计-skills.png",
@@ -13597,7 +14906,7 @@
       236,
       220
     ],
-    "kicker": "15个结果"
+    "kicker": "16个结果"
   },
   {
     "file": "og-q-设置-official.png",
@@ -13682,7 +14991,7 @@
       232,
       226
     ],
-    "kicker": "十个结果"
+    "kicker": "11个结果"
   },
   {
     "file": "og-q-设置与通知.png",
@@ -13937,7 +15246,7 @@
       236,
       220
     ],
-    "kicker": "20个结果"
+    "kicker": "21个结果"
   },
   {
     "file": "og-q-十二-tutorials.png",
@@ -13971,7 +15280,7 @@
       244,
       236
     ],
-    "kicker": "八个结果"
+    "kicker": "九个结果"
   },
   {
     "file": "og-q-十二-reviews.png",
@@ -14192,7 +15501,7 @@
       236,
       220
     ],
-    "kicker": "18个结果"
+    "kicker": "19个结果"
   },
   {
     "file": "og-q-十一-tutorials.png",
@@ -14249,7 +15558,7 @@
     "file": "og-q-十一-community.png",
     "badge": "非官方 · 社区与坑",
     "title": "「十一」的搜索",
-    "footer": "三十一只 Bot 的第一次备份只算部分成功",
+    "footer": "三十一只 Bot 的第一次备份只算部分成功 · 舰队规则不会自动同步，例行任务也不吃后来改过的记忆",
     "accent": [
       154,
       40,
@@ -14260,7 +15569,7 @@
       232,
       226
     ],
-    "kicker": "一个结果"
+    "kicker": "两个结果"
   },
   {
     "file": "og-q-十一条.png",
@@ -15385,6 +16694,108 @@
     "kicker": "一个结果"
   },
   {
+    "file": "og-q-睡眠.png",
+    "badge": "非官方 · 搜索",
+    "title": "「睡眠」的搜索",
+    "footer": "Garmin 跑步教练：云电脑一次登录，Bot 按需拉睡眠和 HRV · 订满一个月后退订",
+    "accent": [
+      194,
+      59,
+      34
+    ],
+    "paper": [
+      245,
+      236,
+      220
+    ],
+    "kicker": "五个结果"
+  },
+  {
+    "file": "og-q-睡眠-tutorials.png",
+    "badge": "非官方 · 教程",
+    "title": "「睡眠」的搜索",
+    "footer": "Garmin 跑步教练：云电脑一次登录，Bot 按需拉睡眠和 HRV",
+    "accent": [
+      90,
+      64,
+      24
+    ],
+    "paper": [
+      246,
+      240,
+      224
+    ],
+    "kicker": "一个结果"
+  },
+  {
+    "file": "og-q-睡眠-reviews.png",
+    "badge": "非官方 · 评测对比",
+    "title": "「睡眠」的搜索",
+    "footer": "订满一个月后退订 · 用满一个月后退订",
+    "accent": [
+      28,
+      25,
+      22
+    ],
+    "paper": [
+      236,
+      234,
+      228
+    ],
+    "kicker": "两个结果"
+  },
+  {
+    "file": "og-q-睡眠-community.png",
+    "badge": "非官方 · 社区与坑",
+    "title": "「睡眠」的搜索",
+    "footer": "安全卡片密钥还在，睡眠唤醒后新的 Shell 会话却是空的 · 云电脑几分钟不干活就会睡，后台挂着的命令不算醒着",
+    "accent": [
+      154,
+      40,
+      28
+    ],
+    "paper": [
+      248,
+      232,
+      226
+    ],
+    "kicker": "两个结果"
+  },
+  {
+    "file": "og-q-思维导图.png",
+    "badge": "非官方 · 搜索",
+    "title": "「思维导图」的搜索",
+    "footer": "大纲已经写好",
+    "accent": [
+      194,
+      59,
+      34
+    ],
+    "paper": [
+      245,
+      236,
+      220
+    ],
+    "kicker": "一个结果"
+  },
+  {
+    "file": "og-q-思维导图-cases.png",
+    "badge": "非官方 · 实战案例",
+    "title": "「思维导图」的搜索",
+    "footer": "大纲已经写好",
+    "accent": [
+      46,
+      92,
+      64
+    ],
+    "paper": [
+      236,
+      244,
+      236
+    ],
+    "kicker": "一个结果"
+  },
+  {
     "file": "og-q-松田.png",
     "badge": "非官方 · 搜索",
     "title": "「松田」的搜索",
@@ -15994,7 +17405,7 @@
       236,
       220
     ],
-    "kicker": "103个结果"
+    "kicker": "108个结果"
   },
   {
     "file": "og-q-团队-official.png",
@@ -16011,7 +17422,7 @@
       236,
       228
     ],
-    "kicker": "17个结果"
+    "kicker": "18个结果"
   },
   {
     "file": "og-q-团队-tutorials.png",
@@ -16028,7 +17439,7 @@
       240,
       224
     ],
-    "kicker": "26个结果"
+    "kicker": "27个结果"
   },
   {
     "file": "og-q-团队-cases.png",
@@ -16045,7 +17456,7 @@
       244,
       236
     ],
-    "kicker": "13个结果"
+    "kicker": "14个结果"
   },
   {
     "file": "og-q-团队-skills.png",
@@ -16079,7 +17490,7 @@
       234,
       228
     ],
-    "kicker": "七个结果"
+    "kicker": "八个结果"
   },
   {
     "file": "og-q-团队-alternatives.png",
@@ -16113,7 +17524,7 @@
       232,
       226
     ],
-    "kicker": "27个结果"
+    "kicker": "28个结果"
   },
   {
     "file": "og-q-团队设计.png",
@@ -16369,6 +17780,57 @@
       226
     ],
     "kicker": "一个结果"
+  },
+  {
+    "file": "og-q-外联.png",
+    "badge": "非官方 · 搜索",
+    "title": "「外联」的搜索",
+    "footer": "Dawood · r/GrokBot",
+    "accent": [
+      194,
+      59,
+      34
+    ],
+    "paper": [
+      245,
+      236,
+      220
+    ],
+    "kicker": "16个结果"
+  },
+  {
+    "file": "og-q-外联-tutorials.png",
+    "badge": "非官方 · 教程",
+    "title": "「外联」的搜索",
+    "footer": "r/GrokBot · Zinho",
+    "accent": [
+      90,
+      64,
+      24
+    ],
+    "paper": [
+      246,
+      240,
+      224
+    ],
+    "kicker": "七个结果"
+  },
+  {
+    "file": "og-q-外联-cases.png",
+    "badge": "非官方 · 实战案例",
+    "title": "「外联」的搜索",
+    "footer": "Dawood · Eric Siu",
+    "accent": [
+      46,
+      92,
+      64
+    ],
+    "paper": [
+      236,
+      244,
+      236
+    ],
+    "kicker": "九个结果"
   },
   {
     "file": "og-q-王树义.png",
@@ -16674,7 +18136,7 @@
       236,
       220
     ],
-    "kicker": "73个结果"
+    "kicker": "74个结果"
   },
   {
     "file": "og-q-文件-official.png",
@@ -16776,7 +18238,7 @@
       232,
       226
     ],
-    "kicker": "35个结果"
+    "kicker": "36个结果"
   },
   {
     "file": "og-q-文件与结果.png",
@@ -17459,6 +18921,57 @@
     "kicker": "一个结果"
   },
   {
+    "file": "og-q-项目经理.png",
+    "badge": "非官方 · 搜索",
+    "title": "「项目经理」的搜索",
+    "footer": "Alex Finn · Airdev",
+    "accent": [
+      194,
+      59,
+      34
+    ],
+    "paper": [
+      245,
+      236,
+      220
+    ],
+    "kicker": "五个结果"
+  },
+  {
+    "file": "og-q-项目经理-tutorials.png",
+    "badge": "非官方 · 教程",
+    "title": "「项目经理」的搜索",
+    "footer": "Airdev",
+    "accent": [
+      90,
+      64,
+      24
+    ],
+    "paper": [
+      246,
+      240,
+      224
+    ],
+    "kicker": "一个结果"
+  },
+  {
+    "file": "og-q-项目经理-cases.png",
+    "badge": "非官方 · 实战案例",
+    "title": "「项目经理」的搜索",
+    "footer": "Alex Finn · 只跟项目经理说话，六只 Bot 做出 Roblox 忍者游戏",
+    "accent": [
+      46,
+      92,
+      64
+    ],
+    "paper": [
+      236,
+      244,
+      236
+    ],
+    "kicker": "四个结果"
+  },
+  {
     "file": "og-q-消息与协作.png",
     "badge": "非官方 · 搜索",
     "title": "「消息与协作」的搜索",
@@ -17796,7 +19309,7 @@
       236,
       220
     ],
-    "kicker": "十个结果"
+    "kicker": "11个结果"
   },
   {
     "file": "og-q-协作-official.png",
@@ -17847,7 +19360,7 @@
       244,
       236
     ],
-    "kicker": "两个结果"
+    "kicker": "三个结果"
   },
   {
     "file": "og-q-协作-alternatives.png",
@@ -18238,7 +19751,7 @@
       236,
       220
     ],
-    "kicker": "四个结果"
+    "kicker": "五个结果"
   },
   {
     "file": "og-q-许可-official.png",
@@ -18254,6 +19767,23 @@
       247,
       236,
       228
+    ],
+    "kicker": "一个结果"
+  },
+  {
+    "file": "og-q-许可-tutorials.png",
+    "badge": "非官方 · 教程",
+    "title": "「许可」的搜索",
+    "footer": "例行任务教程",
+    "accent": [
+      90,
+      64,
+      24
+    ],
+    "paper": [
+      246,
+      240,
+      224
     ],
     "kicker": "一个结果"
   },
@@ -18288,6 +19818,40 @@
       232,
       242,
       242
+    ],
+    "kicker": "一个结果"
+  },
+  {
+    "file": "og-q-悬浮条.png",
+    "badge": "非官方 · 搜索",
+    "title": "「悬浮条」的搜索",
+    "footer": "Windows 悬浮条别被 Grok Bot 旧会话的修改时间骗了（英文）",
+    "accent": [
+      194,
+      59,
+      34
+    ],
+    "paper": [
+      245,
+      236,
+      220
+    ],
+    "kicker": "一个结果"
+  },
+  {
+    "file": "og-q-悬浮条-skills.png",
+    "badge": "非官方 · 技能",
+    "title": "「悬浮条」的搜索",
+    "footer": "Windows 悬浮条别被 Grok Bot 旧会话的修改时间骗了（英文）",
+    "accent": [
+      110,
+      58,
+      74
+    ],
+    "paper": [
+      246,
+      232,
+      236
     ],
     "kicker": "一个结果"
   },
@@ -18510,7 +20074,7 @@
       236,
       220
     ],
-    "kicker": "11个结果"
+    "kicker": "12个结果"
   },
   {
     "file": "og-q-验证码-cases.png",
@@ -18578,7 +20142,7 @@
       232,
       226
     ],
-    "kicker": "四个结果"
+    "kicker": "五个结果"
   },
   {
     "file": "og-q-一百二十.png",
@@ -18697,7 +20261,7 @@
       236,
       220
     ],
-    "kicker": "65个结果"
+    "kicker": "67个结果"
   },
   {
     "file": "og-q-一周-official.png",
@@ -18714,7 +20278,7 @@
       236,
       228
     ],
-    "kicker": "两个结果"
+    "kicker": "三个结果"
   },
   {
     "file": "og-q-一周-tutorials.png",
@@ -18748,7 +20312,7 @@
       244,
       236
     ],
-    "kicker": "35个结果"
+    "kicker": "36个结果"
   },
   {
     "file": "og-q-一周-skills.png",
@@ -18822,7 +20386,7 @@
     "file": "og-q-医院.png",
     "badge": "非官方 · 搜索",
     "title": "「医院」的搜索",
-    "footer": "云电脑在美国、删岗登录还在：从官方安全文档看 Grok Bot 能不能进医院",
+    "footer": "云电脑在美国、删岗登录还在：从官方安全文档看 Grok Bot 能不能进医院 · 医院拜访口述整理成 CRM 字段：问价不等于已在供货",
     "accent": [
       194,
       59,
@@ -18832,6 +20396,23 @@
       245,
       236,
       220
+    ],
+    "kicker": "两个结果"
+  },
+  {
+    "file": "og-q-医院-skills.png",
+    "badge": "非官方 · 技能",
+    "title": "「医院」的搜索",
+    "footer": "医院拜访口述整理成 CRM 字段：问价不等于已在供货",
+    "accent": [
+      110,
+      58,
+      74
+    ],
+    "paper": [
+      246,
+      232,
+      236
     ],
     "kicker": "一个结果"
   },
@@ -19108,6 +20689,176 @@
     "kicker": "三个结果"
   },
   {
+    "file": "og-q-应用.png",
+    "badge": "非官方 · 搜索",
+    "title": "「应用」的搜索",
+    "footer": "iOS 文档 · 云电脑与应用",
+    "accent": [
+      194,
+      59,
+      34
+    ],
+    "paper": [
+      245,
+      236,
+      220
+    ],
+    "kicker": "51个结果"
+  },
+  {
+    "file": "og-q-应用-official.png",
+    "badge": "非官方 · 官方资源",
+    "title": "「应用」的搜索",
+    "footer": "iOS 文档 · 云电脑与应用",
+    "accent": [
+      194,
+      59,
+      34
+    ],
+    "paper": [
+      247,
+      236,
+      228
+    ],
+    "kicker": "六个结果"
+  },
+  {
+    "file": "og-q-应用-tutorials.png",
+    "badge": "非官方 · 教程",
+    "title": "「应用」的搜索",
+    "footer": "把跨应用的活交出去 · 在 NixOS 上跑官方 Grok Bot：登录链接要等应用装进系统",
+    "accent": [
+      90,
+      64,
+      24
+    ],
+    "paper": [
+      246,
+      240,
+      224
+    ],
+    "kicker": "三个结果"
+  },
+  {
+    "file": "og-q-应用-cases.png",
+    "badge": "非官方 · 实战案例",
+    "title": "「应用」的搜索",
+    "footer": "Kinopee · Bindu",
+    "accent": [
+      46,
+      92,
+      64
+    ],
+    "paper": [
+      236,
+      244,
+      236
+    ],
+    "kicker": "13个结果"
+  },
+  {
+    "file": "og-q-应用-skills.png",
+    "badge": "非官方 · 技能",
+    "title": "「应用」的搜索",
+    "footer": "Bool 官方插件 · Evan Bacon",
+    "accent": [
+      110,
+      58,
+      74
+    ],
+    "paper": [
+      246,
+      232,
+      236
+    ],
+    "kicker": "11个结果"
+  },
+  {
+    "file": "og-q-应用-reviews.png",
+    "badge": "非官方 · 评测对比",
+    "title": "「应用」的搜索",
+    "footer": "dots、Grok Bot 和 Meta Muse 怎么选：先看应用是怎么接上的 · 同一个选餐厅小应用做一个月：Grok Bot 第一版最接近成品，14.3 小时烧完一周额度",
+    "accent": [
+      28,
+      25,
+      22
+    ],
+    "paper": [
+      236,
+      234,
+      228
+    ],
+    "kicker": "两个结果"
+  },
+  {
+    "file": "og-q-应用-alternatives.png",
+    "badge": "非官方 · 开源替代",
+    "title": "「应用」的搜索",
+    "footer": "TecAdRiseBot：开源本机多 Agent 替代，应用开着例程才跑",
+    "accent": [
+      36,
+      92,
+      102
+    ],
+    "paper": [
+      232,
+      242,
+      242
+    ],
+    "kicker": "一个结果"
+  },
+  {
+    "file": "og-q-应用-community.png",
+    "badge": "非官方 · 社区与坑",
+    "title": "「应用」的搜索",
+    "footer": "Jared Atchison：X 插件报 user-not-enrolled，改成按量计费生产应用才通 · 员工",
+    "accent": [
+      154,
+      40,
+      28
+    ],
+    "paper": [
+      248,
+      232,
+      226
+    ],
+    "kicker": "15个结果"
+  },
+  {
+    "file": "og-q-应用发布.png",
+    "badge": "非官方 · 搜索",
+    "title": "「应用发布」的搜索",
+    "footer": "官方",
+    "accent": [
+      194,
+      59,
+      34
+    ],
+    "paper": [
+      245,
+      236,
+      220
+    ],
+    "kicker": "一个结果"
+  },
+  {
+    "file": "og-q-应用发布-official.png",
+    "badge": "非官方 · 官方资源",
+    "title": "「应用发布」的搜索",
+    "footer": "官方",
+    "accent": [
+      194,
+      59,
+      34
+    ],
+    "paper": [
+      247,
+      236,
+      228
+    ],
+    "kicker": "一个结果"
+  },
+  {
     "file": "og-q-英伟达.png",
     "badge": "非官方 · 搜索",
     "title": "「英伟达」的搜索",
@@ -19156,7 +20907,7 @@
       236,
       220
     ],
-    "kicker": "69个结果"
+    "kicker": "74个结果"
   },
   {
     "file": "og-q-用量-official.png",
@@ -19190,7 +20941,7 @@
       240,
       224
     ],
-    "kicker": "十个结果"
+    "kicker": "13个结果"
   },
   {
     "file": "og-q-用量-cases.png",
@@ -19224,7 +20975,7 @@
       232,
       236
     ],
-    "kicker": "11个结果"
+    "kicker": "12个结果"
   },
   {
     "file": "og-q-用量-reviews.png",
@@ -19275,7 +21026,7 @@
       232,
       226
     ],
-    "kicker": "27个结果"
+    "kicker": "28个结果"
   },
   {
     "file": "og-q-邮箱.png",
@@ -19292,7 +21043,7 @@
       236,
       220
     ],
-    "kicker": "60个结果"
+    "kicker": "61个结果"
   },
   {
     "file": "og-q-邮箱-official.png",
@@ -19343,7 +21094,7 @@
       244,
       236
     ],
-    "kicker": "13个结果"
+    "kicker": "14个结果"
   },
   {
     "file": "og-q-邮箱-skills.png",
@@ -19785,7 +21536,7 @@
       236,
       220
     ],
-    "kicker": "338个结果"
+    "kicker": "345个结果"
   },
   {
     "file": "og-q-云电脑-official.png",
@@ -19819,7 +21570,7 @@
       240,
       224
     ],
-    "kicker": "58个结果"
+    "kicker": "60个结果"
   },
   {
     "file": "og-q-云电脑-cases.png",
@@ -19870,7 +21621,7 @@
       234,
       228
     ],
-    "kicker": "32个结果"
+    "kicker": "33个结果"
   },
   {
     "file": "og-q-云电脑-alternatives.png",
@@ -19887,7 +21638,7 @@
       242,
       242
     ],
-    "kicker": "十个结果"
+    "kicker": "11个结果"
   },
   {
     "file": "og-q-云电脑-community.png",
@@ -19904,7 +21655,7 @@
       232,
       226
     ],
-    "kicker": "119个结果"
+    "kicker": "122个结果"
   },
   {
     "file": "og-q-云电脑-takes.png",
@@ -20261,7 +22012,7 @@
       236,
       220
     ],
-    "kicker": "29个结果"
+    "kicker": "30个结果"
   },
   {
     "file": "og-q-账单-tutorials.png",
@@ -20346,7 +22097,7 @@
       232,
       226
     ],
-    "kicker": "四个结果"
+    "kicker": "五个结果"
   },
   {
     "file": "og-q-账号.png",
@@ -20363,7 +22114,7 @@
       236,
       220
     ],
-    "kicker": "96个结果"
+    "kicker": "98个结果"
   },
   {
     "file": "og-q-账号-official.png",
@@ -20414,7 +22165,7 @@
       244,
       236
     ],
-    "kicker": "14个结果"
+    "kicker": "15个结果"
   },
   {
     "file": "og-q-账号-skills.png",
@@ -20465,7 +22216,7 @@
       232,
       226
     ],
-    "kicker": "43个结果"
+    "kicker": "44个结果"
   },
   {
     "file": "og-q-折算.png",
@@ -21043,7 +22794,7 @@
       236,
       220
     ],
-    "kicker": "40个结果"
+    "kicker": "41个结果"
   },
   {
     "file": "og-q-重置-official.png",
@@ -21128,7 +22879,7 @@
       232,
       226
     ],
-    "kicker": "29个结果"
+    "kicker": "30个结果"
   },
   {
     "file": "og-q-周报.png",
@@ -21145,7 +22896,7 @@
       236,
       220
     ],
-    "kicker": "12个结果"
+    "kicker": "13个结果"
   },
   {
     "file": "og-q-周报-tutorials.png",
@@ -21179,7 +22930,7 @@
       244,
       236
     ],
-    "kicker": "七个结果"
+    "kicker": "八个结果"
   },
   {
     "file": "og-q-周报-skills.png",
@@ -21213,7 +22964,7 @@
       236,
       220
     ],
-    "kicker": "88个结果"
+    "kicker": "90个结果"
   },
   {
     "file": "og-q-周额度-official.png",
@@ -21247,7 +22998,7 @@
       240,
       224
     ],
-    "kicker": "19个结果"
+    "kicker": "20个结果"
   },
   {
     "file": "og-q-周额度-cases.png",
@@ -21281,7 +23032,7 @@
       232,
       236
     ],
-    "kicker": "12个结果"
+    "kicker": "13个结果"
   },
   {
     "file": "og-q-周额度-reviews.png",
@@ -21741,6 +23492,74 @@
       236
     ],
     "kicker": "一个结果"
+  },
+  {
+    "file": "og-q-作业.png",
+    "badge": "非官方 · 搜索",
+    "title": "「作业」的搜索",
+    "footer": "《Grok Bot 入门》：从第一个闭环到能交作业的小队 · 同一套销售作业对打",
+    "accent": [
+      194,
+      59,
+      34
+    ],
+    "paper": [
+      245,
+      236,
+      220
+    ],
+    "kicker": "四个结果"
+  },
+  {
+    "file": "og-q-作业-tutorials.png",
+    "badge": "非官方 · 教程",
+    "title": "「作业」的搜索",
+    "footer": "《Grok Bot 入门》：从第一个闭环到能交作业的小队",
+    "accent": [
+      90,
+      64,
+      24
+    ],
+    "paper": [
+      246,
+      240,
+      224
+    ],
+    "kicker": "一个结果"
+  },
+  {
+    "file": "og-q-作业-cases.png",
+    "badge": "非官方 · 实战案例",
+    "title": "「作业」的搜索",
+    "footer": "作业盯梢半小时搭好",
+    "accent": [
+      46,
+      92,
+      64
+    ],
+    "paper": [
+      236,
+      244,
+      236
+    ],
+    "kicker": "一个结果"
+  },
+  {
+    "file": "og-q-作业-reviews.png",
+    "badge": "非官方 · 评测对比",
+    "title": "「作业」的搜索",
+    "footer": "同一套销售作业对打 · 选 Muse、Grok Bot 还是 dots：先看周额度被谁吃掉",
+    "accent": [
+      28,
+      25,
+      22
+    ],
+    "paper": [
+      236,
+      234,
+      228
+    ],
+    "kicker": "两个结果"
   },
   {
     "file": "og-q-AI超元域.png",
@@ -22253,6 +24072,40 @@
     "kicker": "一个结果"
   },
   {
+    "file": "og-q-Grok実務ログ.png",
+    "badge": "非官方 · 搜索",
+    "title": "「Grok実務ログ」的搜索",
+    "footer": "12 月 14 日操作记录：发 note 第一次开错浏览器窗口，周报帖末尾少了一个句号（日文）",
+    "accent": [
+      194,
+      59,
+      34
+    ],
+    "paper": [
+      245,
+      236,
+      220
+    ],
+    "kicker": "一个结果"
+  },
+  {
+    "file": "og-q-Grok実務ログ-cases.png",
+    "badge": "非官方 · 实战案例",
+    "title": "「Grok実務ログ」的搜索",
+    "footer": "12 月 14 日操作记录：发 note 第一次开错浏览器窗口，周报帖末尾少了一个句号（日文）",
+    "accent": [
+      46,
+      92,
+      64
+    ],
+    "paper": [
+      236,
+      244,
+      236
+    ],
+    "kicker": "一个结果"
+  },
+  {
     "file": "og-q-hi超纯.png",
     "badge": "非官方 · 搜索",
     "title": "「hi超纯」的搜索",
@@ -22488,7 +24341,7 @@
       236,
       220
     ],
-    "kicker": "44个结果"
+    "kicker": "46个结果"
   },
   {
     "file": "og-q-Slack-official.png",
@@ -22522,7 +24375,7 @@
       240,
       224
     ],
-    "kicker": "八个结果"
+    "kicker": "九个结果"
   },
   {
     "file": "og-q-Slack-cases.png",
@@ -22579,7 +24432,7 @@
     "file": "og-q-Slack-alternatives.png",
     "badge": "非官方 · 开源替代",
     "title": "「Slack」的搜索",
-    "footer": "可自托管的开源替代 Klex：能换模型，并接 Slack、GitHub 和 Linear",
+    "footer": "可自托管的开源替代 Klex：能换模型，并接 Slack、GitHub 和 Linear · 开源替代 AppuBot：给每只 Bot 单独接上 WhatsApp、Slack 和 Discord（英文）",
     "accent": [
       36,
       92,
@@ -22590,7 +24443,7 @@
       242,
       242
     ],
-    "kicker": "一个结果"
+    "kicker": "两个结果"
   },
   {
     "file": "og-q-Slack-community.png",
@@ -22878,6 +24731,40 @@
       236,
       244,
       236
+    ],
+    "kicker": "一个结果"
+  },
+  {
+    "file": "og-q-ひとり社長とAI社員の運営録.png",
+    "badge": "非官方 · 搜索",
+    "title": "「ひとり社長とAI社員の運営録」的搜索",
+    "footer": "切回原来的 note 账号时登不进去：一人公司从两次失败里写出「失败一次就停」（日文）",
+    "accent": [
+      194,
+      59,
+      34
+    ],
+    "paper": [
+      245,
+      236,
+      220
+    ],
+    "kicker": "一个结果"
+  },
+  {
+    "file": "og-q-ひとり社長とAI社員の運営録-community.png",
+    "badge": "非官方 · 社区与坑",
+    "title": "「ひとり社長とAI社員の運営録」的搜索",
+    "footer": "切回原来的 note 账号时登不进去：一人公司从两次失败里写出「失败一次就停」（日文）",
+    "accent": [
+      154,
+      40,
+      28
+    ],
+    "paper": [
+      248,
+      232,
+      226
     ],
     "kicker": "一个结果"
   }
