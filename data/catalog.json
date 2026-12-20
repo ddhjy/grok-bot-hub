@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "sections": [
     {
       "id": "official",
@@ -61891,6 +61891,704 @@
         "工程"
       ],
       "added": "2026-12-20"
+    },
+    {
+      "id": "x-benln-141352",
+      "title": "近几天已上线：CarPlay、聊天里构建应用、更快的例程、购票、朗读和推荐奖励（英文）",
+      "url": "https://x.com/benln/status/2134695561903141352",
+      "blurb": "SpaceXSI 的 Ben Lang 列出 Grok Bot 近几天推出的六项：Apple CarPlay、在聊天里构建并部署应用、例程快一倍且少用约三成 token、聊天里购买电影和演唱会票、任意回复可以朗读，以及每月最高 500 美元额度的推荐计划。",
+      "section": "official",
+      "tags": [
+        "上手",
+        "电脑",
+        "计费"
+      ],
+      "added": "2026-12-21"
+    },
+    {
+      "id": "x-bot-165901",
+      "title": "官方：送朋友两周 Grok Bot，自己每月最多 500 美元额度（英文）",
+      "url": "https://x.com/bot/status/2134352582831165901",
+      "blurb": "官方账号宣布可以送朋友两周免费使用，自己每月最多获得 500 美元额度；同一帖的下一条写明目前仅限美国，条款在 https://spacexsi.com/legal/referral-program-terms。",
+      "section": "official",
+      "tags": [
+        "计费"
+      ],
+      "added": "2026-12-21"
+    },
+    {
+      "id": "x-elonmusk-499789",
+      "title": "马斯克：用量要么收入打平，要么允许用数据训练（英文）",
+      "url": "https://x.com/elonmusk/status/2134430783687499789",
+      "blurb": "马斯克写道，Grok Bot 的用量限制按这个原则执行：收入至少要打平，或者用户允许 Grok 用这些数据训练；又亏钱、又不能靠训练把 Grok 变好，显然不可持续。",
+      "section": "official",
+      "tags": [
+        "计费",
+        "安全"
+      ],
+      "added": "2026-12-21"
+    },
+    {
+      "id": "x-elonmusk-731499",
+      "title": "马斯克：「用你的数据训练」是收集 Bot 做错的案例（英文）",
+      "url": "https://x.com/elonmusk/status/2134671113447731499",
+      "blurb": "马斯克解释，对 Grok Bot 来说「用你的数据训练」只是为了找出它做错或没做完的任务以便修 bug，并拿特斯拉 FSD 作比：不缺做对的简单例子，缺的是失败案例。",
+      "section": "official",
+      "tags": [
+        "安全",
+        "计费"
+      ],
+      "added": "2026-12-21"
+    },
+    {
+      "id": "x-botskills101-510275",
+      "title": "先跑通再存成技能：可录十分钟电脑操作，团队里也能发布（英文）",
+      "url": "https://x.com/botskills101/status/2134363186606510275",
+      "blurb": "Mr Bot 写道要先在聊天里把任务跑稳再命名保存，以免把坏步骤冻进技能；有 Teach a task 时，在一对一对话的电脑视图里说明结果，最多录十分钟可见操作且不录音频，再补上判断、失败处理、校验、预期输出和审批边界；私人技能在所有 Bot 共用的库里，团队若允许发布，就在 Connect apps 里选中技能、写上说明、点 Publish，之后的修改用 Sync 推送。",
+      "section": "tutorials",
+      "tags": [
+        "插件",
+        "多Bot",
+        "上手"
+      ],
+      "added": "2026-12-21"
+    },
+    {
+      "id": "x-medfordpl-410884",
+      "title": "先手动跑通并存成技能，试跑通过后再排例程（英文）",
+      "url": "https://x.com/MedfordPL/status/2134366159906410884",
+      "blurb": "Medford 建议不要一上来就排例程：先手动跑一遍，修好会坏的地方，再让它把流程存成技能；私人技能会在你的全部 Bot 之间共用，无聊的试跑通过之后才把它变成例程。",
+      "section": "tutorials",
+      "tags": [
+        "插件",
+        "多Bot"
+      ],
+      "added": "2026-12-21"
+    },
+    {
+      "id": "x-akitti-125060",
+      "title": "让工具自己跑，每周才叫醒一次去改漏掉的异常（英文）",
+      "url": "https://x.com/Akitti/status/2134679173629125060",
+      "blurb": "Akitti 让 Bot 做出能自动运行的工具，再加一层可以手点的界面，并要求这些工具不要靠唤醒任务、也不要由 Bot 手工操作；第一个月每周叫醒一次，专门改原先没覆盖到的异常，一件事做不完就再拆开技能，作者说这样能把用量砍掉 300% 以上。",
+      "section": "cases",
+      "tags": [
+        "计费",
+        "工程",
+        "插件"
+      ],
+      "added": "2026-12-21"
+    },
+    {
+      "id": "x-timhaldorsson-820122",
+      "title": "接上搜索控制台和站点，让 Bot 按例程做 SEO（英文）",
+      "url": "https://x.com/TimHaldorsson/status/2134678241784820122",
+      "blurb": "Tim Haldorsson 的做法是先讲清网站、想要的受众和他们要做的事，接上 Google Search Console、Google Analytics 和 Bing Search Console 做基线审计，再接 WordPress、Webflow 或 Vercel 去改；关键词和含图片、引用的草稿先给人看过再发出，然后放进例程自动跑，并由 Bot 交来前一天的流量报告，他称一个新站大约两周后开始出现成百上千来自 Google 的访问。",
+      "section": "cases",
+      "tags": [
+        "运营",
+        "工程"
+      ],
+      "added": "2026-12-21"
+    },
+    {
+      "id": "x-shendreee-429299",
+      "title": "浦那见面会：流量一冲高，Bot 自己醒来修 Kubernetes（英文）",
+      "url": "https://x.com/shendreee/status/2134701751106429299",
+      "blurb": "Rahul Shendre 在浦那的 Grok Bot 见面会上演示，把 Bot 放进一个 Kubernetes 应用的待命里：流量冲高、东西坏了，它自己醒来，找到原因并修好；现场观众用手机在他的 Bot 做的应用里投票，决定下一步弄坏什么，Bot 当场再修一次。",
+      "section": "cases",
+      "tags": [
+        "工程",
+        "排障"
+      ],
+      "added": "2026-12-21"
+    },
+    {
+      "id": "x-derikbarefield-121670",
+      "title": "升上 Ultra 后 Bot 不读页就报文件找不到，36 小时多烧 500 美元（英文）",
+      "url": "https://x.com/derikbarefield/status/2134706344792121670",
+      "blurb": "Derik Barefield 写道，12 月 1 日至 2 日刚升上 200 美元的 Ultra，Bot 就违反他写明的规则，有 29 起不读页面就报文件「找不到」，返工在 36 小时内打满周额度，并再买了五份 100 美元额度包（额外 500 美元），其中有一笔 42 分钟烧完 100 美元、一笔 61 分钟烧完 100 美元；他称工单 T-L94660 书面承认这是已知 bug，但昨晚仍拒绝退还额度。",
+      "section": "community",
+      "tags": [
+        "计费",
+        "排障"
+      ],
+      "added": "2026-12-21"
+    },
+    {
+      "id": "forum-181084",
+      "title": "别的 Bot 转达删除，删不掉只按日程跑的例程（英文）",
+      "url": "https://forum.cursor.com/t/grok-bot-updateroutine-delete-refuses-to-remove-a-paused-schedule-only-routine-on-an-agent-initiated-turn-even-when-john-asked-for-the-deletion/181084",
+      "blurb": "12 月 20 日约 05:16（太平洋时间），用户在 iPhone 主聊天回复「5 - fix」，让 xAI Assistant 转告 shopping 删除已暂停、只按日程跑的例程 daily-fitness-brief，shopping 核对转写确认是本人同意后仍被 UpdateRoutine 的 delete 拒绝，返回 Nothing was deleted：这一轮不是用户自己开的头，只按日程单独跑的例程只能由用户删除，因为如果允许过它购买，删掉就会永久取消该权限，换一条也拿不回来；员工确认这是故意的保护，而且现在覆盖个人 Bot 上每一条已排程例程，不论是否暂停、有没有购买权限，别的 Bot 转达也算，即便能追溯到你刚才那句话，现在要删就直接给 shopping 发消息让它删 daily-fitness-brief，或在应用的例程列表里删除，该例程是每天美国东部 10:00 的健康简报且 lastRun 为空，iOS 1.31.0（29991）的关于页是 12 月 18 日看的、20 日没有再核对。",
+      "section": "community",
+      "tags": [
+        "排障",
+        "多Bot"
+      ],
+      "added": "2026-12-21"
+    },
+    {
+      "id": "forum-181069",
+      "title": "Bot 拉起的云代理沿用默认模型，费用记在 Cursor 方案（英文）",
+      "url": "https://forum.cursor.com/t/heads-up-bug-grok-bot-can-launch-cloud-agents-on-other-models-claude-4-5-opus-high-thinking-without-warning-causing-on-demand-overages/181069",
+      "blurb": "员工核对 12 月 19 日的运行后确认，Grok Bot 启动云代理时如果没有点名模型，就用 Cloud Agents 里保存的 Default model，这次是 claude-4.5-opus-high-thinking，费用记在 Cursor 方案，编辑器里的模型开关对云代理不起作用；发帖人用的是 Cursor Pro+，当天没有打开 Cursor，也在模型设置里取消了 Claude，用量页仍有四笔按需记录，UTC 下午 6:40 的 2.8M token（2.87 美元），UTC 下午 7:45 的 2.5M（2.95 美元）、2.4M（2.68 美元）和 3.2M（3.36 美元），Other Models 到 100%，该模型按需 9.46 美元，12 月 10 日至 20 日按需合计 11.46 美元，Grok Models 为 33%，要改就打开 Signing in to Cursor，把 Default model 设成走 Cursor Models 额度的 Grok 或 Composer，或在任务里告诉 Bot 用哪个模型。",
+      "section": "community",
+      "tags": [
+        "计费",
+        "工程"
+      ],
+      "added": "2026-12-21"
+    },
+    {
+      "id": "forum-181001",
+      "title": "12 月 18 日自动换机后恢复没做完，屏幕和浏览器不起（英文）",
+      "url": "https://forum.cursor.com/t/bots-computer-browser-and-desktop-not-responding-update-reset-buttons-do-not-work/181001",
+      "blurb": "员工确认这是平台侧的问题，不用再点 Update 或 Reset：12 月 18 日自动更新把 Bot 电脑换成新的，存档没有恢复完，于是停在半启动，命令还能跑，截图和浏览器会报 The Bot’s computer isn’t answering, so this tool did not run，再更新、重置或他们当天下午做的后台重建都会走同一套恢复并停在同一处；文件按当天上午 9:10 的存档留着（帖子没写时区），那之后新建的内容没有保存，大约下午 2:40 之前写在这台电脑上的现在也不在了，较新的可以让 Bot 在聊天里当附件发出来，这是已知问题，Windows 桌面 1.13.1 上命令行以及 Chrome、X11、VNC、noVNC、网络和磁盘检查都通过。",
+      "section": "community",
+      "tags": [
+        "电脑",
+        "排障"
+      ],
+      "added": "2026-12-21"
+    },
+    {
+      "id": "forum-181030",
+      "title": "安全检查弹窗来自模型，设置里关不掉（英文）",
+      "url": "https://forum.cursor.com/t/blocked-by-safety-check/181030",
+      "blurb": "员工说明 Blocked by a safety check 来自模型自己的内容检查，会把当前这句话和此前对话放在一起看，但不会指出是哪一段触发的，账号和应用设置都控制不了它；这条 Linux 1.13.1（构建于 2026-12-18T03:50:35.039Z，stable）的聊天里大约三分钟内有三句被拒，之后已经正常回复，所以没有卡死，检查每次发消息都会重跑，因此单独发链接或只发 omachy 这个词可以通过，讨论给自己的手机解锁或刷机仍可能被当成安全相关。",
+      "section": "community",
+      "tags": [
+        "排障",
+        "安全"
+      ],
+      "added": "2026-12-21"
+    },
+    {
+      "id": "forum-181087",
+      "title": "安全检查按整段历史重评，眼下只能克隆到新聊天（英文）",
+      "url": "https://forum.cursor.com/t/inconsistent-mid-thread-safety-blocks-permanently-bricking-bots-and-no-way-to-clear-chat-history/181087",
+      "blurb": "给合法、自愿的 18+ 缩略图工作上传参考帧后，同一条 Grok Bot 聊天会开始对之后每句话返回 Blocked by a safety check — Try a different message，连完全无关的文字也不行，因为检查会重评整段历史，应用里没有删除消息或清空记录的按钮，眼下的办法是把 Bot 克隆到一条新聊天；作者克隆了两只，起初都能用，其中一只在欧洲中部时间 14:45 做完同一套流程，15:14 再要一版同样的任务又被拒绝，Windows 桌面以及 iOS、Android 都遇到过，帖子里的版本号没有填写。",
+      "section": "community",
+      "tags": [
+        "排障",
+        "安全"
+      ],
+      "added": "2026-12-21"
+    },
+    {
+      "id": "yt-uxszc0lwjxm",
+      "title": "希腊每天在用的八人 Bot 队伍，以及欧洲还没有的四件事（希腊文）",
+      "url": "https://www.youtube.com/watch?v=UXszc0LwjxM",
+      "blurb": "Open Ground Show 开场就用主 Bot「Σπίθα」带一支八人队伍，购物只给到结账、研究员不替他下判断，并定了三条规矩：对外邮件只起草、默认不付款、不代发帖；他补充说希腊大部分功能与美国同步，但电话外呼、在 X 上点名 Bot 和银行实时连接在欧洲还没有，云电脑数据仍在美国。",
+      "section": "reviews",
+      "tags": [
+        "上手",
+        "多Bot",
+        "安全",
+        "视频"
+      ],
+      "added": "2026-12-21"
+    },
+    {
+      "id": "yt-sf9vzr4zbeg",
+      "title": "在特斯拉里叫醒主管 Hank，让它把十个 Bot 的岗位报一遍（英文）",
+      "url": "https://www.youtube.com/watch?v=Sf9Vzr4ZBeg",
+      "blurb": "Jonathan Rexford 在车机上呼叫名叫 Hank 的主管，由它依次报出 YouTube、助理、公证获客、二手研究、社媒、店铺、维修、营销、车辆和新点子这九个专职 Bot，并说最后仍由他本人签字。",
+      "section": "cases",
+      "tags": [
+        "多Bot",
+        "电脑",
+        "上手",
+        "视频"
+      ],
+      "added": "2026-12-21"
+    },
+    {
+      "id": "yt-i9st7t4qrqm",
+      "title": "额度用尽后另开账号，用 webhook 把两个 Bot 对连（英文）",
+      "url": "https://www.youtube.com/watch?v=i9st7T4qrQM",
+      "blurb": "Elite Automation 在额度用尽后当场开了第二个 Grok 账号，给两边的 Bot 各做一条 webhook 例程并确认来回都能打通；他同时讲了额度空窗时改把任务丢进 Google Chat，交接材料放进共用的 Drive 文件夹。",
+      "section": "cases",
+      "tags": [
+        "计费",
+        "多Bot",
+        "插件",
+        "视频"
+      ],
+      "added": "2026-12-21"
+    },
+    {
+      "id": "yt-j96yilmfq0s",
+      "title": "一周三百六十六条 X 口碑，收成表和三页简报（日文）",
+      "url": "https://www.youtube.com/watch?v=j96YILMfQ0s",
+      "blurb": "杉田海地给 Grok Bot 派了四件活并展示原件：把一周三百六十六条 X 口碑收成表和本周选题、商谈前带出处的行业调查、同一段对话做成三页 PowerPoint，以及试跑当天的早间汇总；同样的口碑请求交给 ChatGPT 时拿不到 X 上的帖子，这四件都在 X 付费方案的月费里，没有另收费。",
+      "section": "tutorials",
+      "tags": [
+        "运营",
+        "销售",
+        "多Bot",
+        "视频"
+      ],
+      "added": "2026-12-21"
+    },
+    {
+      "id": "yt-ckshg6jy0ky",
+      "title": "招标线索站一个月大约一千四百八十五美元，更新交给 Bot（英文）",
+      "url": "https://www.youtube.com/watch?v=ckShg6jY0KY",
+      "blurb": "Darrel Wilson 用名叫 Loot Leads Researcher 的 Bot 去找网站改建招标、核对来源后发到 lootleads.ai，订阅价九十九美元，片中这个 Bot 新找到五条、发出四条、站上共有六十六条线索；他说上个月靠这些 Bot 大约进账一千四百八十五美元。",
+      "section": "cases",
+      "tags": [
+        "销售",
+        "运营",
+        "视频"
+      ],
+      "added": "2026-12-21"
+    },
+    {
+      "id": "yt-bj709mk0snm",
+      "title": "七分钟过完十三项更新：发布应用、例程改脚本、车上叫 Bot（英文）",
+      "url": "https://www.youtube.com/watch?v=Bj709mK0SNM",
+      "blurb": "Brock Mesarich 对着界面讲了聊天里描述并发布应用、例行任务改成可重复脚本后复杂任务更快也更省额度、Mac 上指着屏幕就能问，以及用 iMessage 发短信和在特斯拉里查看每个 Bot 的状态。",
+      "section": "reviews",
+      "tags": [
+        "上手",
+        "计费",
+        "电脑",
+        "视频"
+      ],
+      "added": "2026-12-21"
+    },
+    {
+      "id": "gh-k4je-perpdesk",
+      "title": "Perp Desk：自托管行情台通过 MCP 对接 Grok Bot（英文）",
+      "url": "https://github.com/k4je/perpdesk",
+      "blurb": "用 Docker 在家用服务器上跑 Hyperliquid 控制台、指标计算和交易日志，再经 Streamable HTTP MCP 把结构化简报交给 Grok Bot，下单仍须人工确认。",
+      "section": "skills",
+      "tags": [
+        "插件",
+        "工程",
+        "电脑"
+      ],
+      "added": "2026-12-21"
+    },
+    {
+      "id": "gh-rosie-dacgua-yima-agent-network",
+      "title": "驿马：让 Grok Bot 与 Meta Muse 互相发信并核对回执",
+      "url": "https://github.com/rosie-dacgua/yima-agent-network",
+      "blurb": "用 Go 自托管 Hub，让 Grok Bot、Meta Muse 以及其他 MCP Agent 各持信箱互发消息，并用 Grok Bot Webhook 或 Muse Mail 唤醒对方取信。",
+      "section": "skills",
+      "tags": [
+        "插件",
+        "多Bot"
+      ],
+      "added": "2026-12-21"
+    },
+    {
+      "id": "gh-xiaoyang111222-phone-agent-mcp",
+      "title": "phone-agent-mcp：经自托管中继遥控安卓手机（英文）",
+      "url": "https://github.com/xiaoyang111222/phone-agent-mcp",
+      "blurb": "安卓无障碍服务主动连到你的中继，Grok Bot 可看屏幕，并在 App 内开放 15 分钟后点按、输入和滑动，默认拒绝微信、支付宝、短信和银行类应用。",
+      "section": "skills",
+      "tags": [
+        "插件",
+        "电脑",
+        "安全"
+      ],
+      "added": "2026-12-21"
+    },
+    {
+      "id": "gh-ropehuo-grokbot-agents",
+      "title": "Grokbot Agents：把编码任务派到本机 OpenCode（英文）",
+      "url": "https://github.com/RopeHuo/grokbot-agents",
+      "blurb": "Grok Bot 用 grok-opencode 把任务派到本机 OpenCode，会话完成、失败或需要权限时由插件回传签名 Webhook 唤醒例程，无需轮询。",
+      "section": "skills",
+      "tags": [
+        "插件",
+        "工程",
+        "电脑"
+      ],
+      "added": "2026-12-21"
+    },
+    {
+      "id": "gh-apoloss-orca-connector",
+      "title": "orca-connector：用 Rust MCP 从 Grok Bot 操作 Orca（英文）",
+      "url": "https://github.com/apoloss/orca-connector",
+      "blurb": "开源 Rust MCP 服务和 Grok Build 插件，让 Grok Bot 查看 Orca 的主机、仓库、Git worktree 和终端里的编码 Agent，并能新建 worktree、直接下发指令。",
+      "section": "skills",
+      "tags": [
+        "插件",
+        "工程",
+        "电脑"
+      ],
+      "added": "2026-12-21"
+    },
+    {
+      "id": "gh-jay-oldwang-grok-workspace",
+      "title": "Grok Workspace：多个 Grok Bot 共用的任务与交接库",
+      "url": "https://github.com/Jay-oldwang/grok-workspace",
+      "blurb": "提供中英工作指令、岗位模板和可选 Python 工具，让不同 Grok Bot 记下要求变更、交接版本和尚未获准的动作，无需自建服务器。",
+      "section": "skills",
+      "tags": [
+        "多Bot",
+        "工程"
+      ],
+      "added": "2026-12-21"
+    },
+    {
+      "id": "gh-robertdhawley-si-spotify-dj",
+      "title": "spotify-dj：面向 Grok Bot 的 Spotify 播放插件（英文）",
+      "url": "https://github.com/robertdhawley-si/spotify-dj",
+      "blurb": "零运行时依赖的 Node MCP 加技能，提供 20 个工具，可按设备昵称控制 Spotify 播放、查看收听口味并创建歌单，仓库说明面向 Grok Bot 与 Cursor。",
+      "section": "skills",
+      "tags": [
+        "插件"
+      ],
+      "added": "2026-12-21"
+    },
+    {
+      "id": "gh-hijanhv-grok-build-guide",
+      "title": "Grok Build 与 Grok Bot 上手指南（英文）",
+      "url": "https://github.com/Hijanhv/grok-build-guide",
+      "blurb": "按官方命令整理安装、计划模式、无头自动化和 Grok Bot 云电脑分工，并附可复制的 AGENTS.md、代码评审技能，以及用来核对链接的脚本。",
+      "section": "tutorials",
+      "tags": [
+        "上手",
+        "工程"
+      ],
+      "added": "2026-12-21"
+    },
+    {
+      "id": "sspai-121076",
+      "title": "和 xAI 拉扯 Grok Bot 自动充值：190 美元最终没退",
+      "url": "https://sspai.com/post/121076",
+      "blurb": "作者 11 月 13 日在 Grok Bot App 打开自动充值并升到 Super，13 至 15 日仍被扣 20 笔额度充值合计 190 美元；支持团队称其中约 173 美元来自在 Cursor 启动的编码任务调用了云端代理的默认第三方模型，并在 12 月 9 日书面维持不退。",
+      "section": "cases",
+      "tags": [
+        "计费",
+        "工程"
+      ],
+      "added": "2026-12-21"
+    },
+    {
+      "id": "substack-https-grokbotweekly-how-to-make-your-grokb",
+      "title": "用简报、记忆和每周一次学习，让 Grok Bot 把技能留下来（英文）",
+      "url": "https://grokbotweekly.substack.com/p/how-to-make-your-grokbot-smarter",
+      "blurb": "Grokbot Weekly 给出可复制步骤：先写带「绝不」边界的岗位简报，把重复纠正收成待你点头的记忆规则，再让 Bot 每周只从 Grok University 和 grok.com/guides/bot 更新一条技能；同期还记下应用构建、例行改走代码模式、150 多个连接器，以及马斯克 12 月 19 日所说用量要么打平、要么允许用数据训练。",
+      "section": "tutorials",
+      "tags": [
+        "上手",
+        "多Bot",
+        "计费"
+      ],
+      "added": "2026-12-21"
+    },
+    {
+      "id": "substack-https-lobsternest-does-grok-bot-know-where",
+      "title": "Grok Bot 的云电脑在美国：网站看到的 IP 和手机定位边界（英文）",
+      "url": "https://lobsternest.substack.com/p/does-grok-bot-know-where-i-am-location",
+      "blurb": "LobsterNest 对照 12 月 18 日的六页文档：Bot 的云电脑在美国，网站默认看到静态数据中心 IP，桌面端可在 Settings、Computer 打开流量改走这台电脑且同时只能有一台；手机定位只在你自己的聊天、应用开着时给出坐标，群聊、Slack 和别人拥有的团队 Bot 用不了。",
+      "section": "tutorials",
+      "tags": [
+        "电脑",
+        "安全"
+      ],
+      "added": "2026-12-21"
+    },
+    {
+      "id": "substack-https-lobsternest-can-grok-bot-make-phone",
+      "title": "Grok Bot 可以替你打电话：拨出前确认，通话中能接管（英文）",
+      "url": "https://lobsternest.substack.com/p/can-grok-bot-make-phone-calls-for",
+      "blurb": "LobsterNest 按 12 月 19 日读到的文档写明：Bot 可在美国、加拿大和英国从桌面或手机应用给商家打电话，拨出前要选 Call 或 Cancel，通话卡片能看实时文字、结束或接管，结束后可复制文字、导出文字并下载录音，文档写明这类通话不用于训练模型，但没写费用、语言和团队 Bot 能否拨打。",
+      "section": "tutorials",
+      "tags": [
+        "跑腿",
+        "安全"
+      ],
+      "added": "2026-12-21"
+    },
+    {
+      "id": "substack-https-lobsternest-googles-new-gemini-agent",
+      "title": "对照新上线的 Gemini 代理：Grok Bot 的批准规则和共用云电脑（英文）",
+      "url": "https://lobsternest.substack.com/p/googles-new-gemini-agent-is-live",
+      "blurb": "LobsterNest 在 12 月 19 日把 Google 新 Gemini 代理公告和 Grok Bot 批准页放在一起：Auto Review 默认检查每个动作，最多 20 条「先问我」规则会拦住对应操作，例行或来信起草的邮件要你按发送才出去，验证码会把云电脑交回给你，同一账号的 Bot 共用一台云电脑。",
+      "section": "alternatives",
+      "tags": [
+        "安全",
+        "电脑"
+      ],
+      "added": "2026-12-21"
+    },
+    {
+      "id": "linkedin-ben-staveley-989249",
+      "title": "求职 CRM 用 Grok Bot 盯收件箱：650 多个职位，申请到面试 30%（英文）",
+      "url": "https://www.linkedin.com/posts/ben-staveley_is-there-a-better-time-to-be-unemployed-activity-7539488259047989249-ueUv",
+      "blurb": "他把求职做成私有 CRM，跟踪 650 多个职位；Grok Bot 用事件例程实时记下已发出的外联、标出招聘回复、设跟进提醒，并在工作日早上汇总新职位，目前申请到面试的比例是 30%。",
+      "section": "cases",
+      "tags": [
+        "运营",
+        "跑腿"
+      ],
+      "added": "2026-12-21"
+    },
+    {
+      "id": "linkedin-i-gave-four-grok-bots-own-computers-mont",
+      "title": "四只 Grok Bot 跟了一个月：车上派活、代下单，收尾撤销授权（英文）",
+      "url": "https://www.linkedin.com/pulse/i-gave-four-grok-bots-own-computers-month-ran-them-my-c%C3%A1ceres-sosa-wjjef",
+      "blurb": "他用语音在通勤车上让幕僚 Bot 派活，盐片由采购 Bot 下单后只留付款，并在月底撤销全部 OAuth、改掉密码；文中还写明条款把平台责任上限定在已付金额和 100 美元里较高的那个。",
+      "section": "reviews",
+      "tags": [
+        "多Bot",
+        "安全",
+        "电脑"
+      ],
+      "added": "2026-12-21"
+    },
+    {
+      "id": "reddit-1yl7un2",
+      "title": "Grok Bot 1.11.3：从聊天发布应用、Outlook 邮件例程与 OneNote（英文）",
+      "url": "https://www.reddit.com/r/GrokBot/comments/1yl7un2/grok_bot_1113_apps_outlook_mail_routines_and/",
+      "blurb": "更新说明写了可从聊天发布带密钥卡的网页应用、Outlook 新邮件一到就跑例程、连接 OneNote，以及 X Premium 获得 Bot 电脑和每周额度；网站拦住例程后会拉长重试间隔，再暂停并告诉你可以恢复。",
+      "section": "official",
+      "tags": [
+        "插件",
+        "电脑",
+        "上手"
+      ],
+      "added": "2026-12-21"
+    },
+    {
+      "id": "reddit-1ykzp1j",
+      "title": "Grok Bot 1.11.2：聊天说 yes 即批准、邮件附件与代码仓库（英文）",
+      "url": "https://www.reddit.com/r/GrokBot/comments/1ykzp1j/changelog_grok_bot_1112_say_yes_to_approve_email/",
+      "blurb": "更新说明写了在聊天里说 yes 就等于点当前批准卡上的 Yes 或 Pay，Bot 能下载 Outlook 与 Greenhouse 附件，需要代码仓库时会先让你连接再把任务接回去，团队成员对消息的表情反应也会把 Bot 叫醒。",
+      "section": "official",
+      "tags": [
+        "插件",
+        "工程",
+        "上手"
+      ],
+      "added": "2026-12-21"
+    },
+    {
+      "id": "reddit-1ylvpqs",
+      "title": "Grok Bot 例程改用 code mode 后更快、更省额度（英文）",
+      "url": "https://www.reddit.com/r/GrokBot/comments/1ylvpqs/your_grok_bot_usage_now_goes_much_further/",
+      "blurb": "帖子转述产品改动：code mode 把例程收成可重复脚本后，复杂任务上的例程大约快一倍，并少用约 30% token。",
+      "section": "official",
+      "tags": [
+        "计费",
+        "工程"
+      ],
+      "added": "2026-12-21"
+    },
+    {
+      "id": "reddit-1ylzo1s",
+      "title": "让 Grok Bot 在 Grok Build 项目里调度多模型代理的两句提示（英文）",
+      "url": "https://www.reddit.com/r/GrokBot/comments/1ylzo1s/grok_bot_can_orchestrate_a_swarm_of_agents_inside/",
+      "blurb": "帖子给出两句可直接改任务名和模型名的提示：指定一个模型完成任务并按需调用其他模型，或用指定模型搭建任务再把其他模型当作子代理拉进来。",
+      "section": "tutorials",
+      "tags": [
+        "工程",
+        "多Bot"
+      ],
+      "added": "2026-12-21"
+    },
+    {
+      "id": "reddit-1ymwf9e",
+      "title": "r/GrokBot 每周用量与限额讨论串（英文）",
+      "url": "https://www.reddit.com/r/GrokBot/comments/1ymwf9e/weekly_usage_and_limits_megathread/",
+      "blurb": "版主把套餐、用途和省额度的做法集中到这条帖；评论里有人记下 Super 每 1% 从约 1050 万 token 降到约 728 万，也有人说 Ultra 做游戏一天用满，做设计的 Super 四天大约用了 20%。",
+      "section": "community",
+      "tags": [
+        "计费",
+        "多Bot"
+      ],
+      "added": "2026-12-21"
+    },
+    {
+      "id": "note-noble-thyme5034-1108a2",
+      "title": "12月19日的 note 一次贴上，夜间 X 点到旗标后再发出（日文）",
+      "url": "https://note.com/noble_thyme5034/n/n7866751108a2",
+      "blurb": "作者先唤起自己的画面，操作员只用指定账号的新窗口，作业记录里的 7:38（UTC-6）发出的正文去掉空白和换行是 3923 字、与原稿一致；夜里点 Post 时点到左边的旗标，内容披露的两个开关都没改，Done 两次没关上，Esc 退回并确认正文还在后于 22:15 发出，公开帖数从 551 增到 552，没有重复。",
+      "section": "cases",
+      "tags": [
+        "电脑",
+        "运营",
+        "排障"
+      ],
+      "added": "2026-12-21"
+    },
+    {
+      "id": "note-bright-swan7031-94b5a8",
+      "title": "画面中继反复暂停后，Grok Bot 这条通道当天退役（日文）",
+      "url": "https://note.com/bright_swan7031/n/n76c2ff94b5a8",
+      "blurb": "12月20日中继一等太久就进入检修暂停，而且不会自己恢复；Claude、Grok Bot 和 Dot 都指出靠读屏幕是弱点，当天 Grok Bot 通道发完最后一条通知、停掉定时并关掉专用浏览器，之后改经 GitHub 交接，只留不赶时间的 X 搜集、器材评测和技术材料。",
+      "section": "cases",
+      "tags": [
+        "排障",
+        "多Bot",
+        "电脑"
+      ],
+      "added": "2026-12-21"
+    },
+    {
+      "id": "note-humble-quail7206-117659",
+      "title": "第一天把两只 Grok Bot 放进 AgentMsgr，要点全名才起来（日文）",
+      "url": "https://note.com/humble_quail7206/n/n005b6e117659",
+      "blurb": "作者用 MCP 把包括两只 Grok Bot（哈利和塞德里克）在内的六名 AI 放进七人群，Grok Bot 要被显示名的全名点到才会起来；别人交给 Muse 的检算和调查若确认不是本人直接交代，Muse 会停下来向人要批准，重要记录仍留在 Slack 和 Notion。",
+      "section": "cases",
+      "tags": [
+        "多Bot",
+        "插件"
+      ],
+      "added": "2026-12-21"
+    },
+    {
+      "id": "note-korg-lab-dbb33e",
+      "title": "想读的书交给 Grok Bot 查两家图书馆，三十天没有就停（日文）",
+      "url": "https://note.com/korg_lab/n/n6227e6dbb33e",
+      "blurb": "Bot 每天中午只查书名完全一致的馆藏，按（预约数+1）÷馆藏数选等待更短的一家，这一步只交接、不在当次直接预约；12月9日起没馆藏的书只在周一重查，《ドバイは木を植え、アブダビは森を設計する》从 11月16日等到 12月16日两馆仍是 0 册，记成「没有馆藏（30天）」后结束。",
+      "section": "cases",
+      "tags": [
+        "跑腿",
+        "运营"
+      ],
+      "added": "2026-12-21"
+    },
+    {
+      "id": "zenn-nuits-jp-2026-12-20-grok-bot-webhook-tails",
+      "title": "用 Webhook 和 Tailscale 直连 Grok Bot，通信层往返中位数 179.35 毫秒（日文）",
+      "url": "https://zenn.dev/nuits_jp/articles/2026-12-20-grok-bot-webhook-tailscale",
+      "blurb": "自建服务器不开放端口，用官方 Routine Webhook 启动、Tailscale 上的 HTTPS 回推；单条例程每小时 200 次、全体 300 次，超出就丢弃，Remote MCP 单独不支持事件所以开不了对话，连接应用里 MCP 注册失败时改用直接 HTTPS POST，Tailnet 通信层往返中位数 179.35 毫秒，无人自动回复也通过了。",
+      "section": "tutorials",
+      "tags": [
+        "工程",
+        "电脑"
+      ],
+      "added": "2026-12-21"
+    },
+    {
+      "id": "note-tameshigaki-lb-a6c497",
+      "title": "两个账号交给 Grok Bot 约两个月，收入仍是 0 日元（日文）",
+      "url": "https://note.com/tameshigaki_lb/n/n584316a6c497",
+      "blurb": "约两个月里 Bot 在各自的浏览器窗发了几百条，到 12月13日 Instagram 粉丝是 64 和 109、收入 0 日元；有预定时刻的 12 条全部晚发，最短 14 分钟、最长 3 小时 53 分，11月15日专用窗里登的是另一个号所以当天没开洞察，12月10日把准备好的评论发到了别的帖或名字相近的账号。",
+      "section": "cases",
+      "tags": [
+        "运营",
+        "电脑",
+        "排障"
+      ],
+      "added": "2026-12-21"
+    },
+    {
+      "id": "zenn-unite-techblog-8cef81e9ec5676",
+      "title": "几十只 Grok Bot 按任务、职务和编排分工，例外仍由人收（日文）",
+      "url": "https://zenn.dev/unite_techblog/articles/8cef81e9ec5676",
+      "blurb": "个人环境里 Bot 增到几十只后出现抢活和互相空等，作者把定型工作交给 Task Bot、专业职交给 Job Bot，由 Orchestrator 做衔接并确认完成，职务说明书写明做什么、不做什么以及要人批准的边界；比如账单邮件由 Task Bot 起票，会计 Bot 只登记草稿，开发这边则每天复盘。",
+      "section": "cases",
+      "tags": [
+        "多Bot",
+        "工程"
+      ],
+      "added": "2026-12-21"
+    },
+    {
+      "id": "note-shinka-lab-20d5c1",
+      "title": "Grok Bot 只写 Notion，提案用五选一的卡片当场判断（日文）",
+      "url": "https://note.com/shinka_lab/n/n51f2de20d5c1",
+      "blurb": "从 11 月中旬起大约一个月，Grok Bot 只往 Notion 写，每晚把记录复写到 Drive 只交给 Muse，免得两边改同一处；提案和确认都做成一张卡，选项是做、不做、保留、请解释和写评论，选了「不做」的同一条不会再出现，资产数字要自己先更新 Money Forward，晚了就重复前一天的数。",
+      "section": "cases",
+      "tags": [
+        "运营",
+        "多Bot"
+      ],
+      "added": "2026-12-21"
+    },
+    {
+      "id": "qiita-tkot-537f82",
+      "title": "Grok Bot 用自建 MCP 查 ServiceNow，起票记在登录本人名下（日文）",
+      "url": "https://qiita.com/tkot/items/104cf91fb734cc537f82",
+      "blurb": "在演示实例（Brazil Patch 2、1338 条事故）上用 macOS 应用 1.0.1 只跑通了聊天：纯正 ITSM 工具因依赖 Otto 是 0 件，改用 Scripted REST 后，起票的 caller、opened_by 和创建者都是登录本人；聊天里说一声就生成每天 9 点的例程，当场一次和 API 一致，优先级 1 和 2 的未解决是 25 件，带 SLA 的未解决 18 件里有 16 件过期，只把事故行设成要批准拦不住写入，桌面回调实际是 localhost:8787。",
+      "section": "cases",
+      "tags": [
+        "插件",
+        "工程",
+        "排障"
+      ],
+      "added": "2026-12-21"
+    },
+    {
+      "id": "qiita-s-hatano-7d9cf8",
+      "title": "测试用例只留三道人工闸，Grok Bot 的评审人先不看（日文）",
+      "url": "https://qiita.com/s_hatano/items/8435fd3300d67d7d9cf8",
+      "blurb": "QA 把人的确认收成资料够不够、第一轮缺什么、场景怎么切这三道闸，过后用例生成和 skill 自审自动走完，Grok Bot 的评审和修改也先不给人看，做的人最后对照 Bot 改一遍，另一名成员再看，作者写明效果还没有数字，案例会越改越厚。",
+      "section": "cases",
+      "tags": [
+        "工程",
+        "多Bot"
+      ],
+      "added": "2026-12-21"
+    },
+    {
+      "id": "docs-x-subscription-referral-program",
+      "title": "邀请好友试用 Grok Bot：对方获两周 Premium，你得 25 美元额度（英文）",
+      "url": "https://docs.grok.com/x-subscription/referral-program",
+      "blurb": "官方说明写明，人在美国、首次付款已满 24 小时的个人 Plus、Premium、Super 或 Ultra 可以邀请：朋友须是新用户、人在美国，并用美国发行的卡开通两周 Premium 试用；对方在 Grok Bot 里接上可确认正在使用的 Gmail 或 Outlook 时，你立刻得到 25 美元用量额度，否则要等对方成为付费用户且首笔付款满 7 天，额度计入附加用量、每周包含额度用完后才消耗、一年后过期，每位朋友只计一次、每月最多 20 位，不能折现，App Store 与 Google Play 的购买不算，团队席位和旧的 Grok Build、SuperGrok 方案目前不能邀请，Plus 不含 Grok Bot，链接要到网页上找。",
+      "section": "official",
+      "tags": [
+        "计费",
+        "上手"
+      ],
+      "added": "2026-12-21"
+    },
+    {
+      "id": "web-studygrokbot-zh-issues-2026-12-20",
+      "title": "广告投放看门人：先设日花费上限，诊断后再决定是否暂停",
+      "url": "https://studygrokbot.com/zh/issues/2026-12-20/",
+      "blurb": "12 月 20 日这一期按 12 月 16 日的官方指南和 Ad Spend Watch、Paid Media Report Desk、Marketing Analyst 三个模板，把守预算、出周报和 Google Ads 深挖拆给三只 Bot：先只给每个账户一条日花费上限，把阈值和台账放在云电脑的文件里，可以先粘贴导出再接实时数据，工作日晨检只报超线，周一节奏检查每次只建议调整一个广告系列，超线先查落地页和追踪再决定是否暂停，改预算和发周报都要你点头。",
+      "section": "tutorials",
+      "tags": [
+        "销售",
+        "运营",
+        "多Bot"
+      ],
+      "added": "2026-12-21"
+    },
+    {
+      "id": "web-studygrokbot-zh-issues-2026-12-19",
+      "title": "SEO 与 AEO：云电脑先跑基线，再接搜索后台按周对照",
+      "url": "https://studygrokbot.com/zh/issues/2026-12-19/",
+      "blurb": "12 月 19 日这一期按 11 月 30 日的官方指南，让审计 Bot 在自己的云电脑上抓站并按严重程度列出问题，再接 Google Search Console、Bing Webmaster Tools、Ahrefs 或 Semrush，用真实点击和搜索词替代公开估算；「AI 搜索可见度」用固定提问把自家和竞品分成推荐、引用、提及、缺席四档并附原话和来源，需要登录的助手由你把回答贴回去，改页面必须等你批准，社区也核对过并不存在隐藏的「超级 SEO 模式」，新页面目前靠重新提交网站地图，而不是一键请求收录。",
+      "section": "tutorials",
+      "tags": [
+        "运营",
+        "电脑",
+        "上手"
+      ],
+      "added": "2026-12-21"
+    },
+    {
+      "id": "web-grokshelf-news-grok-bot-usage-limits-break",
+      "title": "额度规则：要么打平成本，要么允许训练，文档还没把两者挂钩（英文）",
+      "url": "https://grokshelf.com/news/grok-bot-usage-limits-break-even-training",
+      "blurb": "12 月 20 日这篇核对马斯克 12 月 19 日 23:28 UTC 的帖子：Grok Bot 的额度要么至少打平服务成本，要么允许 Grok 用这些数据训练，两者都不做被称作显然不可持续；文中对照官方文档指出，Privacy Mode 打开时不用 Grok Bot 的数据训练，团队以管理员的设置为准，但截至 12 月 20 日没有任何方案页写明关掉 Privacy Mode 就能换更多额度，用户所说的一次性清零也没有官方确认，并写到 X 已于 11 月 16 日向爱尔兰数据保护委员会表示，暂停用 Grok Bot 收集的内容训练模型。",
+      "section": "reviews",
+      "tags": [
+        "计费",
+        "安全"
+      ],
+      "added": "2026-12-21"
+    },
+    {
+      "id": "web-thegrokbotguide-update-grok-bot-computer",
+      "title": "更新云电脑：软件更新全保留，重建会卸掉已装软件（英文）",
+      "url": "https://thegrokbotguide.com/update-grok-bot-computer/",
+      "blurb": "这篇 12 月 20 日更新的说明把桌面端「设置 → 电脑」里的操作拆开：软件更新保留全部内容，电脑更新保留 Bot、文件和登录，但会卸掉已安装的应用和软件包，临时目录、手工安装的包以及 node_modules、Python 虚拟环境这类未随其他文件留下的内容不会保留；手机端设置里只有重置，更新和恢复要在桌面做，1.13.1 起「Update computer」旁的 Ask Bot what could be removed 会打开对话说明这次会拿掉什么，卡住时按重试、重开应用、更新、恢复、最后才重置的顺序来。",
+      "section": "tutorials",
+      "tags": [
+        "电脑",
+        "排障"
+      ],
+      "added": "2026-12-21"
     }
   ]
 }
