@@ -216,8 +216,8 @@ for (const entry of catalog.entries) {
 }
 
 const count = catalog.entries.length;
-if (count < 40 || count > 4100) {
-  fail(`条目数量应为 40–4100，当前为 ${count}。`);
+if (count < 40 || count > 4500) {
+  fail(`条目数量应为 40–4500，当前为 ${count}。`);
 }
 
 if (process.exitCode) {
