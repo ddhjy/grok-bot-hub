@@ -201,7 +201,7 @@
       236,
       220
     ],
-    "kicker": "619个结果"
+    "kicker": "640个结果"
   },
   {
     "file": "og-q-安全-official.png",
@@ -235,7 +235,7 @@
       240,
       224
     ],
-    "kicker": "124个结果"
+    "kicker": "131个结果"
   },
   {
     "file": "og-q-安全-cases.png",
@@ -252,7 +252,7 @@
       244,
       236
     ],
-    "kicker": "91个结果"
+    "kicker": "93个结果"
   },
   {
     "file": "og-q-安全-skills.png",
@@ -269,7 +269,7 @@
       232,
       236
     ],
-    "kicker": "154个结果"
+    "kicker": "160个结果"
   },
   {
     "file": "og-q-安全-reviews.png",
@@ -303,7 +303,7 @@
       242,
       242
     ],
-    "kicker": "29个结果"
+    "kicker": "30个结果"
   },
   {
     "file": "og-q-安全-community.png",
@@ -320,7 +320,7 @@
       232,
       226
     ],
-    "kicker": "140个结果"
+    "kicker": "145个结果"
   },
   {
     "file": "og-q-安全边界.png",
@@ -1153,7 +1153,7 @@
       236,
       220
     ],
-    "kicker": "19个结果"
+    "kicker": "21个结果"
   },
   {
     "file": "og-q-备份-tutorials.png",
@@ -1170,7 +1170,7 @@
       240,
       224
     ],
-    "kicker": "两个结果"
+    "kicker": "三个结果"
   },
   {
     "file": "og-q-备份-cases.png",
@@ -1221,7 +1221,7 @@
       232,
       226
     ],
-    "kicker": "九个结果"
+    "kicker": "十个结果"
   },
   {
     "file": "og-q-本地 MCP.png",
@@ -2122,7 +2122,24 @@
       236,
       220
     ],
-    "kicker": "15个结果"
+    "kicker": "16个结果"
+  },
+  {
+    "file": "og-q-菜单栏-tutorials.png",
+    "badge": "非官方 · 教程",
+    "title": "「菜单栏」的搜索",
+    "footer": "桌面漂浮 Bot",
+    "accent": [
+      90,
+      64,
+      24
+    ],
+    "paper": [
+      246,
+      240,
+      224
+    ],
+    "kicker": "一个结果"
   },
   {
     "file": "og-q-菜单栏-skills.png",
@@ -2428,7 +2445,7 @@
       236,
       220
     ],
-    "kicker": "1053个结果"
+    "kicker": "1069个结果"
   },
   {
     "file": "og-q-插件-official.png",
@@ -2462,7 +2479,7 @@
       240,
       224
     ],
-    "kicker": "154个结果"
+    "kicker": "157个结果"
   },
   {
     "file": "og-q-插件-cases.png",
@@ -2479,7 +2496,7 @@
       244,
       236
     ],
-    "kicker": "127个结果"
+    "kicker": "130个结果"
   },
   {
     "file": "og-q-插件-skills.png",
@@ -2496,7 +2513,7 @@
       232,
       236
     ],
-    "kicker": "564个结果"
+    "kicker": "573个结果"
   },
   {
     "file": "og-q-插件-reviews.png",
@@ -2513,7 +2530,7 @@
       234,
       228
     ],
-    "kicker": "24个结果"
+    "kicker": "25个结果"
   },
   {
     "file": "og-q-插件-alternatives.png",
@@ -3023,7 +3040,7 @@
       236,
       220
     ],
-    "kicker": "15个结果"
+    "kicker": "16个结果"
   },
   {
     "file": "og-q-存档-community.png",
@@ -3040,7 +3057,7 @@
       232,
       226
     ],
-    "kicker": "15个结果"
+    "kicker": "16个结果"
   },
   {
     "file": "og-q-达尔文地雀.png",
@@ -3550,7 +3567,7 @@
       236,
       220
     ],
-    "kicker": "137个结果"
+    "kicker": "139个结果"
   },
   {
     "file": "og-q-登录-official.png",
@@ -3669,7 +3686,7 @@
       232,
       226
     ],
-    "kicker": "49个结果"
+    "kicker": "51个结果"
   },
   {
     "file": "og-q-登录帮助.png",
@@ -3788,7 +3805,7 @@
       236,
       220
     ],
-    "kicker": "37个结果"
+    "kicker": "40个结果"
   },
   {
     "file": "og-q-电话-official.png",
@@ -3822,7 +3839,7 @@
       240,
       224
     ],
-    "kicker": "六个结果"
+    "kicker": "七个结果"
   },
   {
     "file": "og-q-电话-cases.png",
@@ -3839,7 +3856,7 @@
       244,
       236
     ],
-    "kicker": "14个结果"
+    "kicker": "15个结果"
   },
   {
     "file": "og-q-电话-skills.png",
@@ -3856,7 +3873,7 @@
       232,
       236
     ],
-    "kicker": "八个结果"
+    "kicker": "九个结果"
   },
   {
     "file": "og-q-电话-community.png",
@@ -4009,7 +4026,7 @@
       236,
       220
     ],
-    "kicker": "46个结果"
+    "kicker": "48个结果"
   },
   {
     "file": "og-q-订阅-official.png",
@@ -4077,7 +4094,7 @@
       232,
       236
     ],
-    "kicker": "四个结果"
+    "kicker": "五个结果"
   },
   {
     "file": "og-q-订阅-alternatives.png",
@@ -4111,7 +4128,7 @@
       232,
       226
     ],
-    "kicker": "20个结果"
+    "kicker": "21个结果"
   },
   {
     "file": "og-q-定价.png",
@@ -4128,7 +4145,7 @@
       236,
       220
     ],
-    "kicker": "741个结果"
+    "kicker": "756个结果"
   },
   {
     "file": "og-q-定价-official.png",
@@ -4162,7 +4179,7 @@
       240,
       224
     ],
-    "kicker": "129个结果"
+    "kicker": "134个结果"
   },
   {
     "file": "og-q-定价-cases.png",
@@ -4179,7 +4196,7 @@
       244,
       236
     ],
-    "kicker": "151个结果"
+    "kicker": "153个结果"
   },
   {
     "file": "og-q-定价-skills.png",
@@ -4213,7 +4230,7 @@
       234,
       228
     ],
-    "kicker": "109个结果"
+    "kicker": "111个结果"
   },
   {
     "file": "og-q-定价-alternatives.png",
@@ -4247,7 +4264,7 @@
       232,
       226
     ],
-    "kicker": "226个结果"
+    "kicker": "232个结果"
   },
   {
     "file": "og-q-东京黑客松.png",
@@ -4587,7 +4604,7 @@
       236,
       220
     ],
-    "kicker": "1479个结果"
+    "kicker": "1514个结果"
   },
   {
     "file": "og-q-多Bot-official.png",
@@ -4621,7 +4638,7 @@
       240,
       224
     ],
-    "kicker": "301个结果"
+    "kicker": "313个结果"
   },
   {
     "file": "og-q-多Bot-cases.png",
@@ -4638,7 +4655,7 @@
       244,
       236
     ],
-    "kicker": "565个结果"
+    "kicker": "575个结果"
   },
   {
     "file": "og-q-多Bot-skills.png",
@@ -4655,7 +4672,7 @@
       232,
       236
     ],
-    "kicker": "195个结果"
+    "kicker": "199个结果"
   },
   {
     "file": "og-q-多Bot-reviews.png",
@@ -4672,7 +4689,7 @@
       234,
       228
     ],
-    "kicker": "119个结果"
+    "kicker": "125个结果"
   },
   {
     "file": "og-q-多Bot-alternatives.png",
@@ -4689,7 +4706,7 @@
       242,
       242
     ],
-    "kicker": "90个结果"
+    "kicker": "91个结果"
   },
   {
     "file": "og-q-多Bot-community.png",
@@ -4706,7 +4723,7 @@
       232,
       226
     ],
-    "kicker": "153个结果"
+    "kicker": "155个结果"
   },
   {
     "file": "og-q-多Bot-takes.png",
@@ -4740,7 +4757,7 @@
       236,
       220
     ],
-    "kicker": "288个结果"
+    "kicker": "292个结果"
   },
   {
     "file": "og-q-额度-official.png",
@@ -4774,7 +4791,7 @@
       240,
       224
     ],
-    "kicker": "57个结果"
+    "kicker": "58个结果"
   },
   {
     "file": "og-q-额度-cases.png",
@@ -4791,7 +4808,7 @@
       244,
       236
     ],
-    "kicker": "51个结果"
+    "kicker": "53个结果"
   },
   {
     "file": "og-q-额度-skills.png",
@@ -4825,7 +4842,7 @@
       234,
       228
     ],
-    "kicker": "28个结果"
+    "kicker": "29个结果"
   },
   {
     "file": "og-q-额度-alternatives.png",
@@ -5556,7 +5573,7 @@
       236,
       220
     ],
-    "kicker": "44个结果"
+    "kicker": "46个结果"
   },
   {
     "file": "og-q-岗位-official.png",
@@ -5590,7 +5607,7 @@
       240,
       224
     ],
-    "kicker": "18个结果"
+    "kicker": "20个结果"
   },
   {
     "file": "og-q-岗位-cases.png",
@@ -5862,7 +5879,7 @@
       236,
       220
     ],
-    "kicker": "十个结果"
+    "kicker": "11个结果"
   },
   {
     "file": "og-q-工作区-tutorials.png",
@@ -5930,7 +5947,7 @@
       232,
       226
     ],
-    "kicker": "两个结果"
+    "kicker": "三个结果"
   },
   {
     "file": "og-q-工作区事件.png",
@@ -6236,7 +6253,7 @@
       236,
       220
     ],
-    "kicker": "25个结果"
+    "kicker": "26个结果"
   },
   {
     "file": "og-q-购物-official.png",
@@ -6287,7 +6304,7 @@
       244,
       236
     ],
-    "kicker": "15个结果"
+    "kicker": "16个结果"
   },
   {
     "file": "og-q-购物-skills.png",
@@ -6389,7 +6406,7 @@
       236,
       220
     ],
-    "kicker": "六个结果"
+    "kicker": "八个结果"
   },
   {
     "file": "og-q-故障-official.png",
@@ -6405,6 +6422,23 @@
       247,
       236,
       228
+    ],
+    "kicker": "一个结果"
+  },
+  {
+    "file": "og-q-故障-tutorials.png",
+    "badge": "非官方 · 教程",
+    "title": "「故障」的搜索",
+    "footer": "客服工单先只写内部备注：故障哨兵每五分钟回看，批准后锁死清扫批次",
+    "accent": [
+      90,
+      64,
+      24
+    ],
+    "paper": [
+      246,
+      240,
+      224
     ],
     "kicker": "一个结果"
   },
@@ -6457,7 +6491,7 @@
       232,
       226
     ],
-    "kicker": "两个结果"
+    "kicker": "三个结果"
   },
   {
     "file": "og-q-观潮.png",
@@ -6508,7 +6542,7 @@
       236,
       220
     ],
-    "kicker": "228个结果"
+    "kicker": "232个结果"
   },
   {
     "file": "og-q-官方-official.png",
@@ -6525,7 +6559,7 @@
       236,
       228
     ],
-    "kicker": "99个结果"
+    "kicker": "100个结果"
   },
   {
     "file": "og-q-官方-tutorials.png",
@@ -6542,7 +6576,7 @@
       240,
       224
     ],
-    "kicker": "29个结果"
+    "kicker": "30个结果"
   },
   {
     "file": "og-q-官方-cases.png",
@@ -6559,7 +6593,7 @@
       244,
       236
     ],
-    "kicker": "七个结果"
+    "kicker": "八个结果"
   },
   {
     "file": "og-q-官方-skills.png",
@@ -6627,7 +6661,7 @@
       232,
       226
     ],
-    "kicker": "41个结果"
+    "kicker": "42个结果"
   },
   {
     "file": "og-q-官方排障.png",
@@ -6848,7 +6882,7 @@
       236,
       220
     ],
-    "kicker": "九个结果"
+    "kicker": "十个结果"
   },
   {
     "file": "og-q-管理-official.png",
@@ -6871,7 +6905,7 @@
     "file": "og-q-管理-tutorials.png",
     "badge": "非官方 · 教程",
     "title": "「管理」的搜索",
-    "footer": "把同一只 Team Bot 下发给员工：自动加入、学习要审核、规则成员关不掉（英文）",
+    "footer": "把同一只 Team Bot 下发给员工：自动加入、学习要审核、规则成员关不掉（英文） · 中文配音",
     "accent": [
       90,
       64,
@@ -6882,7 +6916,7 @@
       240,
       224
     ],
-    "kicker": "一个结果"
+    "kicker": "两个结果"
   },
   {
     "file": "og-q-管理-cases.png",
@@ -7188,7 +7222,7 @@
       236,
       220
     ],
-    "kicker": "五个结果"
+    "kicker": "六个结果"
   },
   {
     "file": "og-q-韩文-tutorials.png",
@@ -7205,7 +7239,7 @@
       240,
       224
     ],
-    "kicker": "两个结果"
+    "kicker": "三个结果"
   },
   {
     "file": "og-q-韩文-cases.png",
@@ -7715,7 +7749,7 @@
       236,
       220
     ],
-    "kicker": "23个结果"
+    "kicker": "25个结果"
   },
   {
     "file": "og-q-恢复-official.png",
@@ -7783,7 +7817,7 @@
       232,
       226
     ],
-    "kicker": "19个结果"
+    "kicker": "21个结果"
   },
   {
     "file": "og-q-恢复数据.png",
@@ -8361,7 +8395,7 @@
       236,
       220
     ],
-    "kicker": "739个结果"
+    "kicker": "754个结果"
   },
   {
     "file": "og-q-计费-official.png",
@@ -8395,7 +8429,7 @@
       240,
       224
     ],
-    "kicker": "130个结果"
+    "kicker": "135个结果"
   },
   {
     "file": "og-q-计费-cases.png",
@@ -8412,7 +8446,7 @@
       244,
       236
     ],
-    "kicker": "151个结果"
+    "kicker": "153个结果"
   },
   {
     "file": "og-q-计费-skills.png",
@@ -8446,7 +8480,7 @@
       234,
       228
     ],
-    "kicker": "109个结果"
+    "kicker": "111个结果"
   },
   {
     "file": "og-q-计费-alternatives.png",
@@ -8480,7 +8514,7 @@
       232,
       226
     ],
-    "kicker": "225个结果"
+    "kicker": "231个结果"
   },
   {
     "file": "og-q-记忆.png",
@@ -8497,7 +8531,7 @@
       236,
       220
     ],
-    "kicker": "66个结果"
+    "kicker": "68个结果"
   },
   {
     "file": "og-q-记忆-official.png",
@@ -8531,7 +8565,7 @@
       240,
       224
     ],
-    "kicker": "19个结果"
+    "kicker": "20个结果"
   },
   {
     "file": "og-q-记忆-cases.png",
@@ -8582,7 +8616,7 @@
       234,
       228
     ],
-    "kicker": "四个结果"
+    "kicker": "五个结果"
   },
   {
     "file": "og-q-记忆-alternatives.png",
@@ -8735,7 +8769,7 @@
       236,
       220
     ],
-    "kicker": "十个结果"
+    "kicker": "11个结果"
   },
   {
     "file": "og-q-记账-official.png",
@@ -8758,7 +8792,7 @@
     "file": "og-q-记账-tutorials.png",
     "badge": "非官方 · 教程",
     "title": "「记账」的搜索",
-    "footer": "付款通知经 Grok Bot 例程记进自己的 Google 表格",
+    "footer": "付款通知经 Grok Bot 例程记进自己的 Google 表格 · 把美国记账系统做成可交给 Grok Bot 的操作手册（英文）",
     "accent": [
       90,
       64,
@@ -8769,7 +8803,7 @@
       240,
       224
     ],
-    "kicker": "一个结果"
+    "kicker": "两个结果"
   },
   {
     "file": "og-q-记账-cases.png",
@@ -9245,7 +9279,7 @@
       236,
       220
     ],
-    "kicker": "23个结果"
+    "kicker": "24个结果"
   },
   {
     "file": "og-q-交易-tutorials.png",
@@ -9319,7 +9353,7 @@
     "file": "og-q-交易-community.png",
     "badge": "非官方 · 社区与坑",
     "title": "「交易」的搜索",
-    "footer": "云电脑 IP 被 Shopify、Shopee 和交易网站拦住",
+    "footer": "云电脑 IP 被 Shopify、Shopee 和交易网站拦住 · 六只 Bot 的交易台提示词过不了权限和例程这两关（英文）",
     "accent": [
       154,
       40,
@@ -9330,7 +9364,7 @@
       232,
       226
     ],
-    "kicker": "一个结果"
+    "kicker": "两个结果"
   },
   {
     "file": "og-q-交易-takes.png",
@@ -10197,7 +10231,7 @@
       236,
       220
     ],
-    "kicker": "25个结果"
+    "kicker": "26个结果"
   },
   {
     "file": "og-q-客服-official.png",
@@ -10231,7 +10265,7 @@
       240,
       224
     ],
-    "kicker": "三个结果"
+    "kicker": "四个结果"
   },
   {
     "file": "og-q-客服-cases.png",
@@ -10962,7 +10996,7 @@
       236,
       220
     ],
-    "kicker": "103个结果"
+    "kicker": "113个结果"
   },
   {
     "file": "og-q-例程-official.png",
@@ -10996,7 +11030,7 @@
       240,
       224
     ],
-    "kicker": "27个结果"
+    "kicker": "32个结果"
   },
   {
     "file": "og-q-例程-cases.png",
@@ -11013,7 +11047,7 @@
       244,
       236
     ],
-    "kicker": "十个结果"
+    "kicker": "11个结果"
   },
   {
     "file": "og-q-例程-skills.png",
@@ -11030,7 +11064,7 @@
       232,
       236
     ],
-    "kicker": "28个结果"
+    "kicker": "31个结果"
   },
   {
     "file": "og-q-例程-reviews.png",
@@ -11081,7 +11115,7 @@
       232,
       226
     ],
-    "kicker": "27个结果"
+    "kicker": "28个结果"
   },
   {
     "file": "og-q-例行.png",
@@ -11421,7 +11455,7 @@
       236,
       220
     ],
-    "kicker": "52个结果"
+    "kicker": "54个结果"
   },
   {
     "file": "og-q-连接器-official.png",
@@ -11472,7 +11506,7 @@
       244,
       236
     ],
-    "kicker": "七个结果"
+    "kicker": "八个结果"
   },
   {
     "file": "og-q-连接器-skills.png",
@@ -11489,7 +11523,7 @@
       232,
       236
     ],
-    "kicker": "15个结果"
+    "kicker": "16个结果"
   },
   {
     "file": "og-q-连接器-reviews.png",
@@ -11710,7 +11744,7 @@
       236,
       220
     ],
-    "kicker": "94个结果"
+    "kicker": "95个结果"
   },
   {
     "file": "og-q-浏览器-official.png",
@@ -11761,7 +11795,7 @@
       244,
       236
     ],
-    "kicker": "13个结果"
+    "kicker": "14个结果"
   },
   {
     "file": "og-q-浏览器-skills.png",
@@ -12305,7 +12339,7 @@
       236,
       220
     ],
-    "kicker": "55个结果"
+    "kicker": "56个结果"
   },
   {
     "file": "og-q-密钥-official.png",
@@ -12373,7 +12407,7 @@
       232,
       236
     ],
-    "kicker": "16个结果"
+    "kicker": "17个结果"
   },
   {
     "file": "og-q-密钥-alternatives.png",
@@ -12628,7 +12662,7 @@
       236,
       220
     ],
-    "kicker": "84个结果"
+    "kicker": "85个结果"
   },
   {
     "file": "og-q-模型-tutorials.png",
@@ -12696,7 +12730,7 @@
       234,
       228
     ],
-    "kicker": "12个结果"
+    "kicker": "13个结果"
   },
   {
     "file": "og-q-模型-alternatives.png",
@@ -12883,7 +12917,7 @@
       236,
       220
     ],
-    "kicker": "81个结果"
+    "kicker": "83个结果"
   },
   {
     "file": "og-q-幕僚长-official.png",
@@ -12917,7 +12951,7 @@
       240,
       224
     ],
-    "kicker": "25个结果"
+    "kicker": "26个结果"
   },
   {
     "file": "og-q-幕僚长-cases.png",
@@ -12934,7 +12968,7 @@
       244,
       236
     ],
-    "kicker": "42个结果"
+    "kicker": "43个结果"
   },
   {
     "file": "og-q-幕僚长-skills.png",
@@ -13104,7 +13138,7 @@
       236,
       220
     ],
-    "kicker": "843个结果"
+    "kicker": "857个结果"
   },
   {
     "file": "og-q-排障-official.png",
@@ -13138,7 +13172,7 @@
       240,
       224
     ],
-    "kicker": "55个结果"
+    "kicker": "56个结果"
   },
   {
     "file": "og-q-排障-cases.png",
@@ -13172,7 +13206,7 @@
       232,
       236
     ],
-    "kicker": "63个结果"
+    "kicker": "64个结果"
   },
   {
     "file": "og-q-排障-reviews.png",
@@ -13223,7 +13257,7 @@
       232,
       226
     ],
-    "kicker": "638个结果"
+    "kicker": "650个结果"
   },
   {
     "file": "og-q-派活.png",
@@ -13240,7 +13274,7 @@
       236,
       220
     ],
-    "kicker": "41个结果"
+    "kicker": "42个结果"
   },
   {
     "file": "og-q-派活-official.png",
@@ -13308,7 +13342,7 @@
       232,
       236
     ],
-    "kicker": "13个结果"
+    "kicker": "14个结果"
   },
   {
     "file": "og-q-派活-reviews.png",
@@ -13529,13 +13563,13 @@
       236,
       220
     ],
-    "kicker": "七个结果"
+    "kicker": "八个结果"
   },
   {
     "file": "og-q-葡语-tutorials.png",
     "badge": "非官方 · 教程",
     "title": "「葡语」的搜索",
-    "footer": "Karine Lago：葡语从零建岗、录一遍教会，再谈插件和登录安全",
+    "footer": "Karine Lago：葡语从零建岗、录一遍教会，再谈插件和登录安全 · 19 个 Grok Bot 分工看家：只跟幕僚长说话，没事的例程保持沉默（葡语）",
     "accent": [
       90,
       64,
@@ -13546,7 +13580,7 @@
       240,
       224
     ],
-    "kicker": "一个结果"
+    "kicker": "两个结果"
   },
   {
     "file": "og-q-葡语-cases.png",
@@ -14345,7 +14379,7 @@
       236,
       220
     ],
-    "kicker": "22个结果"
+    "kicker": "23个结果"
   },
   {
     "file": "og-q-权限-official.png",
@@ -14447,7 +14481,7 @@
       232,
       226
     ],
-    "kicker": "四个结果"
+    "kicker": "五个结果"
   },
   {
     "file": "og-q-权限-takes.png",
@@ -14481,7 +14515,7 @@
       236,
       220
     ],
-    "kicker": "36个结果"
+    "kicker": "38个结果"
   },
   {
     "file": "og-q-群聊-official.png",
@@ -14515,7 +14549,7 @@
       240,
       224
     ],
-    "kicker": "14个结果"
+    "kicker": "15个结果"
   },
   {
     "file": "og-q-群聊-cases.png",
@@ -14583,7 +14617,7 @@
       232,
       226
     ],
-    "kicker": "十个结果"
+    "kicker": "11个结果"
   },
   {
     "file": "og-q-人蔘.png",
@@ -14702,7 +14736,7 @@
       236,
       220
     ],
-    "kicker": "228个结果"
+    "kicker": "236个结果"
   },
   {
     "file": "og-q-日文-tutorials.png",
@@ -14719,7 +14753,7 @@
       240,
       224
     ],
-    "kicker": "60个结果"
+    "kicker": "64个结果"
   },
   {
     "file": "og-q-日文-cases.png",
@@ -14736,7 +14770,7 @@
       244,
       236
     ],
-    "kicker": "114个结果"
+    "kicker": "115个结果"
   },
   {
     "file": "og-q-日文-skills.png",
@@ -14770,7 +14804,7 @@
       234,
       228
     ],
-    "kicker": "21个结果"
+    "kicker": "24个结果"
   },
   {
     "file": "og-q-日文-alternatives.png",
@@ -15365,7 +15399,7 @@
       236,
       220
     ],
-    "kicker": "八个结果"
+    "kicker": "九个结果"
   },
   {
     "file": "og-q-上传-tutorials.png",
@@ -15416,7 +15450,7 @@
       232,
       236
     ],
-    "kicker": "两个结果"
+    "kicker": "三个结果"
   },
   {
     "file": "og-q-上传-community.png",
@@ -15450,7 +15484,7 @@
       236,
       220
     ],
-    "kicker": "636个结果"
+    "kicker": "661个结果"
   },
   {
     "file": "og-q-上手-official.png",
@@ -15484,7 +15518,7 @@
       240,
       224
     ],
-    "kicker": "367个结果"
+    "kicker": "384个结果"
   },
   {
     "file": "og-q-上手-cases.png",
@@ -15501,7 +15535,7 @@
       244,
       236
     ],
-    "kicker": "60个结果"
+    "kicker": "64个结果"
   },
   {
     "file": "og-q-上手-skills.png",
@@ -15518,7 +15552,7 @@
       232,
       236
     ],
-    "kicker": "45个结果"
+    "kicker": "46个结果"
   },
   {
     "file": "og-q-上手-reviews.png",
@@ -15569,7 +15603,7 @@
       232,
       226
     ],
-    "kicker": "55个结果"
+    "kicker": "58个结果"
   },
   {
     "file": "og-q-上下文.png",
@@ -15722,7 +15756,7 @@
       236,
       220
     ],
-    "kicker": "十个结果"
+    "kicker": "11个结果"
   },
   {
     "file": "og-q-设备-tutorials.png",
@@ -15762,7 +15796,7 @@
     "file": "og-q-设备-skills.png",
     "badge": "非官方 · 技能",
     "title": "「设备」的搜索",
-    "footer": "设备语音交给 Grok Bot 例程，再按请求号把回复取回",
+    "footer": "设备语音交给 Grok Bot 例程，再按请求号把回复取回 · 把 Home Assistant 语音设备的中键变成 Grok Bot 窗口按住说话（英文）",
     "accent": [
       110,
       58,
@@ -15773,7 +15807,7 @@
       232,
       236
     ],
-    "kicker": "一个结果"
+    "kicker": "两个结果"
   },
   {
     "file": "og-q-设备-reviews.png",
@@ -15858,7 +15892,7 @@
       236,
       220
     ],
-    "kicker": "23个结果"
+    "kicker": "24个结果"
   },
   {
     "file": "og-q-设计-official.png",
@@ -15909,7 +15943,7 @@
       244,
       236
     ],
-    "kicker": "12个结果"
+    "kicker": "13个结果"
   },
   {
     "file": "og-q-设计-skills.png",
@@ -16946,7 +16980,7 @@
       236,
       220
     ],
-    "kicker": "33个结果"
+    "kicker": "34个结果"
   },
   {
     "file": "og-q-市场-official.png",
@@ -16997,7 +17031,7 @@
       244,
       236
     ],
-    "kicker": "九个结果"
+    "kicker": "十个结果"
   },
   {
     "file": "og-q-市场-skills.png",
@@ -17099,7 +17133,7 @@
       236,
       220
     ],
-    "kicker": "23个结果"
+    "kicker": "25个结果"
   },
   {
     "file": "og-q-试用-official.png",
@@ -17150,7 +17184,7 @@
       244,
       236
     ],
-    "kicker": "六个结果"
+    "kicker": "八个结果"
   },
   {
     "file": "og-q-试用-reviews.png",
@@ -17813,7 +17847,7 @@
       236,
       220
     ],
-    "kicker": "五个结果"
+    "kicker": "六个结果"
   },
   {
     "file": "og-q-刷新-community.png",
@@ -17830,7 +17864,7 @@
       232,
       226
     ],
-    "kicker": "五个结果"
+    "kicker": "六个结果"
   },
   {
     "file": "og-q-双重计费.png",
@@ -17983,7 +18017,7 @@
       236,
       220
     ],
-    "kicker": "五个结果"
+    "kicker": "六个结果"
   },
   {
     "file": "og-q-睡眠-tutorials.png",
@@ -17999,6 +18033,23 @@
       246,
       240,
       224
+    ],
+    "kicker": "一个结果"
+  },
+  {
+    "file": "og-q-睡眠-cases.png",
+    "badge": "非官方 · 实战案例",
+    "title": "「睡眠」的搜索",
+    "footer": "购物、睡眠和家居拆开问：几个 Grok Bot 各看各的浏览器和数据（英文）",
+    "accent": [
+      46,
+      92,
+      64
+    ],
+    "paper": [
+      236,
+      244,
+      236
     ],
     "kicker": "一个结果"
   },
@@ -18374,7 +18425,7 @@
       236,
       220
     ],
-    "kicker": "17个结果"
+    "kicker": "19个结果"
   },
   {
     "file": "og-q-提示词-official.png",
@@ -18408,7 +18459,7 @@
       240,
       224
     ],
-    "kicker": "十个结果"
+    "kicker": "11个结果"
   },
   {
     "file": "og-q-提示词-cases.png",
@@ -18459,7 +18510,7 @@
       232,
       226
     ],
-    "kicker": "两个结果"
+    "kicker": "三个结果"
   },
   {
     "file": "og-q-填表.png",
@@ -18782,7 +18833,7 @@
       236,
       220
     ],
-    "kicker": "123个结果"
+    "kicker": "127个结果"
   },
   {
     "file": "og-q-团队-official.png",
@@ -18816,7 +18867,7 @@
       240,
       224
     ],
-    "kicker": "31个结果"
+    "kicker": "32个结果"
   },
   {
     "file": "og-q-团队-cases.png",
@@ -18833,7 +18884,7 @@
       244,
       236
     ],
-    "kicker": "17个结果"
+    "kicker": "20个结果"
   },
   {
     "file": "og-q-团队-skills.png",
@@ -19071,7 +19122,7 @@
       236,
       220
     ],
-    "kicker": "九个结果"
+    "kicker": "十个结果"
   },
   {
     "file": "og-q-退款-official.png",
@@ -19122,7 +19173,7 @@
       244,
       236
     ],
-    "kicker": "五个结果"
+    "kicker": "六个结果"
   },
   {
     "file": "og-q-退款-community.png",
@@ -19479,7 +19530,7 @@
       236,
       220
     ],
-    "kicker": "四个结果"
+    "kicker": "五个结果"
   },
   {
     "file": "og-q-网页应用-official.png",
@@ -19513,7 +19564,7 @@
       240,
       224
     ],
-    "kicker": "三个结果"
+    "kicker": "四个结果"
   },
   {
     "file": "og-q-微信.png",
@@ -19530,7 +19581,7 @@
       236,
       220
     ],
-    "kicker": "25个结果"
+    "kicker": "26个结果"
   },
   {
     "file": "og-q-微信-tutorials.png",
@@ -19581,7 +19632,7 @@
       232,
       236
     ],
-    "kicker": "11个结果"
+    "kicker": "12个结果"
   },
   {
     "file": "og-q-微信-alternatives.png",
@@ -19700,7 +19751,7 @@
       236,
       220
     ],
-    "kicker": "96个结果"
+    "kicker": "99个结果"
   },
   {
     "file": "og-q-文件-official.png",
@@ -19768,7 +19819,7 @@
       232,
       236
     ],
-    "kicker": "17个结果"
+    "kicker": "18个结果"
   },
   {
     "file": "og-q-文件-reviews.png",
@@ -19802,7 +19853,7 @@
       232,
       226
     ],
-    "kicker": "48个结果"
+    "kicker": "50个结果"
   },
   {
     "file": "og-q-文件与结果.png",
@@ -21536,7 +21587,7 @@
       236,
       220
     ],
-    "kicker": "十个结果"
+    "kicker": "11个结果"
   },
   {
     "file": "og-q-亚马逊-tutorials.png",
@@ -21570,7 +21621,7 @@
       244,
       236
     ],
-    "kicker": "五个结果"
+    "kicker": "六个结果"
   },
   {
     "file": "og-q-亚马逊-skills.png",
@@ -21842,7 +21893,7 @@
       236,
       220
     ],
-    "kicker": "76个结果"
+    "kicker": "77个结果"
   },
   {
     "file": "og-q-一周-official.png",
@@ -21876,7 +21927,7 @@
       240,
       224
     ],
-    "kicker": "七个结果"
+    "kicker": "八个结果"
   },
   {
     "file": "og-q-一周-cases.png",
@@ -22335,7 +22386,7 @@
       236,
       220
     ],
-    "kicker": "68个结果"
+    "kicker": "72个结果"
   },
   {
     "file": "og-q-应用-official.png",
@@ -22369,7 +22420,7 @@
       240,
       224
     ],
-    "kicker": "十个结果"
+    "kicker": "12个结果"
   },
   {
     "file": "og-q-应用-cases.png",
@@ -22386,7 +22437,7 @@
       244,
       236
     ],
-    "kicker": "14个结果"
+    "kicker": "15个结果"
   },
   {
     "file": "og-q-应用-skills.png",
@@ -22403,7 +22454,7 @@
       232,
       236
     ],
-    "kicker": "12个结果"
+    "kicker": "13个结果"
   },
   {
     "file": "og-q-应用-reviews.png",
@@ -22675,7 +22726,7 @@
       236,
       220
     ],
-    "kicker": "63个结果"
+    "kicker": "65个结果"
   },
   {
     "file": "og-q-邮箱-official.png",
@@ -22743,7 +22794,7 @@
       232,
       236
     ],
-    "kicker": "12个结果"
+    "kicker": "13个结果"
   },
   {
     "file": "og-q-邮箱-reviews.png",
@@ -22777,7 +22828,7 @@
       232,
       226
     ],
-    "kicker": "12个结果"
+    "kicker": "13个结果"
   },
   {
     "file": "og-q-鱼皮.png",
@@ -22828,7 +22879,7 @@
       236,
       220
     ],
-    "kicker": "69个结果"
+    "kicker": "71个结果"
   },
   {
     "file": "og-q-语音-official.png",
@@ -22862,7 +22913,7 @@
       240,
       224
     ],
-    "kicker": "八个结果"
+    "kicker": "九个结果"
   },
   {
     "file": "og-q-语音-cases.png",
@@ -22896,7 +22947,7 @@
       232,
       236
     ],
-    "kicker": "17个结果"
+    "kicker": "18个结果"
   },
   {
     "file": "og-q-语音-reviews.png",
@@ -23168,7 +23219,7 @@
       236,
       220
     ],
-    "kicker": "373个结果"
+    "kicker": "376个结果"
   },
   {
     "file": "og-q-云电脑-official.png",
@@ -23202,7 +23253,7 @@
       240,
       224
     ],
-    "kicker": "71个结果"
+    "kicker": "72个结果"
   },
   {
     "file": "og-q-云电脑-cases.png",
@@ -23236,7 +23287,7 @@
       232,
       236
     ],
-    "kicker": "66个结果"
+    "kicker": "67个结果"
   },
   {
     "file": "og-q-云电脑-reviews.png",
@@ -23287,7 +23338,7 @@
       232,
       226
     ],
-    "kicker": "130个结果"
+    "kicker": "131个结果"
   },
   {
     "file": "og-q-云电脑-takes.png",
@@ -23644,7 +23695,7 @@
       236,
       220
     ],
-    "kicker": "32个结果"
+    "kicker": "33个结果"
   },
   {
     "file": "og-q-账单-tutorials.png",
@@ -23661,7 +23712,7 @@
       240,
       224
     ],
-    "kicker": "七个结果"
+    "kicker": "八个结果"
   },
   {
     "file": "og-q-账单-cases.png",
@@ -23746,7 +23797,7 @@
       236,
       220
     ],
-    "kicker": "109个结果"
+    "kicker": "110个结果"
   },
   {
     "file": "og-q-账号-official.png",
@@ -23848,7 +23899,7 @@
       232,
       226
     ],
-    "kicker": "47个结果"
+    "kicker": "48个结果"
   },
   {
     "file": "og-q-招聘.png",
@@ -24324,7 +24375,7 @@
       236,
       220
     ],
-    "kicker": "22个结果"
+    "kicker": "23个结果"
   },
   {
     "file": "og-q-终端-official.png",
@@ -24392,7 +24443,7 @@
       232,
       236
     ],
-    "kicker": "八个结果"
+    "kicker": "九个结果"
   },
   {
     "file": "og-q-终端-alternatives.png",
@@ -24511,7 +24562,7 @@
       236,
       220
     ],
-    "kicker": "52个结果"
+    "kicker": "54个结果"
   },
   {
     "file": "og-q-重置-official.png",
@@ -24596,7 +24647,7 @@
       232,
       226
     ],
-    "kicker": "40个结果"
+    "kicker": "42个结果"
   },
   {
     "file": "og-q-周报.png",
@@ -24681,7 +24732,7 @@
       236,
       220
     ],
-    "kicker": "100个结果"
+    "kicker": "101个结果"
   },
   {
     "file": "og-q-周额度-official.png",
@@ -24732,7 +24783,7 @@
       244,
       236
     ],
-    "kicker": "16个结果"
+    "kicker": "17个结果"
   },
   {
     "file": "og-q-周额度-skills.png",
@@ -24800,7 +24851,7 @@
       236,
       220
     ],
-    "kicker": "19个结果"
+    "kicker": "20个结果"
   },
   {
     "file": "og-q-主 Bot-official.png",
@@ -24834,7 +24885,7 @@
       240,
       224
     ],
-    "kicker": "五个结果"
+    "kicker": "六个结果"
   },
   {
     "file": "og-q-主 Bot-cases.png",
@@ -26109,7 +26160,7 @@
       236,
       220
     ],
-    "kicker": "58个结果"
+    "kicker": "59个结果"
   },
   {
     "file": "og-q-Slack-official.png",
@@ -26228,7 +26279,7 @@
       232,
       226
     ],
-    "kicker": "11个结果"
+    "kicker": "12个结果"
   },
   {
     "file": "og-q-UU远程.png",
@@ -26432,7 +26483,7 @@
       236,
       220
     ],
-    "kicker": "三个结果"
+    "kicker": "四个结果"
   },
   {
     "file": "og-q-X 连接器-tutorials.png",
@@ -26450,6 +26501,23 @@
       224
     ],
     "kicker": "两个结果"
+  },
+  {
+    "file": "og-q-X 连接器-skills.png",
+    "badge": "非官方 · 技能",
+    "title": "「X 连接器」的搜索",
+    "footer": "X 连接器能上传图片，带图帖的草稿卡却只剩文字（英文）",
+    "accent": [
+      110,
+      58,
+      74
+    ],
+    "paper": [
+      246,
+      232,
+      236
+    ],
+    "kicker": "一个结果"
   },
   {
     "file": "og-q-X 连接器-reviews.png",
