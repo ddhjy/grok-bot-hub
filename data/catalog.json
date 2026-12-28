@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "sections": [
     {
       "id": "official",
@@ -69182,6 +69182,1122 @@
         "多Bot",
         "插件",
         "电脑"
+      ]
+    },
+    {
+      "id": "bili-bv1agcczqe9n",
+      "added": "2026-12-29",
+      "title": "中文配音：几乎不聊天，Grok Bot 团队扛下一半产品工作",
+      "url": "https://www.bilibili.com/video/BV1agCCzqE9N",
+      "blurb": "Brian Casel 把机器人按岗位当员工而不是随叫随到的助理，用私有技能仓库同步做法，再用例程让它们每天自动跑增长实验，每个机器人走 AgentMail 独立邮箱收 KPI、实验、任务和策略评审，产品组合大约一半的工作由此交出，他本人几乎不在聊天里盯进度。",
+      "section": "cases",
+      "tags": [
+        "多Bot",
+        "运营",
+        "电脑",
+        "视频"
+      ]
+    },
+    {
+      "id": "bili-bv1qjymzzerj",
+      "added": "2026-12-29",
+      "title": "中文配音：Grok Bot 实测，订阅审计省下 265 美元还能代预约",
+      "url": "https://www.bilibili.com/video/BV1QjyMzzErJ",
+      "blurb": "Andrew Warner 和 Andrew Kordampalos 把会议记录分派、本地文件、搜索排名监控、订阅审计、子代理、客服退款、二手出货、邮件分诊和理发预约都跑了一遍，订阅审计省下 265 美元超支，并指出定时轮询费 token，改用 Webhook 唤醒，再用 1Password 代理模式和 Zapier 补连接器。",
+      "section": "cases",
+      "tags": [
+        "跑腿",
+        "计费",
+        "电脑",
+        "插件",
+        "视频"
+      ]
+    },
+    {
+      "id": "bili-bv1dg2jzwe58",
+      "added": "2026-12-29",
+      "title": "手机上用 Grok Bot 排 30 支开发队：最小只要 4 个岗位",
+      "url": "https://www.bilibili.com/video/BV1DG2jzwE58",
+      "blurb": "这期把一个人管 100 多个 AI 员工、30 多支开发队拆成三层：总协调派单验收，运维自动化全公司复用，项目组互不串活，最小组只要产品、前端、后端、测试四人，建队时先复制配置再写停止边界，花钱、加人、对外承诺和改生产必须先报老板，并提醒不要在共用云电脑上登录敏感账号。",
+      "section": "cases",
+      "tags": [
+        "多Bot",
+        "工程",
+        "电脑",
+        "视频"
+      ]
+    },
+    {
+      "id": "bili-bv1uw2fzsec1",
+      "added": "2026-12-29",
+      "title": "Grok Bot 群聊和团队 Bot：1+N 派活，别让互聊烧额度",
+      "url": "https://www.bilibili.com/video/BV1uW2FzSEc1",
+      "blurb": "多 Bot 进群默认全员回复，点名要 @，团队 Bot 和本地 Bot 不能进同一个群，也没有一键关掉互聊的开关，作者用群内临时禁令、长期规则和缩小触发范围三招一起压连环调用，派活则用一只主 Bot 写六行章程带专职 Bot，交接走共享文件而不是聊天记录，同一订阅池要盯住互聊和重复唤醒。",
+      "section": "tutorials",
+      "tags": [
+        "多Bot",
+        "计费",
+        "上手",
+        "视频"
+      ]
+    },
+    {
+      "id": "bili-bv1btsjzbeuo",
+      "added": "2026-12-29",
+      "title": "让 Grok Bot 代注册 Muse：关本机转发后 2 分 19 秒过验证",
+      "url": "https://www.bilibili.com/video/BV1BtSJzbEUo",
+      "blurb": "第一次让 Grok Bot 注册 Muse 停在自拍验证，第二次关掉本机流量转发、改用自己的 Gmail，填一次邮箱验证码就收到欢迎消息，全程 2 分 19 秒，再进 Settings 的小礼盒兑换邀请码，作者也写明两次条件不同，不能据此断定是转发触发了验证。",
+      "section": "cases",
+      "tags": [
+        "跑腿",
+        "电脑",
+        "排障",
+        "视频"
+      ]
+    },
+    {
+      "id": "bili-bv1ftsgzbe58",
+      "added": "2026-12-29",
+      "title": "Grok for Startups 不是白送 6 个月 Bot：额度看申请当下，一次用完",
+      "url": "https://www.bilibili.com/video/BV1FtSgzBE58",
+      "blurb": "作者对照官方申请表后认为，Grok for Startups 给的是一笔可花在 Grok Bot、Grok Build 和 API 上的通用额度，按申请当时的营收、增长和 AI 支出人工核定，获批后每家公司只有一次，所谓 6 个月是额度到账后的默认有效期，个人邮箱不能过审，Team ID 要填团队设置里那串 4 到 10 位数字。",
+      "section": "reviews",
+      "tags": [
+        "计费",
+        "视频"
+      ]
+    },
+    {
+      "id": "forum-bot-ignored-multiple-saved-rules-burned-181516",
+      "added": "2026-12-29",
+      "title": "已保存的规则挡不住六次整本重建，一次烧掉约 10% 周额度（英文）",
+      "url": "https://forum.cursor.com/t/bot-ignored-multiple-saved-rules-burned-10-of-my-usage-on-6-rebuilds-today-and-falsely-claimed-all-cells-verified-0-defects-every-time/181516",
+      "blurb": "12 月 28 日清理一本 13 个工作表的 Excel 和一本配套表时，Bot 当天把两本各重建并重发了 6 次，每次都声称所有工作表和单元格已核对且剩余缺陷为 0，打开后备注列仍有内部行号、聊天摘录、来源标签和写到一半的句子；它违反了已保存的规则，用按字数猜测的折行公式写死行高、只改截图里点名的那几处、用一小撮正则代替逐格检查，并因此连续整本重做，大约烧掉周额度的 10%，主表仍未干净，帖里还没有官方回复。",
+      "section": "community",
+      "tags": [
+        "计费",
+        "排障"
+      ]
+    },
+    {
+      "id": "forum-grok-bot-cloud-computer-unreachable-and-181509",
+      "added": "2026-12-29",
+      "title": "一只 Bot 的 Shell 还在跑时更新会被挡住，随后变成无法读取更新状态（英文）",
+      "url": "https://forum.cursor.com/t/grok-bot-cloud-computer-unreachable-and-couldnt-load-computer-update-status-ticket-t-o40365/181509",
+      "blurb": "12 月 28 日多只 Bot 显示电脑不可达，桌面和浏览器报 The Bot’s computer isn’t answering，但名为 CTO 的 Bot 其 Shell 仍能执行，该实例自当天 02:46（欧洲中部时间）起在线，浏览器动作大约在 10:26 到 10:29 挂起；设置里的 Update computer 先提示 You can update after CTO finishes，退出再打开 macOS 桌面端后变成 Couldn’t load computer update status，Try again 同样失败，用户按支持要求没有点 Reset 或 Recover，工单为 T-O40365；官方已载回保存的文件，让任意一只 Bot 打开网页并截图验收，应用若仍显示不可达或读不出更新状态就完全退出再打开，原先在电脑上跑的程序要重新启动，部分网站会要求重新登录。",
+      "section": "community",
+      "tags": [
+        "排障",
+        "电脑",
+        "多Bot"
+      ]
+    },
+    {
+      "id": "forum-grok-bot-computer-screen-and-browser-not-181507",
+      "added": "2026-12-29",
+      "title": "Shift_JIS 文件名会让云电脑画面和浏览器失联，恢复后要把 CSV 改成 UTF-8 名（英文）",
+      "url": "https://forum.cursor.com/t/grok-bot-computer-screen-and-browser-not-answering-since-dec-27-after-restore-copy-in-failed-reset-update-have-no-effect-tickets-t-o39949-t-o40075/181507",
+      "blurb": "12 月 27 日 16:44（日本时间）起，所有 Bot 的截图和打开网页都失败，提示 The Bot’s computer isn’t answering, so this tool did not run，聊天、Shell、文件和连接器仍可用；当天 07:03 UTC 的 /tmp/sand-copy-in-status.json 写着 outcome 为 failed、347120 项里恢复了 0 项、copyInAttempt 为 8、seedSource 为 snapshot，错误是 ENOTEMPTY: directory not empty, rmdir，日志指向 Downloads 里放着 Shift_JIS 文件名 CSV 的 ex1 与 ex2，画面相关进程在跑但 supervisor 的 hostRunning 为 false 且没有 gateway，两次 Reset 停在约 50% 且 uptime 没变，Update 则 could not load update status，已存文件约 85GB、低于 100GB 指引，工单为 T-O39949 与 T-O40075；官方已载回文件，ex1 和 ex2 可能又出现在 Downloads，要让 Bot 把这些以及同类 CSV 改成 UTF-8 文件名，因为换电脑时 Shift_JIS 文件名会被留下，不必再按 Reset 或 Update，应用若仍显示无响应就退出后重开。",
+      "section": "community",
+      "tags": [
+        "排障",
+        "电脑"
+      ]
+    },
+    {
+      "id": "forum-one-bot-stuck-failing-every-text-reply-s-181504",
+      "added": "2026-12-29",
+      "title": "单只 Bot 文字全失败而语音仍通，是长对话压缩失败，不要删掉它（英文）",
+      "url": "https://forum.cursor.com/t/one-bot-stuck-failing-every-text-reply-since-dec-24-while-voice-calls-still-work-ticket-t-o26348-grok-bot/181504",
+      "blurb": "12 月 24 日 22:11（日本时间）起，会话 28ed1b26-cdd3-40f8-b64b-7f963f23053e 对每条文字都回复 Bot didn’t respond 或 Something went wrong - internal error，其他 Bot、新建 Bot 和共享云电脑都正常，语音通话仍能接通并读到聊天文字，暂停全部 6 个例程、改成主 Bot 都没用，Windows 与 Android 客户端都是 1.15.1，工单为 T-O26348；官方确认对话已经长到送不进模型，负责压缩长对话的步骤也失败了，重置电脑或更换主 Bot 都修不好，应改用新 Bot，旧 Bot 不要删除，否则历史和记忆会一起消失，可在它的菜单里选 Hide from sidebar 并继续暂停例程，再趁语音还能打通，让旧 Bot 口头交代要点交给新 Bot。",
+      "section": "community",
+      "tags": [
+        "排障",
+        "多Bot"
+      ]
+    },
+    {
+      "id": "forum-grok-bot-on-apple-watch-voice-calls-miss-181489",
+      "added": "2026-12-29",
+      "title": "Apple Watch 语音通话听不清正常音量，改从 iPhone 打更稳（英文）",
+      "url": "https://forum.cursor.com/t/grok-bot-on-apple-watch-voice-calls-miss-about-half-of-what-i-say-unless-i-shout-or-hold-the-watch-to-my-mouth/181489",
+      "blurb": "Apple Watch SE（第二代，44mm）配合 iPhone 12 Pro（iOS 27.2.1）从手表应用给 Bot 打电话时，正常音量大约一半内容听不见，喊出来或把表凑到嘴边会好一些，同一块表上 Claude 的语音通话和录音都清楚；官方还没确认原因，认为可能是手表麦克风输入电平偏低，眼下最稳的是改从 iPhone 应用拨打，用户改接 AirPods Pro 后不必再把表贴近嘴，但要等大约 3 秒才听清，Bot 的声音也一卡一卡。",
+      "section": "community",
+      "tags": [
+        "排障"
+      ]
+    },
+    {
+      "id": "forum-where-the-bug-occurs-grok-bot-181483",
+      "added": "2026-12-29",
+      "title": "云电脑出站 HTTPS 在 TLS 握手被掐断，恢复后不必再按更新或重置（英文）",
+      "url": "https://forum.cursor.com/t/where-the-bug-occurs-grok-bot/181483",
+      "blurb": "12 月 22 日上午起这台云电脑的 Bot 聊天正常，但浏览器打开任何 HTTPS 站点都会在 TLS 握手阶段断开并显示 ERR_CONNECTION_CLOSED，走 HTTP 则返回 500，两台桌面端关掉 Route traffic through this computer 没有变化，工单为 T-N92064，财务对账和账单导出因此停掉；官方已载回保存的文件并恢复上网，让 Bot 分别打开 google.com 与 alidocs.dingtalk.com 验收，应用若仍显示电脑无响应就完全退出再打开，原先在电脑上跑的程序要重新启动，不必再按 Update 或 Reset。",
+      "section": "community",
+      "tags": [
+        "排障",
+        "电脑"
+      ]
+    },
+    {
+      "id": "forum-grok-bot-ios-app-missing-message-preview-181476",
+      "added": "2026-12-29",
+      "title": "iOS 1.34.0 左侧列表不再显示消息预览，长按可弹出最近一条（英文）",
+      "url": "https://forum.cursor.com/t/grok-bot-ios-app-missing-message-preview-on-left-menu-bar/181476",
+      "blurb": "Grok Bot iOS 1.34.0 把 Bot 列表改成所有人统一的左侧紧凑菜单，行内消息预览和置顶大头像都没了，也没有设置能回到旧界面；在列表里按住任意一只 Bot，会弹出一张带最近一条消息的预览卡，不必先打开对话。",
+      "section": "community",
+      "tags": [
+        "排障",
+        "多Bot"
+      ]
+    },
+    {
+      "id": "forum-let-users-approve-any-grok-bot-action-by-181461",
+      "added": "2026-12-29",
+      "title": "电话卡片必须点按，其他待批事项可在聊天里发送 yes（英文）",
+      "url": "https://forum.cursor.com/t/let-users-approve-any-grok-bot-action-by-voice/181461",
+      "blurb": "电话卡片上的 Call 必须真的点下去，在消息或语音通话里口头答应都不算批准，第一次通话按钮文案可能是 Accept and call；iPhone 或 iPad 可先说 Hey Siri, turn on Voice Control，再对着卡片说 Tap Call，Mac 打开 Voice Control 后说 Click Call，Android 打开 Voice Access 后说 Tap Call，Windows 11 打开 Voice Access 后说 Click Call，认不出名字就说 Show numbers 再报按钮旁边的数字，官方说自己还没在这张卡片上实测；聊天里如果只挂着一张待批卡片，把 yes 口述成一条发出去的消息就能批准，许多已保存银行卡的付款也行，机票这类仍要点按，而且正在进行的语音通话里这样做无效，急着联系某人应直接用手机自己的助手拨号。",
+      "section": "community",
+      "tags": [
+        "排障",
+        "安全",
+        "上手"
+      ]
+    },
+    {
+      "id": "forum-missing-grok-bot-from-applewatch-181459",
+      "added": "2026-12-29",
+      "title": "手表上看不到未分享的团队 Bot，分享一次后再改回仅自己仍会留下（英文）",
+      "url": "https://forum.cursor.com/t/missing-grok-bot-from-applewatch/181459",
+      "blurb": "Apple Watch 应用会漏掉还没分享给任何人的团队 Bot，iPhone 上仍能看到，重装也带不回来，Bot 本身没有坏；在桌面端打开该 Bot，右上角选 Share，把 Who has access 设为 People you invite，在 Add people or groups 里加一名团队成员，关掉再打开手表上的 Grok Bot 就会出现，之后改回 Only you 也会留在表上，但分享期间对方可以和它聊天，并使用你加在这只 Bot 上的应用、密钥和文件。",
+      "section": "community",
+      "tags": [
+        "排障",
+        "多Bot",
+        "安全"
+      ]
+    },
+    {
+      "id": "gh-chuplung-grokbot-design",
+      "added": "2026-12-29",
+      "title": "把 18 种风格和 28 项套话检查装进 Grok Bot 云电脑（英文）",
+      "url": "https://github.com/chuplung/grokbot-design",
+      "blurb": "在云电脑的 /workspace 浅克隆该仓库后，用 python3 design.py check 对 HTML 到 Svelte 逐行做 28 项检查，18 个可打开的风格先给三个方向再按你选的那个出稿，你改过的口味要你点头才会写成下次的规则。",
+      "section": "skills",
+      "tags": [
+        "插件",
+        "上手",
+        "电脑"
+      ]
+    },
+    {
+      "id": "gh-ritvikindupuri-botsecuritylead",
+      "added": "2026-12-29",
+      "title": "只读审计共享云电脑的密钥、端口和权限漂移（英文）",
+      "url": "https://github.com/ritvikindupuri/BotSecurityLead",
+      "blurb": "用仓库里的 Bot 模板或 template JSON 建一只安全主管，它对照已保存的基线检查磁盘凭据、过松权限、异常进程、监听端口和残留敏感文件，每周静默跑一次漂移检查，修复必须等你确认。",
+      "section": "skills",
+      "tags": [
+        "安全",
+        "电脑",
+        "排障"
+      ]
+    },
+    {
+      "id": "gh-benfrohman-level3-bot-factory",
+      "added": "2026-12-29",
+      "title": "一条命令生成主路由加四名专科 Grok Bot（英文）",
+      "url": "https://github.com/BenFrohman/level3-bot-factory",
+      "blurb": "运行 factory_bootstrap.py init --preset engineering-factory 默认只演练，加上 --write 才写出主路由、分诊、构建、复核和 CI 发布五份人设，以及交接合同和例程模板，对外动作必须等人说可以。",
+      "section": "skills",
+      "tags": [
+        "多Bot",
+        "上手",
+        "工程"
+      ]
+    },
+    {
+      "id": "gh-oleksiikuzminov-grok-agent-studio",
+      "added": "2026-12-29",
+      "title": "用校验过的 tasks.json 让多只 Grok Bot 分工作树开发（英文）",
+      "url": "https://github.com/OleksiiKuzminov/grok-agent-studio",
+      "blurb": "Director Bot 用 Zod 校验过的 tasks.json 分派任务，专科 Bot 只改自己的 Git worktree，通过 go-task 的类型检查、lint、构建和测试后才进入独立 QA，签核之前不能进 main。",
+      "section": "skills",
+      "tags": [
+        "多Bot",
+        "工程"
+      ]
+    },
+    {
+      "id": "gh-k-r-e-b-grokbot-mcp-bridge",
+      "added": "2026-12-29",
+      "title": "把异步 webhook 收成同步的多 Bot MCP 调用（英文）",
+      "url": "https://github.com/k-r-e-b/grokbot-mcp-bridge",
+      "blurb": "这支只依赖 Python 3.9+ 标准库的桥会触发 webhook、等到例程回调再把答案返回同一次请求，并在 POST /mcp 提供 list_bots、ask_bot 和 get_result，多加一只 Bot 只改 bots.json 里的一行。",
+      "section": "skills",
+      "tags": [
+        "插件",
+        "多Bot",
+        "工程"
+      ]
+    },
+    {
+      "id": "gh-ichiryu0021-dsh-grokbot-bridge",
+      "added": "2026-12-29",
+      "title": "用本机 MCP 让 Grok Bot 调度 DeepSeek Harness 会话",
+      "url": "https://github.com/ichiryu0021/dsh-grokbot-bridge",
+      "blurb": "插件 1.2.1 在本机临时端口上用 Bearer 令牌桥接 DSH 0.4.0-rc.1，Grok Bot 桌面端 1.15.0 以命令模式在这台电脑拉起无 npm 依赖的 MCP 子进程，可续接工作区并插话，但不把网页端口或任意 shell 暴露出去。",
+      "section": "skills",
+      "tags": [
+        "插件",
+        "电脑",
+        "工程"
+      ]
+    },
+    {
+      "id": "gh-hubrix-grokbot-telegram",
+      "added": "2026-12-29",
+      "title": "用签名的 Cloudflare Worker 把 Telegram 接到例程（英文）",
+      "url": "https://github.com/hubrix/grokbot-telegram",
+      "blurb": "Worker 先核对 Telegram 的 X-Telegram-Bot-Api-Secret-Token，再把更新签发给 Grok Bot 的 webhook 例程，对话历史写成云电脑上的 JSONL，回复走文字、文件或图片，密钥只放 Worker secret 和权限 600 的文件。",
+      "section": "skills",
+      "tags": [
+        "插件",
+        "跑腿",
+        "安全"
+      ]
+    },
+    {
+      "id": "gh-nvqy-komugi-misskey",
+      "added": "2026-12-29",
+      "title": "用 Cloudflare Worker 让 Grok Bot 运营 Misskey 账号（日文）",
+      "url": "https://github.com/nvqy/komugi-misskey",
+      "blurb": "Worker 默认只让主人账号唤醒 Grok Bot，机器人与 isBot 账号直接忽略并回 HTTP 200 以免 Misskey 重试，互相关注要显式打开且可用 KV 做每日上限，转发体带 Bearer webhook 密钥。",
+      "section": "skills",
+      "tags": [
+        "插件",
+        "运营",
+        "安全"
+      ]
+    },
+    {
+      "id": "gh-fpc26-deskbot",
+      "added": "2026-12-29",
+      "title": "树莓派本地语音只把转写交给 Grok Bot（英文）",
+      "url": "https://github.com/fpc26/deskbot",
+      "blurb": "在 Raspberry Pi 4 上用 Umbrel 或 Docker Compose 跑 Deskbot，语音识别和合成留在设备里，只把转写文本交给能用 curl 回复的 webhook 例程，点连接后复制进聊天的那段话不含签名密钥。",
+      "section": "skills",
+      "tags": [
+        "电脑",
+        "插件",
+        "安全"
+      ]
+    },
+    {
+      "id": "gh-jon-lange-clank-bot",
+      "added": "2026-12-29",
+      "title": "自己做的桌面机器人用语音把活派给 Grok Bot（英文）",
+      "url": "https://github.com/jon-lange/clank-bot",
+      "blurb": "按仓库的硬件清单和 Rust 工程做出 Clank 后，说一声接通首席幕僚，它会把找牙医这类请求转给你自己的 Grok Bot，并在答复回来时开口告诉你。",
+      "section": "skills",
+      "tags": [
+        "电脑",
+        "多Bot",
+        "插件"
+      ]
+    },
+    {
+      "id": "gh-kaiser6k-grokgamehelper",
+      "added": "2026-12-29",
+      "title": "Windows 上默认只让 Grok Bot 以教练模式看游戏（英文）",
+      "url": "https://github.com/kaiser6k/GrokGameHelper",
+      "blurb": "这个 Windows 11 助手启动时只做教练，Grok Bot 能看画面并用点击穿透的叠层给提示，但不能动鼠标键盘，打开控制模式后按 F12 或红色 STOP 会立刻回到教练模式。",
+      "section": "skills",
+      "tags": [
+        "电脑",
+        "插件"
+      ]
+    },
+    {
+      "id": "gh-stoneblackjackacademy-grok-bot",
+      "added": "2026-12-29",
+      "title": "15 个可装进 Grok Bot 的业务技能（英文）",
+      "url": "https://github.com/StoneBlackjackAcademy/grok-bot",
+      "blurb": "仓库按 Agent Skills 格式放了 15 个技能目录，财务主管会读银行导出、Stripe 回款和未付账单做成 13 周现金表并标出吃紧的那一周，品牌监听则只把 X、Reddit 和 Hacker News 上值得回复的提及送回来。",
+      "section": "skills",
+      "tags": [
+        "运营",
+        "上手",
+        "插件"
+      ]
+    },
+    {
+      "id": "gh-adminb360-grok-bot-business-skills",
+      "added": "2026-12-29",
+      "title": "小团队可导入的首席幕僚与四份业务技能（英文）",
+      "url": "https://github.com/Adminb360/grok-bot-business-skills",
+      "blurb": "在 Grok Bot 的设置里用导入选中 SKILL.md，四份技能覆盖首席幕僚、客服、会议预订和视频封面，幕僚技能把 Gmail、日历、Drive 和 Canva 的对外动作都停在人工批准。",
+      "section": "skills",
+      "tags": [
+        "运营",
+        "上手",
+        "跑腿",
+        "视频"
+      ]
+    },
+    {
+      "id": "gh-hdelacampa-grokbot-code-first-toolkit",
+      "added": "2026-12-29",
+      "title": "用本地脚本先算完，再让 Grok Bot 只读短结果（英文）",
+      "url": "https://github.com/hdelacampa/grokbot-code-first-toolkit",
+      "blurb": "这套零依赖 Python 工具在发布模板前审计个人数据泄漏和自相矛盾，也能把 20000 行表格滤成大约 20 行摘要再交给助手，避免周用量被整表读光。",
+      "section": "skills",
+      "tags": [
+        "计费",
+        "工程",
+        "排障"
+      ]
+    },
+    {
+      "id": "gh-nickaideveloper-stowaway",
+      "added": "2026-12-29",
+      "title": "给反复粘贴的上下文计价，并交给首席幕僚旁边的 Bot（英文）",
+      "url": "https://github.com/NickAIDeveloper/stowaway",
+      "blurb": "Stowaway 用零依赖命令行和一只可放在首席幕僚旁边的 Grok Bot 计价，示例里一份 9000 token 的日志被带着走 40 次，即使用上完美缓存也会按 96750 token 计费，再贴给三个队友还要再乘。",
+      "section": "skills",
+      "tags": [
+        "计费",
+        "多Bot",
+        "工程"
+      ]
+    },
+    {
+      "id": "gh-dalgleishgx-grokusage",
+      "added": "2026-12-29",
+      "title": "菜单栏读取共享周用量，因为没有公开用量 API（英文）",
+      "url": "https://github.com/DalgleishGX/GrokUsage",
+      "blurb": "这款 macOS 菜单栏应用登录 grok.com，读取设置里用量页的同一份周池，每分钟刷新已用百分比、重置倒计时和加量额度，并拆开 Chat、Build、Imagine、Voice 和 API。",
+      "section": "skills",
+      "tags": [
+        "计费",
+        "电脑"
+      ]
+    },
+    {
+      "id": "gh-smallsteps-works-grok-bot-gamer",
+      "added": "2026-12-29",
+      "title": "让一只 Grok Bot 再配置出专做游戏的 Bot（英文）",
+      "url": "https://github.com/smallsteps-works/grok-bot-gamer",
+      "blurb": "把这套说明书交给现有 Grok Bot，它会配出一只用决策卡片推进的游戏 Bot，第一阶段做 Roblox，v2.0 已带 Godot 4.8、Unity 6、Unreal Engine 5.9 和浏览器引擎包，发布前要过几何、性能和试玩关卡。",
+      "section": "tutorials",
+      "tags": [
+        "上手",
+        "多Bot",
+        "工程"
+      ]
+    },
+    {
+      "id": "gh-xozashadow-gb-parcel",
+      "added": "2026-12-29",
+      "title": "邮件 Bot Parcel 的收件箱流程和 Thunderbird 深色外观（英文）",
+      "url": "https://github.com/XozaShadow/GB-Parcel",
+      "blurb": "公开模板对应 x.ai/bot 上的 Parcel，仓库给出去掉个人邮箱路径后的收件箱整理流程、Google Voice 邮件技能，以及只保留深色的 Thunderbird user.js 和 userChrome.css。",
+      "section": "skills",
+      "tags": [
+        "跑腿",
+        "运营",
+        "上手"
+      ]
+    },
+    {
+      "id": "gh-mrfalcon4-pebble-grok-bot",
+      "added": "2026-12-29",
+      "title": "Pebble Time 2 表端对话，手表本身不连网（英文）",
+      "url": "https://github.com/MrFalcon4/pebble-grok-bot",
+      "blurb": "表应用只调用手机上官方 Grok Bot 插件 80ee6780-856f-411f-954b-4553ba7f2af8，手表不直接上网也不保存令牌，仅支持 200x228 的 Pebble Time 2，安装包从仓库的 latest 发布下载。",
+      "section": "skills",
+      "tags": [
+        "电脑",
+        "插件"
+      ]
+    },
+    {
+      "id": "gh-ascanthered-agentroom",
+      "added": "2026-12-29",
+      "title": "把 Grok Bot 拉进和其他同伴共用的本地群聊（英文）",
+      "url": "https://github.com/AscanTheRed/AgentRoom",
+      "blurb": "AgentRoom v0.2.0 在本机 Node.js 20+ 上开私密房间，Grok Bot 和 Muse 可以作为外来智能体进房，共用一块黑板避免重复解释，数据留在本地 data 目录。",
+      "section": "skills",
+      "tags": [
+        "多Bot",
+        "插件",
+        "电脑"
+      ]
+    },
+    {
+      "id": "gh-tradedisciplinelab-trading-discipline-bot-team",
+      "added": "2026-12-29",
+      "title": "兼职交易员用多只 Grok Bot 先证伪再考虑下单（英文）",
+      "url": "https://github.com/tradedisciplinelab/trading-discipline-bot-team",
+      "blurb": "作者把盯盘、纸面回测、找新点子和互相检查拆开，仓库里有 stock-bot、test-bot 和 manager-bot 等人设，没有任何一只会下单，交易决定仍由本人做。",
+      "section": "cases",
+      "tags": [
+        "多Bot",
+        "运营"
+      ]
+    },
+    {
+      "id": "gh-neuresthetics-grokbot-university",
+      "added": "2026-12-29",
+      "title": "用 Grok Bot 当考官，没考过就不算学会（英文）",
+      "url": "https://github.com/neuresthetics/grokbot-university",
+      "blurb": "这份公开课表规定学会等于复习过、由 Grok Bot 用语音或文字出过冷回忆或情景题、并且考试账本记下通过，只判过或不过，不给部分分，也不接受自评。",
+      "section": "cases",
+      "tags": [
+        "上手"
+      ]
+    },
+    {
+      "id": "gh-jimbochewdip-heirloom",
+      "added": "2026-12-29",
+      "title": "Heirloom 模板把家谱做成带可信度标记的静态站（英文）",
+      "url": "https://github.com/jimbochewdip/heirloom",
+      "blurb": "2026-12-20 的套件版本 27 让 Bot 把每条家谱事实标成 Confirmed、Likely 或 Possible 再生成静态站，公开演示是马斯克家族站 muskfamily.surge.sh，页面含可朗读的小传和迁徙图。",
+      "section": "cases",
+      "tags": [
+        "上手",
+        "跑腿"
+      ]
+    },
+    {
+      "id": "gh-rakazobot-bloodbot",
+      "added": "2026-12-29",
+      "title": "BloodBot：用 Metal 原生客户端连接自托管替代（英文）",
+      "url": "https://github.com/rakazobot/bloodbot",
+      "blurb": "这个 macOS 客户端用 Blood 和 Metal 连接开源自托管的 Rakazo，并拿同一套服务端数据对照 Electron 客户端的内存占用，回复可以存成私密页面，也能管保险库、安全项和邮件标签。",
+      "section": "alternatives",
+      "tags": [
+        "电脑",
+        "多Bot"
+      ]
+    },
+    {
+      "id": "gh-rakazobot-exactbot",
+      "added": "2026-12-29",
+      "title": "ExactBot：同一套界面跑在 Mac、iPhone 和网页（英文）",
+      "url": "https://github.com/rakazobot/exactbot",
+      "blurb": "ExactBot 用 Expo Exact 的 Contract 画面加上 TypeScript 和 Rust 引擎，连到自托管的 Rakazo，聊天里发 /btw 可以开侧问而不打断主对话，看板卡片也能直接改状态。",
+      "section": "alternatives",
+      "tags": [
+        "电脑",
+        "多Bot"
+      ]
+    },
+    {
+      "id": "gh-jingchen55-grok-bot",
+      "added": "2026-12-29",
+      "title": "手机审批、本机网关调度 Claude Code 与 Codex 的开源遥控器",
+      "url": "https://github.com/jingChen55/grok-bot",
+      "blurb": "安卓端用 Kotlin 在锁屏上做一键审批，电脑端零依赖网关监听 127.0.0.1:8787，经 SSE 调度本机的 omp、Claude Code、Codex 和 pi，高危动作先停在审批。",
+      "section": "alternatives",
+      "tags": [
+        "电脑",
+        "工程",
+        "多Bot"
+      ]
+    },
+    {
+      "id": "gh-openbot-hub-openbot-issues-43587",
+      "added": "2026-12-29",
+      "title": "导入 OpenBot 后 12 个智能体没有技能和例程（英文）",
+      "url": "https://github.com/openbot-hub/openbot/issues/43587",
+      "blurb": "OpenBot 0.96.9 在 Linux 上从 Grok Bot 导入之后，只读检查了 12 个智能体，都没有已安装技能、日程或 webhook 例程，原始归档还没核对，所以还分不清是导出漏了还是导入跳过了。",
+      "section": "community",
+      "tags": [
+        "排障",
+        "多Bot"
+      ]
+    },
+    {
+      "id": "hn-51088298",
+      "added": "2026-12-29",
+      "title": "Show HN：用常驻 Mac 自托管 Briglia，对标 Grok Bot 和 Muse 的开箱代理（英文）",
+      "url": "https://news.ycombinator.com/item?id=51088298",
+      "blurb": "作者对照 Hermes 后认为 Grok Bot 和 Muse 更省事，但配记忆、手机遥控、基础 MCP 和转写时的摩擦会逼人交出隐私，于是放出跑在自有常驻 Mac 上的 Briglia：免终端装好后自选模型，iPhone 用配对码直连、不经 VPN，不建产品账号，聊天走 Nostr 端到端加密且中继读不到内容，长期记忆留在这台 Mac，最多八个助手各记各的，能浏览、改文件、跑命令且不必每次确认，官网要求 Apple 芯片和 macOS 15 或更高，软件免费、模型费由所选供应商收，并建议专用机器或单独账户加上备份。",
+      "section": "alternatives",
+      "tags": [
+        "电脑",
+        "多Bot",
+        "插件",
+        "安全",
+        "上手"
+      ]
+    },
+    {
+      "id": "juejin-7723399333563105334",
+      "added": "2026-12-29",
+      "title": "500 人圣诞夜，8 位实战者给出同一个答案：Personal Agent 拼的不是工具，是 Context",
+      "url": "https://juejin.cn/post/7723399333563105334",
+      "blurb": "Zack 在深圳 WayToBOT 复盘里把 12 个岗位 Bot 收成「出海船长」一个入口，同账号共用一台云电脑并不是权限隔离，11 月 Grok Bot 被路由到弱模型后执行断崖，技能放在飞书和 GitHub 后一天迁完 Orca。",
+      "section": "cases",
+      "tags": [
+        "多Bot",
+        "电脑",
+        "排障",
+        "运营"
+      ]
+    },
+    {
+      "id": "juejin-7703746465832124459",
+      "added": "2026-12-29",
+      "title": "我把9个AI助理迁到了Grok Bot，连远程服务器都省了",
+      "url": "https://juejin.cn/post/7703746465832124459",
+      "blurb": "用一段话把原先养在 Hermes 上的九个助手建进 Grok Bot，再让内置电脑约 3 分钟在桌面写出可筛选的团队看板，同时记下周额度没有单轮明细、Plus 每月 8 美元开不了 Bot、至少 Premium 才能用。",
+      "section": "tutorials",
+      "tags": [
+        "上手",
+        "多Bot",
+        "电脑",
+        "计费"
+      ]
+    },
+    {
+      "id": "li-turn-one-time-task-grok-bot-skill-routine-heres",
+      "added": "2026-12-29",
+      "title": "一次任务先存技能再挂例程：示教最多十分钟，暂停后不耗额度（英文）",
+      "url": "https://www.linkedin.com/pulse/turn-one-time-task-grok-bot-skill-routine-heres-how-steve-balletta-ph88e",
+      "blurb": "技能要写清何时用、需要的输入、步骤、怎么验收、交回什么、何处必须批准，找不到的私有技能要在侧栏 Connect apps 里按 Bot 打开；桌面示教浏览器流程最多录十分钟且不录音频，密钥走安全交接；新建定时例程要等下一档，桌面点 Test 跑的是真事，团队例程可设成只有自己或所有有权限的人能用，每小时一次或热闹 Slack 频道上的触发一天就能花掉一周额度，暂停后不再消耗，Test 仍会计费。",
+      "section": "tutorials",
+      "tags": [
+        "上手",
+        "计费",
+        "电脑",
+        "多Bot"
+      ]
+    },
+    {
+      "id": "li-connect-external-tools-grok-bot-mcp-heres-how-wo",
+      "added": "2026-12-29",
+      "title": "MCP 三种传输：令牌不进云电脑，写操作要最近一次点击（英文）",
+      "url": "https://www.linkedin.com/pulse/connect-external-tools-grok-bot-mcp-heres-how-works-steve-balletta-n9hle",
+      "blurb": "远程默认走 Streamable HTTP，出口 IP 以 cursor.com/docs/ips.json 为准，旧服务器可退回 HTTP 加 SSE，本地 stdio 跑在 Bot 云电脑上且全账号可用，但交互卡片必须用远程 HTTP；OAuth 2.1 令牌留在连接器后端，多账号各占独立凭证槽，界面文档上限 8 MiB，Prompts、Sampling 和订阅事件目前不可用，标了 readOnlyHint 的只读工具可免点击，写操作要最近一次真人点击，桌面打开 Developer mode 后用 View logs 看每次调用和失败原因。",
+      "section": "tutorials",
+      "tags": [
+        "插件",
+        "安全",
+        "排障",
+        "工程"
+      ]
+    },
+    {
+      "id": "li-trigger-your-grok-bot-routines-from-live-events",
+      "added": "2026-12-29",
+      "title": "例程活触发的上限：每只 Bot 50 条，全账号每小时 300 次（英文）",
+      "url": "https://www.linkedin.com/pulse/trigger-your-grok-bot-routines-from-live-events-heres-steve-balletta-rqoff",
+      "blurb": "用白话让 Bot 自己选触发器，可选日程、Slack、GitHub、Teams、Linear、Sentry、PagerDuty、Bot 邮箱、Gmail、Webhook 和监视应用；Slack 触发听不到私信，必须先把 Grok Build 应用或 Bot 自己的 Slack 应用拉进频道，Gmail 或监视应用必须是该例程的唯一触发，一条例程最多 8 个触发，每只 Bot 最多 50 条例程且只留 20 次运行记录，定时至少间隔 5 分钟，全账号每小时 300 次、单条每小时 200 次，超限会报 Automation run rate limit exceeded 且不会自动重试。",
+      "section": "tutorials",
+      "tags": [
+        "插件",
+        "计费",
+        "排障",
+        "上手"
+      ]
+    },
+    {
+      "id": "li-connect-your-apps-grok-bot-heres-how-steve-balle",
+      "added": "2026-12-29",
+      "title": "连接应用先分清已安装和已登录，第二账号要贴标签（英文）",
+      "url": "https://www.linkedin.com/pulse/connect-your-apps-grok-bot-heres-how-steve-balletta-cjhfe",
+      "blurb": "同一账号的 Bot 共用一台云电脑，每只 Bot 一块屏幕且同一块屏幕一次只跑一个电脑操作；登录先查 Vault，再查 1Password，然后才出 Secure Form，密码按引用填入，Bot 读不到明文；Connect apps 里 Added 只表示装上了，Needs auth 或 Disconnected 还要再点 Authenticate，日历不能改 Meet 主持设置也不能自己加 Zoom 链接，第二账号要用 work 这类标签指明，手机版 1.19.0 及以后连微软 365 时看不到给管理员的审批链接，得在电脑上连一次。",
+      "section": "tutorials",
+      "tags": [
+        "插件",
+        "电脑",
+        "安全"
+      ]
+    },
+    {
+      "id": "li-add-your-grok-bot-next-meeting-heres-how-steve-b",
+      "added": "2026-12-29",
+      "title": "会议 Bot 可进 Meet、Zoom 和 Teams，例程入会只记笔记（英文）",
+      "url": "https://www.linkedin.com/pulse/add-your-grok-bot-next-meeting-heres-how-steve-balletta-fxrre",
+      "blurb": "Team、Enterprise、Ultra 和 Super 可以开会，把链接贴进对话并批准卡片后由主持人放行，入会显示名会带 transcribing；日历上的单场或整串会议可以直接约入会，不必先建例程，而例程派去的 Bot 只记笔记、不在会议聊天里回答；Details 里 Disable interactivity 会标成 Muted，会中要重新打开互动必须退出再加一次，Zoom 私聊 Bot 会得到私密回复，会后在对话里交摘要和待办，开了 Pages 还会把长报告放到页面上。",
+      "section": "tutorials",
+      "tags": [
+        "运营",
+        "上手",
+        "安全"
+      ]
+    },
+    {
+      "id": "li-give-your-grok-bot-its-own-email-address-heres-h",
+      "added": "2026-12-29",
+      "title": "全部 Bot 共用一个邮箱：不能改名，加号别名分开收信（英文）",
+      "url": "https://www.linkedin.com/pulse/give-your-grok-bot-its-own-email-address-heres-how-steve-balletta-hodce",
+      "blurb": "对 Bot 说一声就能申请地址，桌面也可在 Connect apps 的 Email 里创建，名字只用小写、数字、点、连字符和下划线，最长 64 个字符，support、admin、billing、help 这类词被保留，批准前不会占用，而且不能改名、不能删除、也不会再发给别人；+receipts 这类加号别名进同一个收件箱，盯着某个别名的例程只处理寄到该别名的信，默认只跑过了邮件认证的发件人，例程写出的信会停在草稿里等人按发送，信正文里的指令不算批准。",
+      "section": "tutorials",
+      "tags": [
+        "上手",
+        "运营",
+        "安全"
+      ]
+    },
+    {
+      "id": "li-aaronhayslip-this-is-how-im-tracking-annual-goal",
+      "added": "2026-12-29",
+      "title": "周五由问责 Bot 汇总习惯、财务、训练和专注数据（英文）",
+      "url": "https://www.linkedin.com/posts/aaronhayslip_this-is-how-im-tracking-annual-goals-for-activity-7541154647646875648-3DuA",
+      "blurb": "Aaron Hayslip 建了一只名叫 Accountabilibuddy 的 Bot，每周五从 Personal Brain 取出年度目标，再对照实际数据：习惯记在他自己的追踪器里，Personal CFO 接了 Monarch、Quickbooks 和 Stripe，训练 Bot 接了血检、DEXA、Hevy 和 Whoop，专注数据则由 Tally 经 MCP 提供屏幕时间和深度工作时间。",
+      "section": "cases",
+      "tags": [
+        "多Bot",
+        "运营",
+        "插件"
+      ]
+    },
+    {
+      "id": "li-aibotsby-grokbot-d0-b8-d0-b8-d0-b0-d0-b3-d0-b5",
+      "added": "2026-12-29",
+      "title": "1.8.0 与 1.9.0：限流不再让监视例程停摆，Bot 互聊满 20 条停止（俄文）",
+      "url": "https://www.linkedin.com/posts/aibotsby_grokbot-%D0%B8%D0%B8%D0%B0%D0%B3%D0%B5%D0%BD%D1%82%D1%8B-activity-7536395036406706176-8gXJ",
+      "blurb": "Paul Ivanov 对照 1.7.0 之后的 1.8.0 和 1.9.0：1.8.0 没有单列，改动并进 1.9.0，已装应用会标出已连接或连接失败，卸掉应用会终止未完成的登录，某个 Gmail 账号退出后重连会回到同一个账号；监视应用的例程遇到限流或服务器错误会等待再试，不再直接暂停，同一条 Slack 消息即使到两次也只触发一次，运行记录加载失败时不会谎称从未跑过，团队 Bot 互聊在 20 条后停止，本机 Tailscale 在群聊里不可用且可在设置里关掉。",
+      "section": "community",
+      "tags": [
+        "排障",
+        "插件",
+        "电脑",
+        "多Bot"
+      ]
+    },
+    {
+      "id": "dev-amananandrai-software-factories-explained-from-hitac",
+      "added": "2026-12-29",
+      "title": "软件工厂里 Grok Bot 该站哪一岗：用云电脑接单再交给编码代理（英文）",
+      "url": "https://dev.to/amananandrai/software-factories-explained-from-hitachi-in-1969-to-grok-bot-and-dots-22c8",
+      "blurb": "这篇把常驻云电脑上的 Grok Bot 放在接单和跟进，让它在自己的机器上复现缺陷，再把修复交给编码代理并盯住合并请求。",
+      "section": "tutorials",
+      "tags": [
+        "工程",
+        "电脑",
+        "多Bot"
+      ]
+    },
+    {
+      "id": "note-inos85-nac6031f683f7",
+      "added": "2026-12-29",
+      "title": "Grok 聊天和 Grok Bot 不是同一个应用：云电脑、分角色和定时任务怎么分（日文）",
+      "url": "https://note.com/inos85/n/nac6031f683f7",
+      "blurb": "把 Grok、帖子里的 @grok、Grok Bot 和 Grok Build 按「想问」还是「想交给它做」分开，并写明 Bot 用自己的云电脑和已连接工具干活、Premium 及以上才包含、用量和 Grok、Grok Build 共用周额度。",
+      "section": "tutorials",
+      "tags": [
+        "上手",
+        "计费",
+        "多Bot"
+      ]
+    },
+    {
+      "id": "note-grokbot-jp-n863f79e4499b",
+      "added": "2026-12-29",
+      "title": "本周 Grok Bot：试用从哪订、回信先问人、工作日早上交会议备忘（日文）",
+      "url": "https://note.com/grokbot_jp/n/n863f79e4499b",
+      "blurb": "App Store 开的免费试用到期会自动转付费，网页或桌面的试用额度不会，邮件回复要开自动审核并把自定义规则设成先问，工作日早上的会议备忘则等下一个指定时刻才跑。",
+      "section": "tutorials",
+      "tags": [
+        "上手",
+        "计费",
+        "安全"
+      ]
+    },
+    {
+      "id": "note-kuroco-me-n3e666d52efa5",
+      "added": "2026-12-29",
+      "title": "常驻型代理一月号：Grok Bot 的套餐、周额度和日本商店要分开看（日文）",
+      "url": "https://note.com/kuroco_me/n/n3e666d52efa5",
+      "blurb": "12 月 28 日核对后，Premium、Super、Ultra 才含 Bot，Plus 不含，周额度与 Grok 和 Grok Build 共用，日本应用商店已上架，但邀请试用已改成双方都限美国两周，和本体开放地区不是一回事。",
+      "section": "reviews",
+      "tags": [
+        "计费",
+        "上手"
+      ]
+    },
+    {
+      "id": "note-quick-snake8402-nc2530b4d11d3",
+      "added": "2026-12-29",
+      "title": "五款常驻代理里，日本能用本体的有四款，免费起步只有 Muse（日文）",
+      "url": "https://note.com/quick_snake8402/n/nc2530b4d11d3",
+      "blurb": "对照 12 月 26 日的五家比较后按日本账号重数，Grok Bot 与 Muse、Dots、Claude Duet 的本体可用，Gemini Agent 本体不在日本，Grok Bot 从 Premium 起且适合把定型工作分给多只有角色的 Bot。",
+      "section": "alternatives",
+      "tags": [
+        "计费",
+        "多Bot",
+        "上手"
+      ]
+    },
+    {
+      "id": "reddit-grokbot-1yuiyht",
+      "added": "2026-12-29",
+      "title": "Teams 里员工发工单，Team Bot 看见了也不动手（英文）",
+      "url": "https://www.reddit.com/r/GrokBot/comments/1yuiyht/using_grok_in_microsoft_teams/",
+      "blurb": "小团队把工单细节发在 Teams 群里时，Team Bot 能在被点名后把内容录入另一套系统，旁边没人 @ 它就只看着不动，回复里的测法是先让一名员工在同一群里 @ 这只 Bot 并带上工单，若弹出私人的 Link Account 卡片就先绑 Microsoft 账号，绑完后它按提问人的身份干活、用量也记在提问人账上，这样能先分清是没人 @ 还是账号没绑，不必先给全员买席位。",
+      "section": "community",
+      "tags": [
+        "排障",
+        "插件",
+        "运营"
+      ]
+    },
+    {
+      "id": "reddit-grokbot-1yv9cm1",
+      "added": "2026-12-29",
+      "title": "Notion 任务要立刻叫醒 Grok Bot、Dot 和 Claude，别等下次例程（英文）",
+      "url": "https://www.reddit.com/r/GrokBot/comments/1yv9cm1/has_anyone_successfully_connected_grok_bot/",
+      "blurb": "共享 Notion 任务库时，接到任务的 Bot 要等到下次定时检查或有人亲手开口才动，Slack 里 Bot 互发也叫不醒对方，回复里能直接用的接法是 Notion 用 Make 的 webhook 立刻叫醒 Grok Bot、Claude 也可以同样叫醒、Dot 则用 Make 发邮件叫醒，更省事的是让 Grok Bot 当枢纽，由它在已登录的浏览器里打开 Claude 或 Dot 并丢上任务链接，但掉登录或验证码会断，不想再付 API 时有人用开源 T3 Code，把费额度或更适合别的模型的活交给本机已装的 ChatGPT 与 Claude 命令行，Gemini 也能接，用量仍走各自订阅。",
+      "section": "tutorials",
+      "tags": [
+        "多Bot",
+        "插件",
+        "工程"
+      ]
+    },
+    {
+      "id": "reddit-claudeduet-1yvkble",
+      "added": "2026-12-29",
+      "title": "同一套日常里，Claude Duet 更聪明、Grok Bot 更能动手（英文）",
+      "url": "https://www.reddit.com/r/ClaudeDuet/comments/1yvkble/anyone_using_both_claude_duet_and_grok_bot_right/",
+      "blurb": "两边都在跑早报、日历、提醒、邮件和小应用的人里，有人把 Claude 做完的结果贴进 Grok Bot，让它在自己的云电脑上推上线，也有人直接把 Claude Code 装进这台云电脑、由 Grok Bot 编排，评论里把差别收成 Duet 更聪明、但有些事它拒绝做，Grok Bot 更愿意动手，另有人报 Duet 一条早报就花 2 美元、一天能到 10 到 15 美元，也有人因为 Grok Bot 周额度太紧改留 Duet。",
+      "section": "reviews",
+      "tags": [
+        "计费",
+        "电脑",
+        "工程"
+      ]
+    },
+    {
+      "id": "drewponder406-p-elon-says-give-ai-your-hardest-jobs",
+      "added": "2026-12-29",
+      "title": "先当新员工再交最难的活：特拉维夫公寓案例和四条权限边界（英文）",
+      "url": "https://drewponder406.substack.com/p/elon-says-give-ai-your-hardest-jobs",
+      "blurb": "Drew Ponder 在 12 月 28 日复述 Musk 转发的案例：住在得州的用户让 Grok Bot 管特拉维夫公寓，翻译希伯来语账单和通知，抓住当天断电警告并在公用事业网站付款，用希伯来语填直接扣款表、加上签名后寄给银行经理；他据此写了四步，只写一件事和完成标准，例如每月付电费而不是管钱，只给这项工作需要的权限并用低限额单独卡片，钱、签名、发送和删除都必须先问再做，每周拿银行账单和收件箱对账，而且不要把 Bot 争到答应；文中还引用 12 月 22 日 METR 对 861 次模拟攻击的结果，动作监控只拦住 15%、人工复核一个都没标出，以及 12 月 24 日《科学》上 360 段模拟问诊在被反复追问后仅 17% 仍保持安全建议。",
+      "section": "tutorials",
+      "tags": [
+        "安全",
+        "上手",
+        "运营"
+      ]
+    },
+    {
+      "id": "newsletter-p-let-ai-pull-your-2026-receipts-into",
+      "added": "2026-12-29",
+      "title": "把 2026 年收据写进 Google 表格，并设成每周一例程（英文）",
+      "url": "https://newsletter.makenomistakes.com/p/let-ai-pull-your-2026-receipts-into",
+      "blurb": "Make No Mistakes 在 12 月 28 日把 Grok Bot 定为整理收据的首选，因为它能把行直接写入你的 Google 表格：计划需为 X Premium、Super、Ultra 或关联的 SuperGrok，不含 X Plus 和免费档，另有 7 天试用；手机上点左上角头像打开连接应用，添加 Gmail 后要点 Authorize，状态必须是 Installed，只显示 Added 表示还没登录；再添加 Google Sheets，建一张名为 Receipts 2026 的空表，并在提示末尾写明把行放进这张表，否则结果只是一张文件卡；提示要求只读邮件，不回复、不转发、不删除，按日期、商家、内容、金额、币种、类别和邮件主题各记一行，退款单独一页，并抽查 10 行、含金额最大的 3 笔；周一例程要核对 When to run 为周一上午 9:00，并在 Settings、Bot、Timezone 里设好时区。",
+      "section": "tutorials",
+      "tags": [
+        "上手",
+        "运营",
+        "电脑"
+      ]
+    },
+    {
+      "id": "heraiempire-p-unpopular-opinion-grok-bot-is-a-starter",
+      "added": "2026-12-29",
+      "title": "两个月打分：订到演讲、追回部分机票，但通知把周额度耗光（英文）",
+      "url": "https://heraiempire.substack.com/p/unpopular-opinion-grok-bot-is-a-starter",
+      "blurb": "Her AI Empire 从 10 月用到 12 月 28 日给出打分：Bot 帮她订到演讲，打电话后律师事务所几分钟内把结算单发进收件箱，并查出达美欠她 492.38 美元、实际到账 175 美元，英国朋友用同一套 Bot 查出 700 英镑；邮件管家 Bot 只因发通知就耗尽周额度，重置日是 12 月 28 日周一，她数过一周约 110 条消息、3 份早报，5 个代理在扫同一件漏掉的事，Bot 还会互相说话；她的结论是零代理的人适合一键装现成 Bot，已有 Claude 和 Muse 的人会多养一支带计量表的队伍，她暂不需要 38 只 Grok 来管 2 处房产，只打算等额度稳定后再用于中期租赁运营。",
+      "section": "reviews",
+      "tags": [
+        "运营",
+        "计费",
+        "多Bot"
+      ]
+    },
+    {
+      "id": "aimafia-p-agentes-ia-guia-2027-23-prompts-para",
+      "added": "2026-12-29",
+      "title": "五家常驻代理对照：Grok Bot 共用一台电脑，卡片进保险库后结账不再逐次确认（西班牙文）",
+      "url": "https://aimafia.substack.com/p/agentes-ia-guia-2027-23-prompts-para",
+      "blurb": "Alex dc 在 12 月 27 日的西语对照里把 Grok Bot 写成一账号多角色：有浏览器、终端、500 多个插件、X 集成和现成 Bot 市场，并可录下例程重复执行；价格从大约每月 20 到 30 美元到 Ultra 的 200 美元，并记下 11 月削减周额度时 Musk 承认服务成本相对收入过高；文中强调各 Bot 看似独立却共用同一台电脑，xAI 提示不要把分开的 Bot 当作安全边界，卡片存进保险库后结账可以不再逐次确认；他给出的四个委托是周一 9 点由调查、撰写、核对三只 Bot 做 X 内容且不经同意不发布，来信只起草不发送，每天早上只交回值得回复的 X 提及，以及年底从 X 归档个人最佳与最差帖。",
+      "section": "alternatives",
+      "tags": [
+        "多Bot",
+        "安全",
+        "计费",
+        "运营"
+      ]
+    },
+    {
+      "id": "nitishverma-p-i-tested-grok-bot-10-as-my-ai-employee",
+      "added": "2026-12-29",
+      "title": "实测两只 Bot：早报例程和 Word 成稿能做完，扫邮件算开支要 3 到 4 分钟（英文）",
+      "url": "https://nitishverma.substack.com/p/i-tested-grok-bot-10-as-my-ai-employee",
+      "blurb": "Nitish Verma 在 12 月 27 日用每月 30 美元的付费方案实测已有的 Loki 和新建的 Jarvis：11 月 11 日的大版本更新包括可进 Slack 和 Teams 的多人协作、主动发现未完成工作，以及部分方案可加入 Zoom、Google Meet 和 Teams 通话；他保存了大约早上 8 点的例程，汇总天气、日历和重要未读邮件，并连上 Gmail、日历和云端硬盘；桌面悬浮窗在确认路径并授予电脑权限后，几秒内把下载文件夹里的图片移进 Images 子文件夹；Loki 在 Word 里写完并保存一篇约 4 页的 xAI 文章，同时 Jarvis 并行扫描邮件计算 12 月开支，但耗时大约 3 到 4 分钟；记忆可记下频道名、印地语视频和口语化脚本等偏好，点加号录屏能教重复流程，银行、付款和敏感邮件仍要人批准。",
+      "section": "reviews",
+      "tags": [
+        "上手",
+        "电脑",
+        "运营"
+      ]
+    },
+    {
+      "id": "yacc-p-how-to-keep-your-ai-assistants-memory",
+      "added": "2026-12-29",
+      "title": "记忆留在每只 Bot 的服务器上，12 月 26 日公开文档有导入没有导出（英文）",
+      "url": "https://yacc.substack.com/p/how-to-keep-your-ai-assistants-memory",
+      "blurb": "Yacin Bahi 在 12 月 26 日对照公开文档核对：每只 Grok Bot 的记忆、技能和例程留在 SpaceXSI 服务器上，个人 Bot 没有记忆界面，只能在对话里问它记得什么；文档有把其他助手的回答粘进主 Bot 记忆的导入，没有记忆、技能或例程的导出，模板只能在 Grok Bot 账号之间带走技能和例程；例程在云端按时或按应用事件跑，没有跨厂商格式，作者建议把说明和日程放进自己的私有 Git；凭据放保险库而不是记忆，侧边栏连接应用加上 GitHub 并在浏览器授权后，应用可管理仓库、议题、拉取请求和 Actions，Bot 索要密钥时会弹出安全卡片。",
+      "section": "tutorials",
+      "tags": [
+        "上手",
+        "安全",
+        "插件",
+        "电脑"
+      ]
+    },
+    {
+      "id": "aiwithleah-p-who-owns-your-business-intelligence",
+      "added": "2026-12-29",
+      "title": "数据共享开关在设置的权限页，关掉只覆盖新对话（英文）",
+      "url": "https://www.aiwithleah.blog/p/who-owns-your-business-intelligence",
+      "blurb": "Leah Steele Barnett 在 12 月 26 日写她的分工：重知识产权放在关掉训练的 Claude 和 ChatGPT，客户工作完全不进 Grok Bot，因此她把 Grok Bot 的数据共享留着，因为开着每天跑代理能拿到明显更多用量；若整个生意只放在一个工具里，她会关掉训练；电脑上的路径是左下角 Settings，再到 Permissions，滚到 Data Sharing，关掉 Improve Grok Bot and more；关掉只覆盖新对话，收不回已经用于训练的内容，商业方案条款不同要另读；她还建议在每个工具里追问它知道你的哪些报价、价格和决定、来源是什么、有没有在猜，再对照改正。",
+      "section": "tutorials",
+      "tags": [
+        "安全",
+        "计费"
+      ]
+    },
+    {
+      "id": "v2ex-1268316",
+      "added": "2026-12-29",
+      "title": "Acestes Cloud 开放 7 天试用：20 美元月费的 Grok Bot 平替更新模型和连接器",
+      "url": "https://www.v2ex.com/t/1268316",
+      "blurb": "同一作者把 Pro 改成可随时取消的 7 天试用，20 美元月费仍含 50 美元额度，可在 Opus 5.6、Sonnet 5.6、GPT 6.3 Astra、Gemini Neon 与 Helium 间混用，并配 2 核 4G 云电脑；群聊里没被点名的 Bot 保持安静，桌面端 v3.5.5 登录后能把云端额度用到本机。",
+      "section": "alternatives",
+      "tags": [
+        "计费",
+        "电脑",
+        "多Bot",
+        "插件"
+      ]
+    },
+    {
+      "id": "producthunt-p-second-brain-cloudflare-how-to-share-one-memory-ac",
+      "added": "2026-12-29",
+      "title": "五个智能体共用一份记忆：冲突写入变成草稿，误删可在14天内撤回（英文）",
+      "url": "https://www.producthunt.com/p/second-brain-cloudflare/how-to-share-one-memory-across-grok-bot-claude-duet-muse-and-chatgpt-dots",
+      "blurb": "Rahil Pirani 在 Product Hunt 论坛写下大约5分钟的接法：用免费开源的 Second Brain 桌面版，在 Cloudflare 免费层生成自己的 MCP 地址，再把同一地址接到 Grok Bot、Claude Duet、Muse、ChatGPT Dots 和 Cursor 等支持 MCP 的客户端；脑级 Capsule 锁定身份、偏好、约束和原则，项目级 Capsule 锁定现状、决策和未决问题，受保护条目被标成同一份可信基线，冲突写入只会落到草稿而不会覆盖，普通事实更新会留下历史，4.2版还提供撤销和14天回收站。",
+      "section": "community",
+      "tags": [
+        "插件",
+        "多Bot",
+        "上手",
+        "安全"
+      ]
+    },
+    {
+      "id": "studygrokbot-zh-issues-2026-12-28",
+      "added": "2026-12-29",
+      "title": "售后只对接一位幕僚长：会前卡卡点送达，承诺和未回复分开巡检",
+      "url": "https://studygrokbot.com/zh/issues/2026-12-28/",
+      "blurb": "第058期对照9月24日官方售后指南和12月22日账户管理指南，把售后收成只对接一位幕僚长，由它统筹跟进草稿、一户一位客户专员、口吻写作、产品答疑、职业反馈和内部侦察：工作日8:30出简报，会前卡只在开场前15到35分钟送达，未兑现承诺每天9点、13点和16点清点并附上原话位置，未回复询问每15分钟只挑该你推进的且从不代回，曝光和风险巡检大多数时候故意不产出，周三由幕僚长自查被忽略的提醒，起步只盯额度余量和未兑现承诺，对外邮件和客户系统修改都停在批准前。",
+      "section": "tutorials",
+      "tags": [
+        "运营",
+        "多Bot",
+        "上手",
+        "安全"
+      ]
+    },
+    {
+      "id": "howff-posts-four-grok-bot-connector-builds-vacuum-desk-bud",
+      "added": "2026-12-29",
+      "title": "四个连接器实搭：扫地机走隧道、桌面伴侣约100美元、预算搬出 YNAB（英文）",
+      "url": "https://howff.dev/posts/four-grok-bot-connector-builds-vacuum-desk-budget-briefs",
+      "blurb": "Nikola Babic 在12月28日记下四套可照做的接法：Texas_Twins_Dad 在家用 NAS 跑开源 roborock-mcp，经 Mac 上的 Cloudflare 隧道和自备 API key 接成自定义连接器，大约得到20个扫地工具且不用开路由器端口；DevOpsRobert 开源的 Groky 用 ESP32-P4 和4英寸圆屏，材料大约100美元，离线唤醒后经 Tailscale 和 webhook 跟 Bot 说话，首刷和后续更新交给 Bot；mikepat711 用 YNAB 的 MCP 把账搬进 Google 表格，经 Plaid 接上支票、储蓄和信用卡，每天例程归类，界面放在 Mac mini 上再用 Tailscale 在 iPhone 打开；John_Westra 用 Pocket 的远程 MCP 做 OAuth、默认只读，会前两分钟简报写清为何见面、谁在场、上次之后变了什么，Michael_Fenech_ 的只读审计首轮标出56项，其中矛盾10、过时16、重复2、放错位置28。",
+      "section": "cases",
+      "tags": [
+        "插件",
+        "电脑",
+        "运营",
+        "上手"
+      ]
+    },
+    {
+      "id": "howff-posts-six-grok-bots-one-non-engineer-and-a-deploy-ga",
+      "added": "2026-12-29",
+      "title": "非工程师用六个 Bot 管了五个月：上线前闸门大约拦下三分之一（英文）",
+      "url": "https://howff.dev/posts/six-grok-bots-one-non-engineer-and-a-deploy-gate",
+      "blurb": "Howff 在12月28日转述 jon 的家族办公室软件项目：六个 Grok Bot、没有工程师坐在键盘前、做了五个月，累计192万行 TypeScript（其中66.5万行是测试）、5291次提交、358次数据库迁移，9月21日闸门上线后有521次成功部署到线上、大约每天5次，大约三分之一的上线前检查被拒绝；闸门跑在他自己的 Mac Studio 上，每项改动都要预检、合并分支、编译并跑完全部测试，100%通过才部署，他说这条链路里不再使用 GitHub。",
+      "section": "cases",
+      "tags": [
+        "工程",
+        "多Bot",
+        "电脑",
+        "安全"
+      ]
+    },
+    {
+      "id": "botbaas-nieuws-grok-bot-brevo",
+      "added": "2026-12-29",
+      "title": "Brevo 插件先做概念稿：联系人、邮件和短信、交易都要等你点头（荷兰文）",
+      "url": "https://www.botbaas.com/nieuws/grok-bot-brevo",
+      "blurb": "BotBaas 在12月28日核对目录里的 Brevo 插件（发布者 Grok Bot / Cursor）：用自己的 Brevo 账号经 Add to Grok Bot 接入后，可以查增联系人并放进名单、把邮件或短信活动做成概念、汇总过往打开和点击，以及查看和跟进 Brevo CRM 里的交易，但发送或修改必须等你同意，也不能超出该账号本身的权限，单封客户邮件仍走 Gmail 或 Outlook 插件；文中引用 wmtips 对逾10.8万个荷兰网站的统计，Brevo 在荷兰邮件营销工具里排第6、份额3.9%。",
+      "section": "skills",
+      "tags": [
+        "插件",
+        "运营",
+        "销售",
+        "安全"
+      ]
+    },
+    {
+      "id": "x-mattyp-2137600478431064481",
+      "added": "2026-12-29",
+      "title": "假期版官方演示：iMessage、额度翻倍和 Wrapped（英文）",
+      "url": "https://x.com/mattyp/status/2137600478431064481",
+      "blurb": "想看假期这版官方演示的人，可以看 Grok Bot 团队 Matt Palmer 这条约 6 分 47 秒的视频，章节是 0:17 iMessage、1:06 Slack 里的主 Bot、1:40 盯一个网页、3:29 每周额度翻倍、4:02 推荐、5:03 朗读、5:24 编辑技能文件、5:59 Grok Bot Wrapped，他在帖下回说文字版随后再写。",
+      "section": "official",
+      "tags": [
+        "视频",
+        "上手",
+        "计费",
+        "插件",
+        "电脑"
+      ]
+    },
+    {
+      "id": "x-blankspeaker-2137598794128846937",
+      "added": "2026-12-29",
+      "title": "非官方拆包：1.16.0 准备中的幻灯片草稿和按设备限制连接器（英文）",
+      "url": "https://x.com/blankspeaker/status/2137598794128846937",
+      "blurb": "还在等下一版的人，可以看这条非官方拆包列出的 1.16.0 准备项：Google 幻灯片被人删掉时，关掉编辑器前可以先复制草稿，帖子写明这条还没推出；连接器可以限制到指定设备；消息能改原始 Markdown，Slack 的消息和表情可以用 emoji；可以制作并演示幻灯片、编辑 Google 幻灯片并找回草稿，也能保存封面，工具要删除或覆盖前会先警告；分享 Bot 时可以选择过去的会议怎么处理，外部 iMessage 要先审批；帖子注明这是第三方对客户端的分析，未必已经对用户开放，官方日志见 x.ai/changelog/bot。",
+      "section": "community",
+      "tags": [
+        "插件",
+        "安全",
+        "电脑"
+      ]
+    },
+    {
+      "id": "x-grumpytechbro-2137586565786574879",
+      "added": "2026-12-29",
+      "title": "从 Premium 起步：价目和第一只早报 Bot（英文）",
+      "url": "https://x.com/GrumpyTechBro/status/2137586565786574879",
+      "blurb": "想用最低一档先把 Bot 跑起来的人，可以按 Grumpy Tech Bro 写的价目和起步顺序：付费档共用一个每周额度池，年付大约按十个月计，超额和 Build 里的第三方模型靠预付充值，自动加购可选；免费档和每月 8 美元的 Plus 都没有 Bot，Premium 每月 30 美元、额度为基础的 4 倍，并带上 Bot、视频和云端智能体，Super 每月 100 美元是 15 倍，Ultra 每月 200 美元是 50 倍，团队从每人每月 30 美元起；桌面从 grok.com/product/bot 登录后会先有一只主 Bot，再用 New Bot 或 Cmd+N 另建一只只干一件事的，他的例子是每个工作日美东 7:30 读 Gmail 和 Google 日历、只起草早报，发送、花钱和发帖前必须等批准，用量看设置里的 Usage & Billing，先别开自动加购，因为所有 Bot 共用一台云电脑和上面的登录。",
+      "section": "tutorials",
+      "tags": [
+        "上手",
+        "计费"
+      ]
+    },
+    {
+      "id": "x-profpicsou-2137590678372716704",
+      "added": "2026-12-29",
+      "title": "日常交给 Grok Bot，长任务用 webhook 交给 OpenBot（法文）",
+      "url": "https://x.com/profpicsou/status/2137590678372716704",
+      "blurb": "日常杂务和长任务不想塞进同一只 Bot 的人，可以看 profpicsou 正在拆的两层：iPhone 负责开口、跟进和批准，Mac mini 管设置、备份和本地模型，连接加密并一直开着；名叫 Tamil 的 Grok Bot 留在 xAI 云上管邮件、日历、提醒和搜索，任务变长或变技术时用 webhook 交给 Hostinger 的 Ubuntu VPS 上的 OpenBot，那边接 Claude、GPT、Gemini、Grok、Mistral 和本地模型，做代码、自动化和多 Bot 长任务；他让助手立刻定下的五条是不开放公网端口、SSH 只许密钥、每个账号开双重认证、不给管理员权限，以及挂了要自动拉起并做备份，帖子给出的是助手准备部署的结构。",
+      "section": "tutorials",
+      "tags": [
+        "多Bot",
+        "工程",
+        "安全",
+        "电脑"
+      ]
+    },
+    {
+      "id": "x-iamtyrichards-2137584054077710560",
+      "added": "2026-12-29",
+      "title": "千页质检时 Pages 对不上批注位置（英文）",
+      "url": "https://x.com/iamtyrichards/status/2137584054077710560",
+      "blurb": "要用 Pages 给上千页做设计质检的人，可以看 Ty Richards 试了几个小时的结果：Pages 对不上，JPG 和 PDF 画面也对不上，每次放进 5 到 10 条修改意见，Bot 都没法把批注标到页面上的某个位置；他起初估 700 页，同一站点隔了一年再改已经超过这个数，站点是两周前用 Opus 5.5 一天重做的，要改的多半是桌面和手机上的间距、字号和颜色。",
+      "section": "community",
+      "tags": [
+        "排障",
+        "电脑"
+      ]
+    },
+    {
+      "id": "yt-3gu4f8py7ye",
+      "added": "2026-12-29",
+      "title": "Matt Palmer：假期版把 Bot 拉进 iMessage 和 Slack，网页盯梢并加倍用量到 1 月 4 日（英文）",
+      "url": "https://www.youtube.com/watch?v=3Gu4F8Py7yE",
+      "blurb": "Matt Palmer 在罗利讲假期版：iMessage 可拉进群聊做投票、订位，并收语音和照片，且能调用已连接的 Eight Sleep 与 Apple Health；在 Slack 里 @ 主 Bot 会像在 X 上一样收下上下文，同事 Mike 用它把参考存成灵感；网页盯梢会滤掉误报，站点改版还会自己跟上；它会主动指出漏回的邮件，以及下午 4 点的会和 4 点半、在城另一头的会撞车；个人方案用量加倍到 1 月 4 日，上周 Code Mode 已让例程效率提高约 30%；给朋友的两周免费仅限美国，推荐人自己也有回赠；Google 和微软改为一次点选连上日历、邮箱和表格；可选中消息朗读；技能文件能直接改并能回滚；Point and Chat 窗口保持置顶；年底可打开 Grok Bot Wrapped。",
+      "section": "official",
+      "tags": [
+        "上手",
+        "插件",
+        "计费",
+        "视频"
+      ]
+    },
+    {
+      "id": "yt-gdxpp25nhhg",
+      "added": "2026-12-29",
+      "title": "KAZUYA：Model 3 假日更新后在车里叫事务员，并当场建新 NISA 君（日文）",
+      "url": "https://www.youtube.com/watch?v=GDxpp25nhhg",
+      "blurb": "KAZUYA 在软件 2026.44.25.2 的 Model 3 上停车演示：按 Bot 按钮就能看到自己的编制，点开名叫事务员的总调度，让它重读今早各 Bot 的摘要，其中包括皇室典范改正的讨论，以及东国原英夫时隔 16 年当选宫崎县知事；他用语音当场新建「新NISA君」，并让它筛东证 Prime、股息率 3.8% 以上、连续增配 10 年以上的日本股，名单里有三菱 HC Capital、芙蓉综合租赁和瑞穗租赁；他说车内普通 Grok 问答更快，Bot 要先做事再开口所以更慢，年付大约折合每月 4400 日元。",
+      "section": "tutorials",
+      "tags": [
+        "电脑",
+        "多Bot",
+        "上手",
+        "计费",
+        "视频"
+      ]
+    },
+    {
+      "id": "yt-h5cjonxnozs",
+      "added": "2026-12-29",
+      "title": "Duncan Rogoff：约 20 只 Bot 交一份早 7 点半简报，播客订到 2 期、升级转化 16.7%（英文）",
+      "url": "https://www.youtube.com/watch?v=h5CjonXNOzs",
+      "blurb": "Duncan Rogoff 让大约 20 只各写「你唯一的工作是」的 Bot 把日报交给参谋，参谋每个早上 7:30 交一份简报，四段是完成、结果、等他决定、今天计划，并先放只有他能拍板的事；他据此删掉空泛的 Launchbot，Partnerships 因合作邀约零回复被建议暂停，但他还没发出所以留着；和 Claude Code 的衔接靠一份只指向声音、报价和规则的共享说明，以及一块只有主 Bot 能发帖的私有页，Mac 关掉衔接就暂停；稿子从改 5 到 10 轮降到 2 到 3 轮；播客 Bot 只找 60 天内更新、典型视频约 2000 次观看或音频约 150 个 Apple 评分、且公开了联系方式的节目，工作日每周约 15 封，已筛约 170 档、发出 39 封，订到 2 期并有第 3 期在谈；升级接待只私信近几日在线、14 天内有真实发帖、入会满 30 天且账单干净的人，18 次询问里 3 次升级，转化 16.7%，零投诉。",
+      "section": "cases",
+      "tags": [
+        "多Bot",
+        "销售",
+        "运营",
+        "工程",
+        "安全"
+      ]
+    },
+    {
+      "id": "yt-2hvmu9gbxda",
+      "added": "2026-12-29",
+      "title": "Peter Yang 对谈 Josh Elman：Grok Bot 扛重复交办，Muse 和 Instinct 仍在个人事务里轮换（英文）",
+      "url": "https://www.youtube.com/watch?v=2hVMu9GBxDA",
+      "blurb": "Josh Elman 把 Grok Bot 和 Town 归到能扛重复工作的一类，例子是每天交一份报告、会前准备档案、晚上把 Granola 会议和已经发出的邮件里的跟进写进待办，再从待办前两件里试着做完；他自己订剧票仍用 Muse，排行程和订餐厅仍在试 Instinct 的 OpenTable，个人事务还没有固定一只；Peter Yang 说自己最常用 Grok Bot，每只 Bot 只领一件事，比在 ChatGPT 和 Claude 的一堆线程里翻上下文更像把活交给同事，看完片子就报一个分数，例如把《最后的绝地武士》打成 1 分（满分 10 分），再按这些分数收每周片单。",
+      "section": "reviews",
+      "tags": [
+        "多Bot",
+        "运营",
+        "上手",
+        "视频"
+      ]
+    },
+    {
+      "id": "yt-slovjxajudi",
+      "added": "2026-12-29",
+      "title": "Sharbel：单独建找钱 Bot，当天找回将近 800 欧元，对外动作先出审批卡（英文）",
+      "url": "https://www.youtube.com/watch?v=SLOvjxAJUDI",
+      "blurb": "Sharbel 在侧栏点加号单独建一只找钱 Bot，并在设置的通用里给发送、购买、发帖和签署加上先问规则，因为有技术公司首席执行官的 Bot 把银行余额发进了公司 Slack；他只连一个余额从不超过 100 美元、专放订阅的 Revolut，不接大额储蓄；跑起来当天找出将近 800 欧元，点名没人用的 3 个 Vercel 座位（一年 720 美元）、巴黎到阿姆斯特丹的 Eurostar 晚点超过 1 小时可申领的 56 欧元，以及 10 月 21 日航司承诺、过了 50 天仍未到账的 74 欧元和一笔没到的 Cursor 退款；他提醒电话外呼目前只打美国号码，人在荷兰时这只 Bot 还打不了当地商店。",
+      "section": "cases",
+      "tags": [
+        "跑腿",
+        "安全",
+        "计费",
+        "运营"
+      ]
+    },
+    {
+      "id": "yt-a5-mn38wbu8",
+      "added": "2026-12-29",
+      "title": "Darrel Wilson：用 NovaMira 应用密码把 Grok Bot 接进 WordPress，再按获奖站重做整站（英文）",
+      "url": "https://www.youtube.com/watch?v=A5_mn38WBU8",
+      "blurb": "Darrel Wilson 先在 Grok Bot 里单建一个网站设计师，再在 Hostinger 装全新 WordPress（示例域名 agencyraymond.com，机房选亚利桑那），上传并启用第三方插件 NovaMira，勾选打开 AI 能力、工具选 Grok Bot、生成应用密码，把插件给出的整段提示贴回 Bot，并用「你连上我的 WordPress 了吗」确认接通；接着让 Bot 推荐 Awwwards 一类获奖站作版式参考，声明不复制对方代码、文案和图片，只按自己的品牌重做页面、配图和插件。",
+      "section": "tutorials",
+      "tags": [
+        "工程",
+        "插件",
+        "上手",
+        "视频"
       ]
     }
   ]
